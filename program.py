@@ -1,5 +1,53 @@
 import library.lib_integers
+import library.lib_worksheet
+import os
+import re
+import webbrowser
+from datetime import datetime
 from os import system
+
+problem_names = {
+    "1": "Addition without carrying",
+    "2": "Addition with carrying",
+    "3": "Subtraction without borrowing",
+    "4": "Subtraction with borrowing",
+    "5": "Multiplication without carrying",
+    "6": "Multiplication with carrying",
+    "7": "Division without remainders",
+    "8": "Division with remainders",
+}
+
+# question type -> (generator, operation symbol)
+problem_types = {
+    "1": (library.lib_integers.generate_int_addition_no_carry, "+"),
+    "2": (library.lib_integers.generate_int_addition_with_carry, "+"),
+    "3": (library.lib_integers.generate_int_subtraction_no_borrow, "-"),
+    "4": (library.lib_integers.generate_int_subtraction_with_borrow, "-"),
+    "5": (library.lib_integers.generate_int_multiplication_no_carry, "*"),
+    "6": (library.lib_integers.generate_int_multiplication_with_carry, "*"),
+    "7": (library.lib_integers.generate_int_division_no_remainder, "/"),
+    "8": (library.lib_integers.generate_int_division_with_remainder, "/r"),
+}
+
+
+def work_out(a, op, b):
+    """Return the answer to a op b. Remainder answers are written like '12 r 3'."""
+    if op == "+":
+        return a + b
+    if op == "-":
+        return a - b
+    if op == "*":
+        return a * b
+    if op == "/":
+        return a // b
+    return f"{a // b} r {a % b}"
+
+
+def normalise(text):
+    """Tidy a typed answer so '12r3', '12 R 3' and '12 remainder 3' all match '12 r 3'."""
+    text = text.strip().lower().replace("remainder", "r")
+    return re.sub(r"\s*r\s*", " r ", text)
+difficulty_names = {"1": "Bronze", "2": "Silver", "3": "Gold"}
 
 while True:
 
@@ -13,12 +61,16 @@ while True:
     print("2. Addition with carry")
     print("3. Subtraction without borrow")
     print("4. Subtraction with borrow")
+    print("5. Multiplication without carry")
+    print("6. Multiplication with carry")
+    print("7. Division without remainder")
+    print("8. Division with remainder")
 
     # check a valid menu choice is selected
     while True:
         print("")
         problem_choice = input("Enter the number of your choice: ")
-        if problem_choice in ["1", "2", "3", "4"]:
+        if problem_choice in problem_types:
             break
         else:
             print("Invalid choice. Please select a valid problem type.")
@@ -61,29 +113,60 @@ while True:
 
 
     question_list = []
+    generator, op = problem_types[problem_choice]
     for x in range(num_questions):
-        if problem_choice == "1":
-            a, b = library.lib_integers.generate_int_addition_no_carry(prob_min, prob_max)
-            question_list.append([f"Question {x + 1}: {a} + {b} = ?", a + b,False])
-        elif problem_choice == "2":
-            a, b = library.lib_integers.generate_int_addition_with_carry(prob_min, prob_max)
-            question_list.append([f"Question {x + 1}: {a} + {b} = ?", a + b,False])
-        elif problem_choice == "3":
-            a, b = library.lib_integers.generate_int_subtraction_no_borrow(prob_min, prob_max)
-            question_list.append([f"Question {x + 1}: {a} - {b} = ?", a - b,False])
-        elif problem_choice == "4":
-            a, b = library.lib_integers.generate_int_subtraction_with_borrow(prob_min, prob_max)
-            question_list.append([f"Question {x + 1}: {a} - {b} = ?", a - b,False])
-        else:
-            print("Invalid problem choice. Exiting.")
-            exit(1)
+        a, b = generator(prob_min, prob_max)
+        answer = work_out(a, op, b)
+        question_list.append(library.lib_worksheet.make_question(a, op, b, answer))
+
+    system("clear||cls")
+
+    # choose how to use the questions
+    print("What would you like to do with the questions?")
+    print("=============================================")
+    print("")
+    print("1. Answer them here")
+    print("2. Make a worksheet (classroom display and A4 printout)")
+    while True:
+        print("")
+        mode_choice = input("Enter the number of your choice: ")
+        if mode_choice in ["1", "2"]:
+            break
+        print("Invalid choice. Please select 1 or 2.")
+
+    if mode_choice == "2":
+        default_title = problem_names[problem_choice]
+        print("")
+        title = input(f"Worksheet title [{default_title}]: ").strip() or default_title
+        subtitle = (f"{difficulty_names[difficulty_choice]} level "
+                    f"({prob_min}\u2013{prob_max}) \u00b7 {num_questions} questions")
+        page = library.lib_worksheet.build_html(question_list, title, subtitle)
+
+        folder = os.path.join(os.path.dirname(os.path.abspath(__file__)), "worksheets")
+        os.makedirs(folder, exist_ok=True)
+        filename = datetime.now().strftime("worksheet_%Y%m%d_%H%M%S.html")
+        path = os.path.join(folder, filename)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(page)
+
+        print("")
+        print(f"Worksheet saved to: {path}")
+        print("Open it in a web browser to show it to the class, or use 'Print (A4)' to hand it out.")
+        try:
+            webbrowser.open("file://" + path)
+        except Exception:
+            pass
+        print("")
+        input("Press Enter to restart...")
+        continue
 
     correct_count = 0
-    for question, answer, result in question_list:
+    for number, q in enumerate(question_list, 1):
+        answer = q["answer"]
         print("")
-        print(question)
+        print(f"Question {number}: {q['text']}")
         user_answer = input("Your answer: ")
-        if user_answer.strip() == str(answer):
+        if normalise(user_answer) == normalise(str(answer)):
             print("Correct!")
             correct_count += 1
         else:
