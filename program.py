@@ -1,6 +1,7 @@
 import library.lib_integers
 import library.lib_worksheet
 import os
+import re
 import webbrowser
 from datetime import datetime
 from os import system
@@ -10,7 +11,42 @@ problem_names = {
     "2": "Addition with carrying",
     "3": "Subtraction without borrowing",
     "4": "Subtraction with borrowing",
+    "5": "Multiplication without carrying",
+    "6": "Multiplication with carrying",
+    "7": "Division without remainders",
+    "8": "Division with remainders",
 }
+
+# question type -> (generator, operation symbol)
+problem_types = {
+    "1": (library.lib_integers.generate_int_addition_no_carry, "+"),
+    "2": (library.lib_integers.generate_int_addition_with_carry, "+"),
+    "3": (library.lib_integers.generate_int_subtraction_no_borrow, "-"),
+    "4": (library.lib_integers.generate_int_subtraction_with_borrow, "-"),
+    "5": (library.lib_integers.generate_int_multiplication_no_carry, "*"),
+    "6": (library.lib_integers.generate_int_multiplication_with_carry, "*"),
+    "7": (library.lib_integers.generate_int_division_no_remainder, "/"),
+    "8": (library.lib_integers.generate_int_division_with_remainder, "/r"),
+}
+
+
+def work_out(a, op, b):
+    """Return the answer to a op b. Remainder answers are written like '12 r 3'."""
+    if op == "+":
+        return a + b
+    if op == "-":
+        return a - b
+    if op == "*":
+        return a * b
+    if op == "/":
+        return a // b
+    return f"{a // b} r {a % b}"
+
+
+def normalise(text):
+    """Tidy a typed answer so '12r3', '12 R 3' and '12 remainder 3' all match '12 r 3'."""
+    text = text.strip().lower().replace("remainder", "r")
+    return re.sub(r"\s*r\s*", " r ", text)
 difficulty_names = {"1": "Bronze", "2": "Silver", "3": "Gold"}
 
 while True:
@@ -25,12 +61,16 @@ while True:
     print("2. Addition with carry")
     print("3. Subtraction without borrow")
     print("4. Subtraction with borrow")
+    print("5. Multiplication without carry")
+    print("6. Multiplication with carry")
+    print("7. Division without remainder")
+    print("8. Division with remainder")
 
     # check a valid menu choice is selected
     while True:
         print("")
         problem_choice = input("Enter the number of your choice: ")
-        if problem_choice in ["1", "2", "3", "4"]:
+        if problem_choice in problem_types:
             break
         else:
             print("Invalid choice. Please select a valid problem type.")
@@ -73,19 +113,10 @@ while True:
 
 
     question_list = []
+    generator, op = problem_types[problem_choice]
     for x in range(num_questions):
-        if problem_choice == "1":
-            a, b = library.lib_integers.generate_int_addition_no_carry(prob_min, prob_max)
-            op, answer = "+", a + b
-        elif problem_choice == "2":
-            a, b = library.lib_integers.generate_int_addition_with_carry(prob_min, prob_max)
-            op, answer = "+", a + b
-        elif problem_choice == "3":
-            a, b = library.lib_integers.generate_int_subtraction_no_borrow(prob_min, prob_max)
-            op, answer = "-", a - b
-        else:
-            a, b = library.lib_integers.generate_int_subtraction_with_borrow(prob_min, prob_max)
-            op, answer = "-", a - b
+        a, b = generator(prob_min, prob_max)
+        answer = work_out(a, op, b)
         question_list.append(library.lib_worksheet.make_question(a, op, b, answer))
 
     system("clear||cls")
@@ -135,7 +166,7 @@ while True:
         print("")
         print(f"Question {number}: {q['text']}")
         user_answer = input("Your answer: ")
-        if user_answer.strip() == str(answer):
+        if normalise(user_answer) == normalise(str(answer)):
             print("Correct!")
             correct_count += 1
         else:

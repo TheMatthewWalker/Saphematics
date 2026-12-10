@@ -24,6 +24,23 @@ WORDING = {
         "Find the difference between {a} and {b}",
         "Subtract {b} from {a}",
     ],
+    "*": [
+        "Work out {a} × {b}",
+        "Calculate {a} × {b}",
+        "Find the product of {a} and {b}",
+        "Multiply {a} by {b}",
+    ],
+    "/": [
+        "Work out {a} ÷ {b}",
+        "Calculate {a} ÷ {b}",
+        "Divide {a} by {b}",
+        "How many times does {b} go into {a}?",
+    ],
+    "/r": [
+        "Work out {a} ÷ {b}. Give your answer with a remainder.",
+        "Divide {a} by {b}. Give your answer with a remainder.",
+        "Calculate {a} ÷ {b}, giving any remainder.",
+    ],
 }
 
 
