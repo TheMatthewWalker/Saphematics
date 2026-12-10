@@ -40,6 +40,10 @@ def generate_int_subtraction_no_borrow(min_value, max_value):
 
 def generate_int_subtraction_with_borrow(min_value, max_value):
     """Generate a random subtraction problem with borrow."""
+    if max_value < 10:
+        # Single digits can't borrow (a >= b means a's units >= b's units),
+        # so Bronze uses a bigger first number instead: 5-9 take away 1-4.
+        return (random_integer(5, 9), random_integer(1, 4))
     while True:
         a = random_integer(min_value, max_value)
         b = random_integer(min_value, max_value)
