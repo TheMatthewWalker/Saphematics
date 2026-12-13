@@ -1,95 +1,54 @@
-import library.lib_integers
-from os import system
+"""Small command-line front end for the question engine.
 
-while True:
+Run from the repository root:  python program.py
+The real product will be a website; this stays as a quick way to try generators.
+"""
 
-    system("clear||cls")
+import random
+import sys
+from pathlib import Path
 
-    # print the supported problem types
-    print("What type of problem would you like to generate?")
-    print("==============================================")
-    print("")
-    print("1. Addition without carry")
-    print("2. Addition with carry")
-    print("3. Subtraction without borrow")
-    print("4. Subtraction with borrow")
+sys.path.insert(0, str(Path(__file__).parent / "src"))
 
-    # check a valid menu choice is selected
+from saphematics_engine import QuestionSetSpec, all_generators, build_question_set  # noqa: E402
+
+
+def ask_int(prompt: str, low: int, high: int) -> int:
     while True:
-        print("")
-        problem_choice = input("Enter the number of your choice: ")
-        if problem_choice in ["1", "2", "3", "4"]:
-            break
-        else:
-            print("Invalid choice. Please select a valid problem type.")
-
-    system("clear||cls")
-
-    # print the supported difficulty levels
-    print("Select difficulty level:")
-    print("=======================")
-    print("")
-    print("1. Bronze (1-9)")
-    print("2. Silver (10-99)")
-    print("3. Gold (100-999)")
-    print("")
-
-    # check a valid difficulty level is selected
-    while True:
-        difficulty_choice = input("Enter the number of your choice: ")
-        print("================================")
-        if difficulty_choice in ["1", "2", "3"]:
-            break
-        else:
-            print("")
-            print("Invalid choice. Please select a valid difficulty level.")
-
-    prob_min, prob_max = library.lib_integers.difficulty_levels[difficulty_choice]
-
-    system("clear||cls")
-
-    while True:
-        try:
-            print("")
-            num_questions = int(input("Enter the number of questions: "))
-            if num_questions <= 0:
-                print("Please enter a positive integer.")
-                continue
-            break
-        except ValueError:
-            print("Invalid input. Please enter a valid integer.")
+        raw = input(prompt).strip()
+        if raw.isdigit() and low <= int(raw) <= high:
+            return int(raw)
+        print(f"Please enter a whole number from {low} to {high}.")
 
 
-    question_list = []
-    for x in range(num_questions):
-        if problem_choice == "1":
-            a, b = library.lib_integers.generate_int_addition_no_carry(prob_min, prob_max)
-            question_list.append([f"Question {x + 1}: {a} + {b} = ?", a + b,False])
-        elif problem_choice == "2":
-            a, b = library.lib_integers.generate_int_addition_with_carry(prob_min, prob_max)
-            question_list.append([f"Question {x + 1}: {a} + {b} = ?", a + b,False])
-        elif problem_choice == "3":
-            a, b = library.lib_integers.generate_int_subtraction_no_borrow(prob_min, prob_max)
-            question_list.append([f"Question {x + 1}: {a} - {b} = ?", a - b,False])
-        elif problem_choice == "4":
-            a, b = library.lib_integers.generate_int_subtraction_with_borrow(prob_min, prob_max)
-            question_list.append([f"Question {x + 1}: {a} - {b} = ?", a - b,False])
-        else:
-            print("Invalid problem choice. Exiting.")
-            exit(1)
+def main() -> None:
+    generators = all_generators()
+    print("Choose a topic:")
+    for i, gen in enumerate(generators, start=1):
+        print(f"  {i}. {gen.title}")
+    gen = generators[ask_int("Topic number: ", 1, len(generators)) - 1]
 
-    correct_count = 0
-    for question, answer, result in question_list:
-        print("")
-        print(question)
-        user_answer = input("Your answer: ")
-        if user_answer.strip() == str(answer):
+    print("\nDifficulty levels:")
+    for level, desc in gen.levels.items():
+        print(f"  {level}. {desc}")
+    levels = gen.supported_levels()
+    low = ask_int("Easiest level: ", levels[0], levels[-1])
+    high = ask_int("Hardest level: ", low, levels[-1])
+    count = ask_int("Number of questions: ", 1, 100)
+
+    spec = QuestionSetSpec((gen.id,), count, low, high, seed=random.randrange(2**32))
+    questions = build_question_set(spec)
+
+    score = 0
+    for n, q in enumerate(questions, start=1):
+        reply = input(f"\nQ{n}. {q.prompt} = ").strip()
+        if reply == q.answer:
             print("Correct!")
-            correct_count += 1
+            score += 1
         else:
-            print(f"Incorrect. The correct answer is {answer}.")
+            print(f"Not quite. The answer is {q.answer}.")
+    print(f"\nYou scored {score} out of {count}. (Set seed: {spec.seed})")
 
-    print("")
-    print(f"You answered {correct_count} out of {len(question_list)} questions correctly.")
 
-    input("Press Enter to restart...")
+if __name__ == "__main__":
+    main()
