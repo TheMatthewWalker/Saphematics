@@ -269,7 +269,8 @@ def _(q):
     else:
         body = q.answer.split(" = ", 1)[1]
         plus, minus = to_sympy(body.replace(r"\pm", "+")), to_sympy(body.replace(r"\pm", "-"))
-        assert sorted([sp.nsimplify(plus), sp.nsimplify(minus)], key=float) == [sp.nsimplify(r) for r in roots]
+        got = sorted([plus, minus], key=float)
+        assert all(sp.simplify(a - b) == 0 for a, b in zip(got, roots))
 
 
 @check("algebra.quadratics.complete_square")

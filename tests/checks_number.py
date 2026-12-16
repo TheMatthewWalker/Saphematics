@@ -335,7 +335,7 @@ def _(q):
 
 @check("number.indices.fractional")
 def _(q):
-    assert sp.nsimplify(to_sympy(q.prompt)) == to_sympy(q.answer)
+    assert sp.simplify(to_sympy(q.prompt) - to_sympy(q.answer)) == 0
     assert "frac" in q.prompt.split("^")[1]
     if q.level >= 3 and q.level != 4:
         assert "^{-" in q.prompt
@@ -368,8 +368,9 @@ def _(q):
 
 @check("number.standard_form.calculate")
 def _(q):
-    expected = to_sympy(re.sub(r"\\times 10\^\{(-?\d+)\}", r"\\times 10^{\1}", q.prompt))
-    assert sp.Rational(str(_sf(q.answer))) == sp.nsimplify(expected)
+    expected = to_sympy(q.prompt)  # exact: decimals are parsed as fractions
+    assert expected.is_Rational
+    assert sp.Rational(str(_sf(q.answer))) == expected
 
 
 # ---------------------------------------------------------------- surds
