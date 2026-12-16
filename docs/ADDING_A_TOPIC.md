@@ -47,20 +47,33 @@ Checklist:
 - [ ] No "retry until it fits" loops.
 - [ ] Exact arithmetic (`int`, `Fraction`, `Decimal`).
 - [ ] Each level's description says what a teacher will see.
+- [ ] A harder level never needs a different method (that is a new generator). See `docs/TOPIC_PLAN.md`.
 
-## 3. Write its property test
+## 3. Write its independent check
 
-Create `tests/topics/<strand>/test_<module>.py`. Use Hypothesis to try many
-seeds, and check the answer **independently**: work it out again from the
-printed prompt, by a different method from the generator's. Also check the
-level's rule (e.g. "denominators differ", "answer is greater than 1").
+Add a function to the matching `tests/checks_<strand>.py`:
 
-## 4. Run the tests
+```python
+@check("number.fractions.add_unlike")
+def _(q):
+    # work the answer out again from the PRINTED question, a different way
+    assert sp.simplify(to_sympy(q.prompt) - to_sympy(q.answer)) == 0
+    # and check this level's rule, so it never drifts into another topic
+    (a, d1), (b, d2) = _fraction_parts(q.prompt)
+    assert d1 != d2
+```
+
+`tests/test_independent.py` runs it over many random seeds and fails if any
+generator has no check. `tests/latex_check.py` has `to_sympy`, which turns
+our LaTeX back into SymPy.
+
+## 4. Refresh the catalogue and snapshots, then run the tests
 
 ```bash
 pip install -e ".[dev]"
+python tools/build_catalogue.py   # updates docs/TOPIC_CATALOGUE.md and tests/snapshots.json
 pytest
 ```
 
-The contract tests pick up the new generator automatically. Add a line to
-`tests/test_snapshots.py` with a hand-checked fixed-seed question.
+If you change what an existing generator prints for a given seed, bump its
+`version` first: saved worksheets depend on seeds giving the same questions.
