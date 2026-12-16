@@ -139,11 +139,9 @@ thousands of random questions, not just by eye.
 
 ## 4. Open questions for you
 
-1. **Level names.** Numbers (1 to 5) or names (for example Bronze, Silver,
-   Gold)? The engine works either way; it is only a label.
-2. **Topic order.** The catalogue groups topics by strand. Do you want a
-   default teaching order (for example the order in your scheme of work) for
-   the topic picker?
+1. **Level names.** Decided: levels are numbered 1 to 5.
+2. **Topic order.** The catalogue groups topics by strand. A default teaching
+   order for the topic picker is to be confirmed.
 3. **Next batch.** Bounds in calculations, iteration, best buys, exchange
    rates and non-linear simultaneous equations are the remaining text-only
    topics. Everything else left needs diagrams, which belongs with the
