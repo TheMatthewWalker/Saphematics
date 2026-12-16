@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="188" height="392" viewBox="-6.0 -6.0 188 392">
+<defs>
+</defs>
+<path d="M30.0,350.0 L30.0,162.70471204423941" stroke="#1d2433" stroke-width="1.2" />
+<path d="M30.0,162.70471204423941 L34.0,169.70471204423941 L26.0,169.70471204423941 Z" fill="#1d2433" />
+<text x="30.0" y="152.70471204423941" font-size="13" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">N</text>
+<path d="M30.0,350.0 L146.4704749651848,30.0" stroke="#1d2433" stroke-width="1.8" />
+<path d="M45.04888630632942,308.65352468542005 L42.12804365594796,307.70448537871397 L39.148114395981416,306.96150556771255 L36.12361644224288,306.42820497537093 L33.06928484474152,306.10718178856774 L30.000000000000004,306.0" fill="none" stroke="#1d2433" stroke-width="1.4" />
+<text x="41.02665928185008" y="287.4647076837248" font-size="15" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">20°</text>
+<circle cx="30.0" cy="350.0" r="3.2" fill="#1d2433" />
+<text x="26.874332801995255" y="367.72653955421976" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">A</text>
+<circle cx="146.4704749651848" cy="30.0" r="3.2" fill="#1d2433" />
+<text x="153.7910597928306" y="15.77294697482146" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">B</text>
+</svg>

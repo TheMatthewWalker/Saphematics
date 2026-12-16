@@ -9,6 +9,7 @@ per level, so a teacher can review the whole question bank in one place.
 
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
 from collections import defaultdict
@@ -57,9 +58,28 @@ def catalogue() -> str:
                     q = g.generate(lvl, EXAMPLE_SEED)
                     ex = " ".join(p for p in (q.instruction, f"${q.prompt}$" if q.prompt else "") if p)
                     ex = ex.replace("\\(", "$").replace("\\)", "$").replace("|", "\\|")
+                    if g.has_diagram:
+                        ex += " " + " ".join(f"![diagram](diagrams/{name})" for name in example_names(g, lvl))
                     out.append(f"| {lvl} | {desc} | {ex} | ${q.answer}$ |".replace("\n", " "))
                 out.append("")
     return "\n".join(out) + "\n"
+
+
+def diagram_hash(diagram) -> str:
+    """Fingerprint of a diagram, with coordinates rounded so that the last
+    floating-point digit on another machine cannot change it."""
+
+    def tidy(x):
+        if isinstance(x, float):
+            return round(x, 6) + 0.0
+        if isinstance(x, dict):
+            return {k: tidy(v) for k, v in x.items()}
+        if isinstance(x, (list, tuple)):
+            return [tidy(v) for v in x]
+        return x
+
+    text = json.dumps(tidy(diagram.to_json()), sort_keys=True, ensure_ascii=False)
+    return hashlib.sha256(text.encode()).hexdigest()[:16]
 
 
 def snapshots() -> str:
@@ -72,14 +92,46 @@ def snapshots() -> str:
                 for lvl in g.supported_levels()
             },
         }
+        if g.has_diagram:
+            data[g.id]["diagrams"] = {
+                str(lvl): [diagram_hash(g.draw(g.generate(lvl, s))) for s in SNAPSHOT_SEEDS] for lvl in g.supported_levels()
+            }
     return json.dumps(data, indent=1, ensure_ascii=False, sort_keys=True) + "\n"
 
 
 TARGETS = {ROOT / "docs" / "TOPIC_CATALOGUE.md": catalogue, ROOT / "tests" / "snapshots.json": snapshots}
 
 
+DIAGRAMS = ROOT / "docs" / "diagrams"
+
+
+def example_names(g, level: int) -> list[str]:
+    d = g.draw(g.generate(level, EXAMPLE_SEED))
+    return [f"{g.id}.{level}.{i}.svg" for i in range(len(d.scenes))]
+
+
+def write_examples() -> list[str]:
+    """Answer-key SVG of every diagram example in the catalogue. Returns the
+    file names (the --check run only checks they exist: font rendering can
+    differ between matplotlib versions)."""
+    from saphematics_engine.diagrams import render_svgs
+
+    names = []
+    for g in all_generators():
+        if not g.has_diagram:
+            continue
+        for lvl in g.supported_levels():
+            d = g.draw(g.generate(lvl, EXAMPLE_SEED))
+            for name, svg in zip(example_names(g, lvl), render_svgs(d, answers=True)):
+                names.append(name)
+                if "--check" not in sys.argv:
+                    DIAGRAMS.mkdir(parents=True, exist_ok=True)
+                    (DIAGRAMS / name).write_text(svg, encoding="utf-8")
+    return names
+
+
 def main() -> int:
-    stale = []
+    stale = [n for n in write_examples() if not (DIAGRAMS / n).exists()]
     for path, make in TARGETS.items():
         text = make()
         if "--check" in sys.argv:

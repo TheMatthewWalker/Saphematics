@@ -10,6 +10,7 @@ import pytest
 from hypothesis import HealthCheck, given, settings, strategies as st
 
 import checks_algebra  # noqa: F401  (registers checks)
+import checks_diagrams  # noqa: F401
 import checks_geometry  # noqa: F401
 import checks_number  # noqa: F401
 import checks_ratio  # noqa: F401

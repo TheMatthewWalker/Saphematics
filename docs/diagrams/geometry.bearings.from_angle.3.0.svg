@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="341" height="392" viewBox="-6.0 -6.0 341 392">
+<defs>
+</defs>
+<path d="M298.5118819767297,350.0 L298.5118819767297,120.2483170775189" stroke="#1d2433" stroke-width="1.2" />
+<path d="M298.5118819767297,120.2483170775189 L302.5118819767297,127.2483170775189 L294.5118819767297,127.2483170775189 Z" fill="#1d2433" />
+<text x="298.5118819767297" y="110.2483170775189" font-size="13" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">N</text>
+<path d="M298.5118819767297,350.0 L30.0,30.0" stroke="#1d2433" stroke-width="1.8" />
+<path d="M298.5118819767297,328.0 L296.9772395543589,328.05359089428384 L295.45007375560823,328.21410248768547 L293.93782477873896,328.48075278385625 L292.4478601487557,328.852242689357 L290.98743882356496,329.32676234271 L289.56367582906205,329.9019999318628 L288.18350759544006,330.5751529571036 L286.85365816359916,331.3429418845586 L285.5806064262953,332.20162612375117 L284.37055456362583,333.1470222513825" fill="none" stroke="#1d2433" stroke-width="1.4" />
+<text x="284.31804602871443" y="311.0027562373848" font-size="15" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">40°</text>
+<circle cx="298.5118819767297" cy="350.0" r="3.2" fill="#1d2433" />
+<text x="304.66824455659173" y="366.91446717414635" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">A</text>
+<circle cx="30.0" cy="30.0" r="3.2" fill="#1d2433" />
+<text x="17.285513218140967" y="20.28702795875887" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">B</text>
+</svg>

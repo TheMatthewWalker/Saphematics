@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="392" height="392" viewBox="-6.0 -6.0 392 392">
+<defs>
+</defs>
+<circle cx="190.0" cy="190.0" r="160.0" fill="none" stroke="#1d2433" stroke-width="1.8" />
+<path d="M264.6666666666667,350.0 L108.47592808089139,350.0" stroke="#1d2433" stroke-width="1.8" />
+<path d="M190.0,190.0 L190.0,350.0" stroke="#1d2433" stroke-width="1.8" />
+<path d="M190.0,190.0 L108.47592808089139,350.0" stroke="#1d2433" stroke-width="1.8" />
+<path d="M175.20327260108144,219.04021264021347 L177.52735479698967,220.11162920777528 L179.92833499814986,220.99739756813835 L182.39141036321493,221.69205666481318 L184.90139521350358,222.19132369347116 L187.44281465775913,222.4921205068575 L190.0,222.5925925925926" fill="none" stroke="#1d2433" stroke-width="1.4" />
+<text x="177.8392257680248" y="240.65327011256787" font-size="15" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">27°</text>
+<path d="M130.47592808089138,350.0 L130.41684657982947,348.3887596631921 L130.23991940607715,346.78617337162694 L129.94609684354384,345.2008486892761 L129.53695702659687,343.64130046722164 L129.01469746382983,342.1159051100034 L128.3821232351438,340.6328555855684 L127.64263192553557,339.2001174204669 L126.80019537651359,337.82538591664644 L125.85933835315657,336.51604481963454 L124.82511424139406,335.27912666010513 L123.70307790604033,334.12127498183605 L122.49925585536256,333.04870865893264 L121.22011387243033,332.0671884939718 L119.87252228710025,331.1819862764689 L118.46371907516142,330.3978564678559" fill="none" stroke="#1d2433" stroke-width="1.4" />
+<text x="143.8604949015862" y="328.31630956428813" font-size="15" fill="#1f6f8b" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">63°</text>
+<circle cx="190.0" cy="190.0" r="3.2" fill="#1d2433" />
+<text x="194.2020165494063" y="172.49734143284184" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">O</text>
+<circle cx="190.0" cy="350.0" r="3.2" fill="#1d2433" />
+<text x="190.68511158167516" y="365.98532521160126" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">T</text>
+<circle cx="108.47592808089139" cy="350.0" r="3.2" fill="#1d2433" />
+<text x="93.12840512251773" y="359.40497416488705" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">P</text>
+</svg>

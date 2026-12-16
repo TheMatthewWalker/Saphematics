@@ -778,6 +778,61 @@
   },
   "version": 1
  },
+ "algebra.graphs.equation_from_graph": {
+  "diagrams": {
+   "1": [
+    "0d978b74cf324cd8",
+    "2770b058057c5aac"
+   ],
+   "2": [
+    "bb569cf40d5127c2",
+    "c41bd45583be53f8"
+   ],
+   "3": [
+    "93b1c81ed4e7fa68",
+    "b67fd35cfe1d13c6"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Work out the equation of the straight line. Give your answer in the form \\(y = mx + c\\).",
+     "",
+     "y = x"
+    ],
+    [
+     "Work out the equation of the straight line. Give your answer in the form \\(y = mx + c\\).",
+     "",
+     "y = x + 2"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the equation of the straight line. Give your answer in the form \\(y = mx + c\\).",
+     "",
+     "y = -2x + 1"
+    ],
+    [
+     "Work out the equation of the straight line. Give your answer in the form \\(y = mx + c\\).",
+     "",
+     "y = -3x - 1"
+    ]
+   ],
+   "3": [
+    [
+     "Work out the equation of the straight line. Give your answer in the form \\(y = mx + c\\).",
+     "",
+     "y = -\\frac{3}{2}x - 1"
+    ],
+    [
+     "Work out the equation of the straight line. Give your answer in the form \\(y = mx + c\\).",
+     "",
+     "y = \\frac{1}{2}x + 1"
+    ]
+   ]
+  },
+  "version": 1
+ },
  "algebra.graphs.equation_of_line": {
   "levels": {
    "1": [
@@ -814,6 +869,61 @@
      "A straight line passes through \\((4, 13)\\) and \\((6, 16)\\). Find its equation.",
      "",
      "y = \\frac{3}{2}x + 7"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.graphs.gradient_from_graph": {
+  "diagrams": {
+   "1": [
+    "071bf4c36f0b833d",
+    "97893b4f0014c2fb"
+   ],
+   "2": [
+    "2f46298347e31902",
+    "9daf73b616deea8a"
+   ],
+   "3": [
+    "543fa277533d9d4b",
+    "6e4e3a8d718feef4"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Work out the gradient of the straight line.",
+     "",
+     "1"
+    ],
+    [
+     "Work out the gradient of the straight line.",
+     "",
+     "1"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the gradient of the straight line.",
+     "",
+     "-1"
+    ],
+    [
+     "Work out the gradient of the straight line.",
+     "",
+     "-1"
+    ]
+   ],
+   "3": [
+    [
+     "Work out the gradient of the straight line.",
+     "",
+     "-\\frac{3}{2}"
+    ],
+    [
+     "Work out the gradient of the straight line.",
+     "",
+     "\\frac{1}{2}"
     ]
    ]
   },
@@ -954,6 +1064,84 @@
      "Find the equation of the line that is perpendicular to \\(y = x - 1\\) and passes through \\((4, 0)\\).",
      "",
      "y = -x + 4"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.graphs.table_linear": {
+  "diagrams": {
+   "1": [
+    "dbd418c49b6eea40",
+    "c8d5033461a4cb3a"
+   ],
+   "2": [
+    "7570ab4c1517ac58",
+    "c8222e022f46a716"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Complete the table of values for \\(y = x + 4\\), then draw the graph.",
+     "",
+     "2,\\quad 3,\\quad 4,\\quad 5,\\quad 6,\\quad 7"
+    ],
+    [
+     "Complete the table of values for \\(y = x + 2\\), then draw the graph.",
+     "",
+     "0,\\quad 1,\\quad 2,\\quad 3,\\quad 4,\\quad 5"
+    ]
+   ],
+   "2": [
+    [
+     "Complete the table of values for \\(y = -2x - 2\\), then draw the graph.",
+     "",
+     "2,\\quad 0,\\quad -2,\\quad -4,\\quad -6,\\quad -8"
+    ],
+    [
+     "Complete the table of values for \\(y = -3x + 2\\), then draw the graph.",
+     "",
+     "8,\\quad 5,\\quad 2,\\quad -1,\\quad -4,\\quad -7"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.graphs.table_quadratic": {
+  "diagrams": {
+   "1": [
+    "739fcfb2fbf352a9",
+    "363fda496d24f9be"
+   ],
+   "2": [
+    "97706b15e0976448",
+    "8e4f303189eb6d04"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Complete the table of values for \\(y = x^{2} - 3\\), then draw the graph.",
+     "",
+     "6,\\quad 1,\\quad -2,\\quad -3,\\quad -2,\\quad 1,\\quad 6"
+    ],
+    [
+     "Complete the table of values for \\(y = x^{2} - 4\\), then draw the graph.",
+     "",
+     "5,\\quad 0,\\quad -3,\\quad -4,\\quad -3,\\quad 0,\\quad 5"
+    ]
+   ],
+   "2": [
+    [
+     "Complete the table of values for \\(y = x^{2} - 2x - 4\\), then draw the graph.",
+     "",
+     "11,\\quad 4,\\quad -1,\\quad -4,\\quad -5,\\quad -4,\\quad -1"
+    ],
+    [
+     "Complete the table of values for \\(y = x^{2} - 3x\\), then draw the graph.",
+     "",
+     "18,\\quad 10,\\quad 4,\\quad 0,\\quad -2,\\quad -2,\\quad 0"
     ]
    ]
   },
@@ -1842,6 +2030,286 @@
   },
   "version": 1
  },
+ "geometry.bearings.back_bearing": {
+  "diagrams": {
+   "1": [
+    "72bbeba77f358ba4",
+    "791c619c3ad75860"
+   ],
+   "2": [
+    "0760ab168679f7c7",
+    "3cabb63070cd9f8a"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "The bearing of B from A is \\(044^{\\circ}\\). Work out the bearing of A from B.",
+     "",
+     "224^{\\circ}"
+    ],
+    [
+     "The bearing of B from A is \\(040^{\\circ}\\). Work out the bearing of A from B.",
+     "",
+     "220^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "The bearing of B from A is \\(224^{\\circ}\\). Work out the bearing of A from B.",
+     "",
+     "044^{\\circ}"
+    ],
+    [
+     "The bearing of B from A is \\(220^{\\circ}\\). Work out the bearing of A from B.",
+     "",
+     "040^{\\circ}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.bearings.from_angle": {
+  "diagrams": {
+   "1": [
+    "4c96d9787998bb83",
+    "22677d28b1691862"
+   ],
+   "2": [
+    "4dbc4459dac994b4",
+    "4b7b83a08e47fdd0"
+   ],
+   "3": [
+    "8275728994b2be96",
+    "fef671cfb3af87dd"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Work out the bearing of B from A.",
+     "",
+     "022^{\\circ}"
+    ],
+    [
+     "Work out the bearing of B from A.",
+     "",
+     "020^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the bearing of B from A.",
+     "",
+     "112^{\\circ}"
+    ],
+    [
+     "Work out the bearing of B from A.",
+     "",
+     "110^{\\circ}"
+    ]
+   ],
+   "3": [
+    [
+     "Work out the bearing of B from A.",
+     "",
+     "316^{\\circ}"
+    ],
+    [
+     "Work out the bearing of B from A.",
+     "",
+     "320^{\\circ}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.circle_theorems.alternate_segment": {
+  "diagrams": {
+   "1": [
+    "174bcf13b54b8cf0",
+    "e787fbea7b486bc7"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "The line through \\(A\\) is a tangent to the circle. Work out the size of the angle marked \\(x\\).",
+     "",
+     "33^{\\circ}"
+    ],
+    [
+     "The line through \\(A\\) is a tangent to the circle. Work out the size of the angle marked \\(x\\).",
+     "",
+     "32^{\\circ}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.circle_theorems.angle_at_centre": {
+  "diagrams": {
+   "1": [
+    "202b91312b3f1fa3",
+    "4a5f5666a0ac85d8"
+   ],
+   "2": [
+    "f2ad374511aa1707",
+    "2525c5d3aafbbb15"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Work out the size of the angle marked \\(x\\).",
+     "",
+     "74^{\\circ}"
+    ],
+    [
+     "Work out the size of the angle marked \\(x\\).",
+     "",
+     "70^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the size of the angle marked \\(x\\).",
+     "",
+     "37^{\\circ}"
+    ],
+    [
+     "Work out the size of the angle marked \\(x\\).",
+     "",
+     "35^{\\circ}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.circle_theorems.cyclic_quadrilateral": {
+  "diagrams": {
+   "1": [
+    "9d13e977f473f73b",
+    "f50b82882a4bb552"
+   ],
+   "2": [
+    "e1e48a6a466a8705",
+    "d191a306b54bf9cd"
+   ],
+   "3": [
+    "03a9d6aa00c6eba1",
+    "52bc419d4c4bac46"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Work out the size of the angle marked \\(x\\).",
+     "",
+     "70^{\\circ}"
+    ],
+    [
+     "Work out the size of the angle marked \\(x\\).",
+     "",
+     "77^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the sizes of the angles marked \\(x\\) and \\(y\\).",
+     "",
+     "x = 70^{\\circ},\\quad y = 96^{\\circ}"
+    ],
+    [
+     "Work out the sizes of the angles marked \\(x\\) and \\(y\\).",
+     "",
+     "x = 77^{\\circ},\\quad y = 88^{\\circ}"
+    ]
+   ],
+   "3": [
+    [
+     "Work out the value of \\(x\\).",
+     "",
+     "x = 7"
+    ],
+    [
+     "Work out the value of \\(x\\).",
+     "",
+     "x = 6"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.circle_theorems.same_segment": {
+  "diagrams": {
+   "1": [
+    "ccebb06d8b5bbd8f",
+    "d8555fb2a09ee829"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Work out the size of the angle marked \\(x\\).",
+     "",
+     "28^{\\circ}"
+    ],
+    [
+     "Work out the size of the angle marked \\(x\\).",
+     "",
+     "27^{\\circ}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.circle_theorems.semicircle": {
+  "diagrams": {
+   "1": [
+    "85e31bfc1971097f",
+    "505e25dd5fc82cee"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "\\(AB\\) is a diameter of the circle with centre \\(O\\). Work out the size of the angle marked \\(x\\).",
+     "",
+     "67^{\\circ}"
+    ],
+    [
+     "\\(AB\\) is a diameter of the circle with centre \\(O\\). Work out the size of the angle marked \\(x\\).",
+     "",
+     "68^{\\circ}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.circle_theorems.tangent_radius": {
+  "diagrams": {
+   "1": [
+    "9fad15fb5f5c29e3",
+    "f1931186c50b2a0e"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "\\(PT\\) is a tangent to the circle with centre \\(O\\). Work out the size of the angle marked \\(x\\).",
+     "",
+     "62^{\\circ}"
+    ],
+    [
+     "\\(PT\\) is a tangent to the circle with centre \\(O\\). Work out the size of the angle marked \\(x\\).",
+     "",
+     "63^{\\circ}"
+    ]
+   ]
+  },
+  "version": 1
+ },
  "geometry.circles.arc_sector": {
   "levels": {
    "1": [
@@ -1960,6 +2428,171 @@
      "A circle has diameter \\(8\\) cm. Work out its circumference. Give your answer to 1 decimal place.",
      "",
      "25.1\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.parallel_lines.alternate": {
+  "diagrams": {
+   "1": [
+    "dcc1e155b65fa45c",
+    "00571f911e15eb3e"
+   ],
+   "2": [
+    "8095748129e6d916",
+    "1706862a99b021d3"
+   ],
+   "3": [
+    "d8916ee3e11c30b0",
+    "d551a1afdb263111"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "The lines marked with arrows are parallel. Work out the size of the angle marked \\(x\\).",
+     "",
+     "42^{\\circ}"
+    ],
+    [
+     "The lines marked with arrows are parallel. Work out the size of the angle marked \\(x\\).",
+     "",
+     "140^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "The lines marked with arrows are parallel. Work out the value of \\(x\\).",
+     "",
+     "x = 9"
+    ],
+    [
+     "The lines marked with arrows are parallel. Work out the value of \\(x\\).",
+     "",
+     "x = 10"
+    ]
+   ],
+   "3": [
+    [
+     "The lines marked with arrows are parallel. Work out the value of \\(x\\).",
+     "",
+     "x = 9"
+    ],
+    [
+     "The lines marked with arrows are parallel. Work out the value of \\(x\\).",
+     "",
+     "x = 10"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.parallel_lines.co_interior": {
+  "diagrams": {
+   "1": [
+    "691140beb44dc10a",
+    "c77de0f07ed2175c"
+   ],
+   "2": [
+    "523d5e821db52415",
+    "2c65de8672f8a203"
+   ],
+   "3": [
+    "5984925258627488",
+    "125ac5824546817b"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "The lines marked with arrows are parallel. Work out the size of the angle marked \\(x\\).",
+     "",
+     "138^{\\circ}"
+    ],
+    [
+     "The lines marked with arrows are parallel. Work out the size of the angle marked \\(x\\).",
+     "",
+     "140^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "The lines marked with arrows are parallel. Work out the value of \\(x\\).",
+     "",
+     "x = 9"
+    ],
+    [
+     "The lines marked with arrows are parallel. Work out the value of \\(x\\).",
+     "",
+     "x = 10"
+    ]
+   ],
+   "3": [
+    [
+     "The lines marked with arrows are parallel. Work out the value of \\(x\\).",
+     "",
+     "x = 9"
+    ],
+    [
+     "The lines marked with arrows are parallel. Work out the value of \\(x\\).",
+     "",
+     "x = 10"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.parallel_lines.corresponding": {
+  "diagrams": {
+   "1": [
+    "94154c50910c753a",
+    "ca6c3c3eb9095e3f"
+   ],
+   "2": [
+    "96dc5dd384391072",
+    "b27b45ca669bbace"
+   ],
+   "3": [
+    "4fec2dad04672979",
+    "4f6ef67da4b2e387"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "The lines marked with arrows are parallel. Work out the size of the angle marked \\(x\\).",
+     "",
+     "42^{\\circ}"
+    ],
+    [
+     "The lines marked with arrows are parallel. Work out the size of the angle marked \\(x\\).",
+     "",
+     "40^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "The lines marked with arrows are parallel. Work out the value of \\(x\\).",
+     "",
+     "x = 9"
+    ],
+    [
+     "The lines marked with arrows are parallel. Work out the value of \\(x\\).",
+     "",
+     "x = 10"
+    ]
+   ],
+   "3": [
+    [
+     "The lines marked with arrows are parallel. Work out the value of \\(x\\).",
+     "",
+     "x = 9"
+    ],
+    [
+     "The lines marked with arrows are parallel. Work out the value of \\(x\\).",
+     "",
+     "x = 10"
     ]
    ]
   },
@@ -2187,6 +2820,272 @@
   },
   "version": 1
  },
+ "geometry.similarity.missing_sides": {
+  "diagrams": {
+   "1": [
+    "b3da2e0078ceacbd",
+    "2d4a4a296d3d8900"
+   ],
+   "2": [
+    "1da4efdcfc93045a",
+    "924773d9daf1887f"
+   ],
+   "3": [
+    "e4e160900a1e4c58",
+    "79ef4e7397a21f55"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Triangles \\(ABC\\) and \\(DEF\\) are similar. Equal angles are marked the same. Work out the lengths of the sides marked \\(x\\) and \\(y\\).",
+     "",
+     "x = 14\\ \\text{cm},\\quad y = 10\\ \\text{cm}"
+    ],
+    [
+     "Triangles \\(ABC\\) and \\(DEF\\) are similar. Equal angles are marked the same. Work out the lengths of the sides marked \\(x\\) and \\(y\\).",
+     "",
+     "x = 10\\ \\text{cm},\\quad y = 7\\ \\text{cm}"
+    ]
+   ],
+   "2": [
+    [
+     "Triangles \\(ABC\\) and \\(DEF\\) are similar. Equal angles are marked the same. Work out the lengths of the sides marked \\(x\\) and \\(y\\).",
+     "",
+     "x = 10.5\\ \\text{cm},\\quad y = 10\\ \\text{cm}"
+    ],
+    [
+     "Triangles \\(ABC\\) and \\(DEF\\) are similar. Equal angles are marked the same. Work out the lengths of the sides marked \\(x\\) and \\(y\\).",
+     "",
+     "x = 17.5\\ \\text{cm},\\quad y = 7\\ \\text{cm}"
+    ]
+   ],
+   "3": [
+    [
+     "Triangles \\(ABC\\) and \\(DEF\\) are similar. Equal angles are marked the same. Work out the lengths of the sides marked \\(x\\) and \\(y\\).",
+     "",
+     "x = 10.5\\ \\text{cm},\\quad y = 10\\ \\text{cm}"
+    ],
+    [
+     "Triangles \\(ABC\\) and \\(DEF\\) are similar. Equal angles are marked the same. Work out the lengths of the sides marked \\(x\\) and \\(y\\).",
+     "",
+     "x = 12.5\\ \\text{cm},\\quad y = 7\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.sine_cosine.area_sine": {
+  "diagrams": {
+   "1": [
+    "46a387778ab64ab0",
+    "95f428d624f0bdad"
+   ],
+   "2": [
+    "f9b130329d8461da",
+    "f5845d9b28336c11"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Work out the area of the triangle. Give your answer to 1 decimal place.",
+     "",
+     "27.9\\ \\text{cm}^2\\text{}"
+    ],
+    [
+     "Work out the area of the triangle. Give your answer to 1 decimal place.",
+     "",
+     "44.2\\ \\text{cm}^2\\text{}"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the area of the triangle. Give your answer to 1 decimal place.",
+     "",
+     "35.4\\ \\text{cm}^2\\text{}"
+    ],
+    [
+     "Work out the area of the triangle. Give your answer to 1 decimal place.",
+     "",
+     "25.5\\ \\text{cm}^2\\text{}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.sine_cosine.cosine_rule_angle": {
+  "diagrams": {
+   "1": [
+    "6520bff463d04988",
+    "20bc8a273551942e"
+   ],
+   "2": [
+    "f1795517bfea6f02",
+    "8afb2fcd949a2d36"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Work out the size of the angle marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "86.7^{\\circ}"
+    ],
+    [
+     "Work out the size of the angle marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "73.9^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the size of the angle marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "97.4^{\\circ}"
+    ],
+    [
+     "Work out the size of the angle marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "134.4^{\\circ}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.sine_cosine.cosine_rule_side": {
+  "diagrams": {
+   "1": [
+    "803131d19223a10a",
+    "0af692a49f3f7391"
+   ],
+   "2": [
+    "ec1063b764597406",
+    "de101f44a49331f9"
+   ],
+   "3": [
+    "4d47e45e01d1833d",
+    "3d3084ea1b3564bc"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Work out the length of the side marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "9.6\\ \\text{cm}"
+    ],
+    [
+     "Work out the length of the side marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "7.2\\ \\text{cm}"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the length of the side marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "14.9\\ \\text{cm}"
+    ],
+    [
+     "Work out the length of the side marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "16.4\\ \\text{cm}"
+    ]
+   ],
+   "3": [
+    [
+     "Work out the length of the side marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "7.1\\ \\text{cm}"
+    ],
+    [
+     "Work out the length of the side marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "5.0\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.sine_cosine.sine_rule_angle": {
+  "diagrams": {
+   "1": [
+    "1219e96ac9838cb0",
+    "ec72c9d11137b8b2"
+   ],
+   "2": [
+    "5ea30d8434b19456",
+    "cb4ec188907c3867"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Work out the size of the angle marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "23.2^{\\circ}"
+    ],
+    [
+     "Work out the size of the angle marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "39.1^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the size of the angle marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "30.6^{\\circ}"
+    ],
+    [
+     "Work out the size of the angle marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "28.7^{\\circ}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.sine_cosine.sine_rule_side": {
+  "diagrams": {
+   "1": [
+    "56b5fca211e5ecee",
+    "0b5b8cb9dbb75fc7"
+   ],
+   "2": [
+    "896cc4e6a7bc511e",
+    "1ec483370341f3b1"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Work out the length of the side marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "8.1\\ \\text{cm}"
+    ],
+    [
+     "Work out the length of the side marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "25.6\\ \\text{cm}"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the length of the side marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "8.5\\ \\text{cm}"
+    ],
+    [
+     "Work out the length of the side marked \\(x\\). Give your answer to 1 decimal place.",
+     "",
+     "21.7\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
  "geometry.surface_area.cuboid": {
   "levels": {
    "1": [
@@ -2211,6 +3110,226 @@
      "A cuboid has length \\(5.1\\) cm, width \\(10.2\\) cm, height \\(14.9\\) cm. Work out its surface area.",
      "",
      "559.98\\ \\text{cm²}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.transformations.enlargement": {
+  "diagrams": {
+   "1": [
+    "6da734cb94e07fd2",
+    "f526aa2fd86c15e5"
+   ],
+   "2": [
+    "312bd194946c23ec",
+    "99a0a36ed7052b62"
+   ],
+   "3": [
+    "cbd5e4fbeb5a24f8",
+    "5b450124630d5e2a"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Enlarge shape A by scale factor \\(2\\), centre \\((-1, 6)\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(3, 4),\\quad Q'(7, 4),\\quad R'(7, 8)"
+    ],
+    [
+     "Enlarge shape A by scale factor \\(2\\), centre \\((1, 3)\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(3, 1),\\quad Q'(7, 1),\\quad R'(7, 3),\\quad S'(3, 5)"
+    ]
+   ],
+   "2": [
+    [
+     "Enlarge shape A by scale factor \\(\\frac{1}{2}\\), centre \\((-7, -1)\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(-6, -1),\\quad Q'(-4, -1),\\quad R'(-4, 1)"
+    ],
+    [
+     "Enlarge shape A by scale factor \\(\\frac{1}{2}\\), centre \\((0, 2)\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(2, 3),\\quad Q'(4, 3),\\quad R'(4, 5)"
+    ]
+   ],
+   "3": [
+    [
+     "Enlarge shape A by scale factor \\(-1\\), centre \\((3, 5)\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(1, 6),\\quad Q'(-1, 6),\\quad R'(-1, 4)"
+    ],
+    [
+     "Enlarge shape A by scale factor \\(-1\\), centre \\((4, 2)\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(3, 3),\\quad Q'(1, 3),\\quad R'(1, 2),\\quad S'(3, 1)"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.transformations.reflection": {
+  "diagrams": {
+   "1": [
+    "72ebae89a66f7a73",
+    "58381b8bd3347035"
+   ],
+   "2": [
+    "f7a6757f3ba08f62",
+    "a778185a5c0d4f1a"
+   ],
+   "3": [
+    "0921ab48690a1bbc",
+    "28ade80bbdd3321d"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Reflect shape A in the y-axis. Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(5, -5),\\quad Q'(2, -5),\\quad R'(4, -3)"
+    ],
+    [
+     "Reflect shape A in the x-axis. Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(2, 4),\\quad Q'(4, 4),\\quad R'(2, 1)"
+    ]
+   ],
+   "2": [
+    [
+     "Reflect shape A in the line \\(x = 1\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(6, 1),\\quad Q'(3, 1),\\quad R'(5, 3)"
+    ],
+    [
+     "Reflect shape A in the line \\(y = -2\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(3, -3),\\quad Q'(5, -3),\\quad R'(3, -6)"
+    ]
+   ],
+   "3": [
+    [
+     "Reflect shape A in the line \\(y = x\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(-6, 0),\\quad Q'(-6, 3),\\quad R'(-4, 1)"
+    ],
+    [
+     "Reflect shape A in the line \\(y = -x\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(-3, -2),\\quad Q'(-3, -4),\\quad R'(-6, -2)"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.transformations.rotation": {
+  "diagrams": {
+   "1": [
+    "a429084e607c7ef0",
+    "9bc3fe37b6a79c72"
+   ],
+   "2": [
+    "8febcc5f5460e524",
+    "d6b82f843dc9d668"
+   ],
+   "3": [
+    "6202bf3e418ce9d1",
+    "3708f6e9803e093d"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Rotate shape A 180° about the origin. Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(-1, 2),\\quad Q'(-4, 2),\\quad R'(-2, 0)"
+    ],
+    [
+     "Rotate shape A 180° about the origin. Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(-2, 0),\\quad Q'(-4, 0),\\quad R'(-2, -3)"
+    ]
+   ],
+   "2": [
+    [
+     "Rotate shape A 90° anticlockwise about the origin. Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(1, -4),\\quad Q'(4, -4),\\quad R'(2, -2)"
+    ],
+    [
+     "Rotate shape A 90° clockwise about the origin. Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(-1, 3),\\quad Q'(-3, 3),\\quad R'(-1, 0)"
+    ]
+   ],
+   "3": [
+    [
+     "Rotate shape A 90° anticlockwise about the point \\((-2, 1)\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(-1, 3),\\quad Q'(2, 3),\\quad R'(0, 5)"
+    ],
+    [
+     "Rotate shape A 90° anticlockwise about the point \\((1, -2)\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(3, -2),\\quad Q'(5, -2),\\quad R'(3, 1)"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.transformations.translation": {
+  "diagrams": {
+   "1": [
+    "f44542a6abfe81c6",
+    "8754827f43e77167"
+   ],
+   "2": [
+    "978e7668aa9a5b38",
+    "45bd78c6ac060a2d"
+   ],
+   "3": [
+    "1de9973a83db625b",
+    "0a212b9833cb5a0b"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Translate shape A by the vector \\(\\begin{pmatrix} 5 \\\\ 1 \\end{pmatrix}\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(1, -4),\\quad Q'(4, -4),\\quad R'(2, -2)"
+    ],
+    [
+     "Translate shape A by the vector \\(\\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix}\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(-2, 0),\\quad Q'(0, 0),\\quad R'(-2, 3)"
+    ]
+   ],
+   "2": [
+    [
+     "Translate shape A by the vector \\(\\begin{pmatrix} -5 \\\\ 5 \\end{pmatrix}\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(-3, 2),\\quad Q'(0, 2),\\quad R'(-2, 4)"
+    ],
+    [
+     "Translate shape A by the vector \\(\\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}\\). Write down the coordinates of the vertices of the image.",
+     "",
+     "P'(-4, -3),\\quad Q'(-2, -3),\\quad R'(-4, 0)"
+    ]
+   ],
+   "3": [
+    [
+     "Shape A is translated onto shape B. Write down the column vector of the translation.",
+     "",
+     "\\begin{pmatrix} -5 \\\\ 5 \\end{pmatrix}"
+    ],
+    [
+     "Shape A is translated onto shape B. Write down the column vector of the translation.",
+     "",
+     "\\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}"
     ]
    ]
   },
@@ -5368,6 +6487,295 @@
   },
   "version": 1
  },
+ "probability.sample_space.two_events": {
+  "diagrams": {
+   "1": [
+    "090a15dba5b16696",
+    "cfd8b72e2509c782"
+   ],
+   "2": [
+    "9d70fb0c6d03c135",
+    "0fbeadc2fecced30"
+   ],
+   "3": [
+    "deb98bcc9f9e9847",
+    "b6d51632a50476ef"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Two fair six-sided dice are rolled and the scores are added. The sample-space diagram shows every outcome. Work out the probability that the total is 5.",
+     "",
+     "\\frac{1}{9}"
+    ],
+    [
+     "Two fair six-sided dice are rolled and the scores are added. The sample-space diagram shows every outcome. Work out the probability that the total is 4.",
+     "",
+     "\\frac{1}{12}"
+    ]
+   ],
+   "2": [
+    [
+     "Two fair six-sided dice are rolled and the scores are added. The sample-space diagram shows every outcome. Work out the probability that the total is greater than 6.",
+     "",
+     "\\frac{7}{12}"
+    ],
+    [
+     "Two fair six-sided dice are rolled and the scores are added. The sample-space diagram shows every outcome. Work out the probability that the total is greater than 5.",
+     "",
+     "\\frac{13}{18}"
+    ]
+   ],
+   "3": [
+    [
+     "Two fair spinners, numbered 1 to 4 and 1 to 6, are spun and the scores are multiplied. The sample-space diagram shows every outcome. Work out the probability that the product is greater than 20.",
+     "",
+     "\\frac{1}{24}"
+    ],
+    [
+     "Two fair spinners, numbered 1 to 4 and 1 to 5, are spun and the scores are multiplied. The sample-space diagram shows every outcome. Work out the probability that the product is greater than 12.",
+     "",
+     "\\frac{3}{20}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "probability.tree.independent_one_path": {
+  "diagrams": {
+   "1": [
+    "29a97bc4997f6295",
+    "c282b00c3741f859"
+   ],
+   "2": [
+    "8873be43faff6262",
+    "a12fc960613f8163"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "A biased coin lands on heads with probability \\(0.2\\). A spinner lands on red with probability \\(0.5\\). The coin is thrown and the spinner is spun. Complete the tree diagram, then work out the probability that the coin shows heads and the spinner does not land on red.",
+     "",
+     "0.1"
+    ],
+    [
+     "A biased coin lands on heads with probability \\(0.6\\). A spinner lands on red with probability \\(0.9\\). The coin is thrown and the spinner is spun. Complete the tree diagram, then work out the probability that the coin shows heads and the spinner does not land on red.",
+     "",
+     "0.06"
+    ]
+   ],
+   "2": [
+    [
+     "A biased coin lands on heads with probability \\(\\frac{1}{7}\\). A spinner lands on red with probability \\(\\frac{1}{5}\\). The coin is thrown and the spinner is spun. Complete the tree diagram, then work out the probability that the coin shows tails and the spinner does not land on red.",
+     "",
+     "\\frac{24}{35}"
+    ],
+    [
+     "A biased coin lands on heads with probability \\(\\frac{1}{5}\\). A spinner lands on red with probability \\(\\frac{3}{4}\\). The coin is thrown and the spinner is spun. Complete the tree diagram, then work out the probability that the coin shows tails and the spinner does not land on red.",
+     "",
+     "\\frac{1}{5}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "probability.tree.independent_two_paths": {
+  "diagrams": {
+   "1": [
+    "825c97c66e15ef88",
+    "5a1326d486349279"
+   ],
+   "2": [
+    "081c39f39d900e44",
+    "9a9527448804870b"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "A biased coin lands on heads with probability \\(0.2\\). A spinner lands on red with probability \\(0.5\\). The coin is thrown and the spinner is spun. Complete the tree diagram, then work out the probability that exactly one of these happens: the coin shows heads; the spinner lands on red.",
+     "",
+     "0.5"
+    ],
+    [
+     "A biased coin lands on heads with probability \\(0.6\\). A spinner lands on red with probability \\(0.9\\). The coin is thrown and the spinner is spun. Complete the tree diagram, then work out the probability that exactly one of these happens: the coin shows heads; the spinner lands on red.",
+     "",
+     "0.42"
+    ]
+   ],
+   "2": [
+    [
+     "A biased coin lands on heads with probability \\(\\frac{1}{7}\\). A spinner lands on red with probability \\(\\frac{1}{5}\\). The coin is thrown and the spinner is spun. Complete the tree diagram, then work out the probability that exactly one of these happens: the coin shows heads; the spinner lands on red.",
+     "",
+     "\\frac{2}{7}"
+    ],
+    [
+     "A biased coin lands on heads with probability \\(\\frac{1}{5}\\). A spinner lands on red with probability \\(\\frac{3}{4}\\). The coin is thrown and the spinner is spun. Complete the tree diagram, then work out the probability that exactly one of these happens: the coin shows heads; the spinner lands on red.",
+     "",
+     "\\frac{13}{20}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "probability.tree.without_replacement": {
+  "diagrams": {
+   "1": [
+    "4782a1ac1cabd1df",
+    "c67588300a6933d0"
+   ],
+   "2": [
+    "7dfffa84138411ba",
+    "f2dc0a8de14f2c62"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "A bag contains 4 red and 3 blue counters. Two counters are taken at random, without replacement. Complete the tree diagram, then work out the probability that both counters are blue.",
+     "",
+     "\\frac{1}{7}"
+    ],
+    [
+     "A bag contains 3 red and 7 blue counters. Two counters are taken at random, without replacement. Complete the tree diagram, then work out the probability that both counters are red.",
+     "",
+     "\\frac{1}{15}"
+    ]
+   ],
+   "2": [
+    [
+     "A bag contains 4 red and 3 blue counters. Two counters are taken at random, without replacement. Complete the tree diagram, then work out the probability that one counter of each colour is taken.",
+     "",
+     "\\frac{4}{7}"
+    ],
+    [
+     "A bag contains 3 red and 7 blue counters. Two counters are taken at random, without replacement. Complete the tree diagram, then work out the probability that one counter of each colour is taken.",
+     "",
+     "\\frac{7}{15}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "probability.venn.complete": {
+  "diagrams": {
+   "1": [
+    "d642f76948511ea5",
+    "14b9a9c9f0f29c65"
+   ],
+   "2": [
+    "d24e09783377fea8",
+    "f1de366feeadb4c1"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "There are 34 people. 22 own a cat. 12 own a dog. 2 do both. Complete the Venn diagram.",
+     "",
+     "\\text{C only} = 20,\\quad \\text{both} = 2,\\quad \\text{D only} = 10,\\quad \\text{neither} = 2"
+    ],
+    [
+     "There are 50 students. 21 study French. 27 study Spanish. 9 do both. Complete the Venn diagram.",
+     "",
+     "\\text{F only} = 12,\\quad \\text{both} = 9,\\quad \\text{S only} = 18,\\quad \\text{neither} = 11"
+    ]
+   ],
+   "2": [
+    [
+     "There are 34 people. 22 own a cat. 12 own a dog. 2 do neither. Complete the Venn diagram.",
+     "",
+     "\\text{C only} = 20,\\quad \\text{both} = 2,\\quad \\text{D only} = 10,\\quad \\text{neither} = 2"
+    ],
+    [
+     "There are 50 students. 21 study French. 27 study Spanish. 11 do neither. Complete the Venn diagram.",
+     "",
+     "\\text{F only} = 12,\\quad \\text{both} = 9,\\quad \\text{S only} = 18,\\quad \\text{neither} = 11"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "probability.venn.conditional": {
+  "diagrams": {
+   "1": [
+    "64cf340dc0743eef",
+    "cea7d713a3d99cba"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "The Venn diagram shows information about 34 people. One of those who own a cat is chosen at random. Work out the probability that they also own a dog.",
+     "",
+     "\\frac{1}{11}"
+    ],
+    [
+     "The Venn diagram shows information about 50 students. One of those who study Spanish is chosen at random. Work out the probability that they also study French.",
+     "",
+     "\\frac{1}{3}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "probability.venn.probability": {
+  "diagrams": {
+   "1": [
+    "c6ec468b621dcc19",
+    "d4fae963c2c1dad1"
+   ],
+   "2": [
+    "ccdc41faf0bde674",
+    "97f500d600f2d9c2"
+   ],
+   "3": [
+    "4a175b496aa68edc",
+    "12bc21d6a8c82fae"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "The Venn diagram shows information about 34 people. One is chosen at random. Work out the probability that they own a cat but not a dog.",
+     "",
+     "\\frac{10}{17}"
+    ],
+    [
+     "The Venn diagram shows information about 50 students. One is chosen at random. Work out the probability that they study French and study Spanish.",
+     "",
+     "\\frac{9}{50}"
+    ]
+   ],
+   "2": [
+    [
+     "The Venn diagram shows information about 34 people. One is chosen at random. Work out the probability that they own a dog.",
+     "",
+     "\\frac{6}{17}"
+    ],
+    [
+     "The Venn diagram shows information about 50 students. One is chosen at random. Work out the probability that they study French.",
+     "",
+     "\\frac{21}{50}"
+    ]
+   ],
+   "3": [
+    [
+     "The Venn diagram shows information about 34 people. One is chosen at random. Work out the probability that they own a cat or own a dog (or both).",
+     "",
+     "\\frac{16}{17}"
+    ],
+    [
+     "The Venn diagram shows information about 50 students. One is chosen at random. Work out the probability that they study French or study Spanish (or both).",
+     "",
+     "\\frac{39}{50}"
+    ]
+   ]
+  },
+  "version": 1
+ },
  "ratio.compound.density": {
   "levels": {
    "1": [
@@ -6176,6 +7584,272 @@
      "Work out the range.",
      "12,\\quad -14,\\quad -6,\\quad 18,\\quad 19",
      "33"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "statistics.charts.bar_chart": {
+  "diagrams": {
+   "1": [
+    "ffe7d12dcebd07a1",
+    "7e6b776a481ccbcb"
+   ],
+   "2": [
+    "0a37aa24b77c8a71",
+    "a9f5577280dfc6a8"
+   ],
+   "3": [
+    "f873289b4227d5c9",
+    "767189a41d5de8b5"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "The bar chart shows each pupil's way of getting to school. How many more pupils chose Cycle than Car?",
+     "",
+     "1"
+    ],
+    [
+     "The bar chart shows each pupil's favourite fruit. How many more pupils chose Pear than Grape?",
+     "",
+     "2"
+    ]
+   ],
+   "2": [
+    [
+     "The bar chart shows each pupil's way of getting to school. How many more pupils chose Car than Cycle?",
+     "",
+     "2"
+    ],
+    [
+     "The bar chart shows each pupil's favourite fruit. How many more pupils chose Pear than Grape?",
+     "",
+     "24"
+    ]
+   ],
+   "3": [
+    [
+     "The bar chart shows each pupil's way of getting to school. How many more pupils chose Car than Cycle?",
+     "",
+     "5"
+    ],
+    [
+     "The bar chart shows each pupil's favourite fruit. How many more pupils chose Pear than Grape?",
+     "",
+     "60"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "statistics.charts.box_plot": {
+  "diagrams": {
+   "1": [
+    "45a7e60904875ce1",
+    "a22eb2a4af6d048b"
+   ],
+   "2": [
+    "34c707546e8c5d49",
+    "82336b1352a00c4a"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "The box plot shows the marks scored in a test. Write down the median, and work out the interquartile range and the range.",
+     "",
+     "\\text{median} = 8,\\quad \\text{IQR} = 6,\\quad \\text{range} = 11"
+    ],
+    [
+     "The box plot shows the marks scored in a test. Write down the median, and work out the interquartile range and the range.",
+     "",
+     "\\text{median} = 5,\\quad \\text{IQR} = 8,\\quad \\text{range} = 14"
+    ]
+   ],
+   "2": [
+    [
+     "The box plot shows the marks scored in a test. Write down the median, and work out the interquartile range and the range.",
+     "",
+     "\\text{median} = 16,\\quad \\text{IQR} = 12,\\quad \\text{range} = 22"
+    ],
+    [
+     "The box plot shows the marks scored in a test. Write down the median, and work out the interquartile range and the range.",
+     "",
+     "\\text{median} = 10,\\quad \\text{IQR} = 16,\\quad \\text{range} = 28"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "statistics.charts.histogram": {
+  "diagrams": {
+   "1": [
+    "2c99a19332ff7157",
+    "85485e2063a57bc1"
+   ],
+   "2": [
+    "fc9691ed8a0b9418",
+    "934314a77a2991e5"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "The histogram shows the times, in minutes, that some people took to finish a puzzle. How many people took more than 15 and up to 25 minutes?",
+     "",
+     "22"
+    ],
+    [
+     "The histogram shows the times, in minutes, that some people took to finish a puzzle. How many people took more than 45 and up to 65 minutes?",
+     "",
+     "52"
+    ]
+   ],
+   "2": [
+    [
+     "The histogram shows the times, in minutes, that some people took to finish a puzzle. How many people are there altogether?",
+     "",
+     "89"
+    ],
+    [
+     "The histogram shows the times, in minutes, that some people took to finish a puzzle. How many people are there altogether?",
+     "",
+     "108"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "statistics.charts.pie_chart_angles": {
+  "diagrams": {
+   "1": [
+    "b15f7f60aed6bf5c",
+    "ae3befefd8373099"
+   ],
+   "2": [
+    "d3235bbb3a995523",
+    "482860d2813c5652"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "The table shows the favourite fruit of 36 pupils. Work out the angle of each sector of a pie chart.",
+     "",
+     "\\text{Apple}: 60^{\\circ},\\quad \\text{Banana}: 150^{\\circ},\\quad \\text{Orange}: 120^{\\circ},\\quad \\text{Grape}: 30^{\\circ}"
+    ],
+    [
+     "The table shows the favourite sport of 36 pupils. Work out the angle of each sector of a pie chart.",
+     "",
+     "\\text{Football}: 60^{\\circ},\\quad \\text{Netball}: 70^{\\circ},\\quad \\text{Tennis}: 120^{\\circ},\\quad \\text{Swimming}: 70^{\\circ},\\quad \\text{Rugby}: 40^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "The table shows the favourite fruit of 30 pupils. Work out the angle of each sector of a pie chart.",
+     "",
+     "\\text{Apple}: 60^{\\circ},\\quad \\text{Banana}: 156^{\\circ},\\quad \\text{Orange}: 36^{\\circ},\\quad \\text{Grape}: 108^{\\circ}"
+    ],
+    [
+     "The table shows the favourite sport of 24 pupils. Work out the angle of each sector of a pie chart.",
+     "",
+     "\\text{Football}: 45^{\\circ},\\quad \\text{Netball}: 135^{\\circ},\\quad \\text{Tennis}: 60^{\\circ},\\quad \\text{Swimming}: 75^{\\circ},\\quad \\text{Rugby}: 45^{\\circ}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "statistics.charts.pie_chart_read": {
+  "diagrams": {
+   "1": [
+    "7b3eb8b64057186b",
+    "c24207aed747fc06"
+   ],
+   "2": [
+    "11e1f538b4320c41",
+    "915f24ad2669bb4c"
+   ],
+   "3": [
+    "5c6766271b9aa87e",
+    "d2906759e0541655"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "The pie chart shows the favourite fruit of 36 pupils. How many pupils chose Grape?",
+     "",
+     "3"
+    ],
+    [
+     "The pie chart shows the favourite sport of 36 pupils. How many pupils chose Rugby?",
+     "",
+     "4"
+    ]
+   ],
+   "2": [
+    [
+     "The pie chart shows the favourite fruit of 30 pupils. How many pupils chose Grape?",
+     "",
+     "9"
+    ],
+    [
+     "The pie chart shows the favourite sport of 24 pupils. How many pupils chose Netball?",
+     "",
+     "9"
+    ]
+   ],
+   "3": [
+    [
+     "The pie chart shows the favourite fruit of some pupils. 3 pupils chose Grape. How many pupils are there altogether?",
+     "",
+     "36"
+    ],
+    [
+     "The pie chart shows the favourite sport of some pupils. 2 pupils chose Rugby. How many pupils are there altogether?",
+     "",
+     "30"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "statistics.charts.scatter_correlation": {
+  "diagrams": {
+   "1": [
+    "590d4ed22ee7d0cb",
+    "c01bbc7f8b97ff54"
+   ],
+   "2": [
+    "bf761abc5cf171ac",
+    "4dfd9ad7f3af9497"
+   ]
+  },
+  "levels": {
+   "1": [
+    [
+     "Describe the correlation shown by the scatter graph.",
+     "",
+     "\\text{Positive correlation}"
+    ],
+    [
+     "Describe the correlation shown by the scatter graph.",
+     "",
+     "\\text{Positive correlation}"
+    ]
+   ],
+   "2": [
+    [
+     "Describe the correlation shown by the scatter graph.",
+     "",
+     "\\text{Weak positive correlation}"
+    ],
+    [
+     "Describe the correlation shown by the scatter graph.",
+     "",
+     "\\text{Weak positive correlation}"
     ]
    ]
   },

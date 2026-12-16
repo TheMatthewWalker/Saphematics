@@ -67,11 +67,39 @@ def _(q):
 generator has no check. `tests/latex_check.py` has `to_sympy`, which turns
 our LaTeX back into SymPy.
 
+## 3b. Questions with a diagram
+
+Set `has_diagram = True` and add a `draw` method. Put everything the picture
+needs into `data` in `build`, then draw from `question.data` only:
+
+```python
+from ...diagrams.scene import Diagram, FigureBuilder, Part
+
+    has_diagram = True
+
+    def draw(self, q):
+        f = FigureBuilder()
+        f.point("A", 0, 0, label="A")
+        ...
+        f.segment("A", "B", label="8 cm", length=8)          # length: checked to scale
+        f.angle("B", "A", "C", part="x", degrees=q.answer_value)
+        part = Part("x", "x", "52°", q.answer, q.answer_value)  # placeholder, answer, LaTeX
+        return Diagram((f.scene(rotatable=True),), (part,))
+```
+
+- Draw to scale and pass `length` / `degrees` for every labelled side and
+  angle: `tests/test_diagrams.py` measures them.
+- Each separately revealable answer is a `Part`, in the order lesson mode
+  should reveal them.
+- Use `Scene(kind="chart", chart={...})` for charts and `Table` for tables.
+- The independent check should read the diagram (`get_generator(id).draw(q)`)
+  as a pupil would. See `tests/checks_diagrams.py`.
+
 ## 4. Refresh the catalogue and snapshots, then run the tests
 
 ```bash
 pip install -e ".[dev]"
-python tools/build_catalogue.py   # updates docs/TOPIC_CATALOGUE.md and tests/snapshots.json
+python tools/build_catalogue.py   # updates docs/TOPIC_CATALOGUE.md, docs/diagrams/ and tests/snapshots.json
 pytest
 ```
 

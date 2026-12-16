@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="392" height="392" viewBox="-6.0 -6.0 392 392">
+<defs>
+</defs>
+<circle cx="190.0" cy="190.0" r="160.0" fill="none" stroke="#1d2433" stroke-width="1.8" />
+<path d="M190.0,190.0 L270.0000000000001,328.56406460551017" stroke="#1d2433" stroke-width="1.8" />
+<path d="M190.0,190.0 L87.15398245015372,312.56711089903655" stroke="#1d2433" stroke-width="1.8" />
+<path d="M163.59238306229162,32.194303754042956 L270.0000000000001,328.56406460551017" stroke="#1d2433" stroke-width="1.8" />
+<path d="M163.59238306229162,32.194303754042956 L87.15398245015372,312.56711089903655" stroke="#1d2433" stroke-width="1.8" />
+<path d="M175.85867258689615,206.85297774861752 L177.1052975929253,207.82488849426502 L178.41849241669817,208.7047769860515 L179.791477596594,209.48810073709487 L181.21716499902854,210.17081578285098 L182.6881944114475,210.74939755836812 L184.19697153994719,211.22085909410401 L185.73570721535646,211.58276643636856 L187.2964576053763,211.83325121278259 L188.87116522517863,211.97102027788318 L190.4517005347446,211.99536238907902 L192.02990390819267,211.90615187849076 L193.59762775842725,211.7038493017205 L195.1467785996363,211.38949906020068 L196.66935883048697,210.96472400939743 L198.15750802231116,210.43171708070395 L199.60354349912703,209.7932299602762 L201.0,209.05255888325763" fill="none" stroke="#1d2433" stroke-width="1.4" />
+<text x="186.38303667597222" y="231.34207997080745" font-size="15" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">70°</text>
+<path d="M156.97902681306255,56.45181361031024 L158.84875652160108,56.88562353546773 L160.74613083041282,57.17553898248286 L162.66009234408818,57.31987040084465 L164.57948700137678,57.31777666523826 L166.4931290781049,57.1692699774008 L168.38986637461616,56.87521579501278 L170.25864520784017,56.437327788039795 L172.0885748292324,55.85815785191741" fill="none" stroke="#1d2433" stroke-width="1.4" />
+<text x="165.3450534086786" y="76.80274287193237" font-size="15" fill="#1f6f8b" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">35°</text>
+<circle cx="190.0" cy="190.0" r="3.2" fill="#1d2433" />
+<text x="191.56880336945784" y="172.0684954343486" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">O</text>
+<circle cx="270.0000000000001" cy="328.56406460551017" r="3.2" fill="#1d2433" />
+<text x="280.13690594360986" y="340.94320584755155" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">A</text>
+<circle cx="87.15398245015372" cy="312.56711089903655" r="3.2" fill="#1d2433" />
+<text x="76.22102885183317" y="324.2491708893366" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">B</text>
+<circle cx="163.59238306229162" cy="32.194303754042956" r="3.2" fill="#1d2433" />
+<text x="162.88570637862838" y="14.208181101709943" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">C</text>
+</svg>

@@ -35,6 +35,22 @@ def test_output_is_unchanged(generator_id):
         assert got == expected, f"{generator_id} level {level} changed for a fixed seed"
 
 
+@pytest.mark.parametrize("generator_id", sorted(g for g in BANK if "diagrams" in BANK[g]))
+def test_diagrams_are_unchanged(generator_id):
+    sys.path.insert(0, str(ROOT / "tools"))
+    from build_catalogue import diagram_hash
+
+    gen = get_generator(generator_id)
+    assert gen.has_diagram
+    for level, expected in BANK[generator_id]["diagrams"].items():
+        got = [diagram_hash(gen.draw(gen.generate(int(level), s))) for s in SEEDS]
+        assert got == expected, f"{generator_id} level {level}: the diagram changed for a fixed seed"
+
+
+def test_every_diagram_generator_is_in_the_bank():
+    assert all("diagrams" in BANK[g.id] for g in all_generators() if g.has_diagram)
+
+
 def test_catalogue_is_up_to_date():
     result = subprocess.run([sys.executable, str(ROOT / "tools" / "build_catalogue.py"), "--check"], capture_output=True, text=True)
     assert result.returncode == 0, result.stdout

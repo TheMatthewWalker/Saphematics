@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="302.4pt" height="302.4pt" viewBox="0 0 302.4 302.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.4 
+L 302.4 302.4 
+L 302.4 0 
+L 0 0 
+L 0 302.4 
+z
+" style="fill: none; opacity: 0"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 237.800939 102.364734 
+C 229.315221 87.66704 217.107514 75.459333 202.40982 66.973615 
+C 187.712126 58.487897 171.036087 54.019566 154.064652 54.019566 
+L 154.064652 150.709902 
+z
+" style="fill: #1f6f8b; opacity: 0.85; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 228.133746 212.861252 
+C 240.886655 197.662927 248.657882 178.901527 250.387052 159.13702 
+C 252.116222 139.372513 247.720941 119.546682 237.800939 102.364734 
+L 154.064652 150.709902 
+z
+" style="fill: #c2412d; opacity: 0.85; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 63.205456 183.779945 
+C 69.010029 199.727877 78.912428 213.869968 91.913302 224.778997 
+C 104.914175 235.688025 120.56095 242.984236 137.274551 245.931295 
+C 153.988152 248.878354 171.186762 247.37367 187.134694 241.569097 
+C 203.082627 235.764525 217.224718 225.862126 228.133746 212.861252 
+L 154.064652 150.709902 
+z
+" style="fill: #d9a441; opacity: 0.85; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 91.913302 76.640808 
+C 76.714977 89.393716 65.80393 106.520629 60.668959 125.684602 
+C 55.533988 144.848574 56.419775 165.136439 63.205456 183.779945 
+L 154.064652 150.709902 
+z
+" style="fill: #5b8c5a; opacity: 0.85; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 154.064652 54.019566 
+C 142.785739 54.019566 131.593321 55.993091 120.994609 59.850707 
+C 110.395898 63.708322 100.55345 69.390862 91.913302 76.640808 
+L 154.064652 150.709902 
+z
+" style="fill: #7a5c99; opacity: 0.85; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Atkinson Hyperlegible', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1d2433" x="213.045757" y="51.409483" transform="rotate(-0 213.045757 51.409483)">Football</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Atkinson Hyperlegible', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="184.038656" y="101.650826" transform="rotate(-0 184.038656 101.650826)">60°</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Atkinson Hyperlegible', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1d2433" x="271.57798" y="163.848838" transform="rotate(-0 271.57798 163.848838)">Netball</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Atkinson Hyperlegible', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="213.78454" y="158.792137" transform="rotate(-0 213.78454 158.792137)">70°</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Atkinson Hyperlegible', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1d2433" x="133.580729" y="269.737853" transform="rotate(-0 133.580729 269.737853)">Tennis</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Atkinson Hyperlegible', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="143.654789" y="212.604587" transform="rotate(-0 143.654789 212.604587)">120°</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Atkinson Hyperlegible', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1d2433" x="40.121907" y="123.036887" transform="rotate(-0 40.121907 123.036887)">Swimming</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Atkinson Hyperlegible', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="96.159322" y="138.051638" transform="rotate(-0 96.159322 138.051638)">70°</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'Atkinson Hyperlegible', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1d2433" x="113.7192" y="42.719535" transform="rotate(-0 113.7192 42.719535)">Rugby</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Atkinson Hyperlegible', 'Helvetica', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="133.561225" y="97.234623" transform="rotate(-0 133.561225 97.234623)">40°</text>
+   </g>
+  </g>
+ </g>
+</svg>
