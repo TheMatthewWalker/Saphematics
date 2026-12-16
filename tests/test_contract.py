@@ -32,7 +32,7 @@ def test_every_level_generates_valid_questions(gen):
             q = gen.generate(level, seed)
             assert isinstance(q, Question)
             assert q.level == level
-            assert q.prompt.strip() and q.answer.strip()
+            assert (q.prompt.strip() or q.instruction.strip()) and q.answer.strip()
             assert q.answer_value is not None
 
 
@@ -46,7 +46,7 @@ def test_same_seed_gives_same_question(gen):
 @pytest.mark.parametrize("gen", GENERATORS, ids=lambda g: g.id)
 def test_seeds_give_variety(gen):
     for level in gen.supported_levels():
-        prompts = {gen.generate(level, seed).prompt for seed in range(100)}
+        prompts = {(q.instruction, q.prompt) for q in (gen.generate(level, s) for s in range(100))}
         assert len(prompts) > 1, f"level {level} always gives the same question"
 
 

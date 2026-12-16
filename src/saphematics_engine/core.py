@@ -28,10 +28,13 @@ MAX_LEVEL = 5
 class Draft:
     """What a generator's ``build`` method returns: the maths, nothing else."""
 
-    prompt: str  # LaTeX-ready question text, e.g. "347 + 285"
+    prompt: str  # LaTeX maths shown big, e.g. "347 + 285" (may be "" for word questions)
     answer: str  # LaTeX-ready answer text, e.g. "632"
     answer_value: Any  # exact machine value (int, Fraction, Decimal, tuple...)
     data: Mapping[str, Any] = field(default_factory=dict)  # generated params
+    # Short command or word question in plain text, e.g. "Expand and simplify".
+    # Inline maths inside it is wrapped in \( ... \) for KaTeX.
+    instruction: str = ""
 
 
 @dataclass(frozen=True)
@@ -46,6 +49,7 @@ class Question:
     answer: str
     answer_value: Any
     data: Mapping[str, Any]
+    instruction: str = ""
 
 
 class Generator(ABC):
@@ -82,6 +86,7 @@ class Generator(ABC):
             answer=draft.answer,
             answer_value=draft.answer_value,
             data=dict(draft.data),
+            instruction=draft.instruction,
         )
 
     @abstractmethod
