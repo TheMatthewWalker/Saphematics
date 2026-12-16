@@ -41,7 +41,9 @@ def main() -> None:
 
     score = 0
     for n, q in enumerate(questions, start=1):
-        reply = input(f"\nQ{n}. {q.prompt} = ").strip()
+        if q.instruction:
+            print(f"\nQ{n}. {q.instruction}")
+        reply = input(f"    {q.prompt} = " if q.prompt else "    Answer: ").strip()
         if reply == q.answer:
             print("Correct!")
             score += 1

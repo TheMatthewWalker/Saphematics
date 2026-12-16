@@ -51,14 +51,14 @@ def build_question_set(spec: QuestionSetSpec) -> list[Question]:
     """Topics are interleaved (A, B, C, A, B, C...) and difficulty ramps up.
     Exact repeats are avoided where the generator can offer an alternative."""
     questions: list[Question] = []
-    seen: set[tuple[str, str]] = set()
+    seen: set[tuple[str, str, str]] = set()
     for i in range(spec.count):
         generator = get_generator(spec.generator_ids[i % len(spec.generator_ids)])
         level = level_for(i, spec.count, spec.level_from, spec.level_to)
         for attempt in range(MAX_DUPLICATE_RETRIES):
             q = generator.generate(level, derive_seed(spec.seed, i, attempt))
-            if (q.generator_id, q.prompt) not in seen:
+            if (q.generator_id, q.instruction, q.prompt) not in seen:
                 break
-        seen.add((q.generator_id, q.prompt))
+        seen.add((q.generator_id, q.instruction, q.prompt))
         questions.append(q)
     return questions

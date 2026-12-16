@@ -1,0 +1,6184 @@
+{
+ "algebra.equations.brackets": {
+  "levels": {
+   "1": [
+    [
+     "Solve",
+     "6(y + 2) = -48",
+     "y = -10"
+    ],
+    [
+     "Solve",
+     "5(x + 9) = 15",
+     "x = -6"
+    ]
+   ],
+   "2": [
+    [
+     "Solve",
+     "6(y + 37) = 9(y + 28)",
+     "y = -10"
+    ],
+    [
+     "Solve",
+     "5(x + 42) = 9(x + 26)",
+     "x = -6"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.equations.one_step": {
+  "levels": {
+   "1": [
+    [
+     "Solve",
+     "y + 3 = 22",
+     "y = 19"
+    ],
+    [
+     "Solve",
+     "x + 17 = 28",
+     "x = 11"
+    ]
+   ],
+   "2": [
+    [
+     "Solve",
+     "3y = 57",
+     "y = 19"
+    ],
+    [
+     "Solve",
+     "10x = 110",
+     "x = 11"
+    ]
+   ],
+   "3": [
+    [
+     "Solve",
+     "\\frac{y}{3} = 19",
+     "y = 57"
+    ],
+    [
+     "Solve",
+     "\\frac{x}{10} = 11",
+     "x = 110"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.equations.two_step": {
+  "levels": {
+   "1": [
+    [
+     "Solve",
+     "3y + 4 = 19",
+     "y = 5"
+    ],
+    [
+     "Solve",
+     "7x + 17 = 80",
+     "x = 9"
+    ]
+   ],
+   "2": [
+    [
+     "Solve",
+     "3y + 16 = 1",
+     "y = -5"
+    ],
+    [
+     "Solve",
+     "7x + 8 = -55",
+     "x = -9"
+    ]
+   ],
+   "3": [
+    [
+     "Solve",
+     "\\frac{y}{3} + 16 = 11",
+     "y = -15"
+    ],
+    [
+     "Solve",
+     "\\frac{x}{7} + 8 = -1",
+     "x = -63"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.equations.unknown_both_sides": {
+  "levels": {
+   "1": [
+    [
+     "Solve",
+     "2y = 5y - 6",
+     "y = 2"
+    ],
+    [
+     "Solve",
+     "6x + 13 = 2x + 29",
+     "x = 4"
+    ]
+   ],
+   "2": [
+    [
+     "Solve",
+     "2y = 5y + 6",
+     "y = -2"
+    ],
+    [
+     "Solve",
+     "6x + 13 = 2x - 3",
+     "x = -4"
+    ]
+   ],
+   "3": [
+    [
+     "Solve",
+     "10y = 2y + 5",
+     "y = \\frac{5}{8}"
+    ],
+    [
+     "Solve",
+     "6x + 13 = 9x + 15",
+     "x = -\\frac{2}{3}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.expand.double_brackets": {
+  "levels": {
+   "1": [
+    [
+     "Expand and simplify",
+     "(y + 10)(y + 2)",
+     "y^{2} + 12y + 20"
+    ],
+    [
+     "Expand and simplify",
+     "(x + 6)(x + 9)",
+     "x^{2} + 15x + 54"
+    ]
+   ],
+   "2": [
+    [
+     "Expand and simplify",
+     "(y - 10)(y - 5)",
+     "y^{2} - 15y + 50"
+    ],
+    [
+     "Expand and simplify",
+     "(x - 6)(x + 4)",
+     "x^{2} - 2x - 24"
+    ]
+   ],
+   "3": [
+    [
+     "Expand and simplify",
+     "(y - 10)^{2}",
+     "y^{2} - 20y + 100"
+    ],
+    [
+     "Expand and simplify",
+     "(x - 6)^{2}",
+     "x^{2} - 12x + 36"
+    ]
+   ],
+   "4": [
+    [
+     "Expand and simplify",
+     "(2y + 2)(3y + 8)",
+     "6y^{2} + 22y + 16"
+    ],
+    [
+     "Expand and simplify",
+     "(4x - 9)(5x + 4)",
+     "20x^{2} - 29x - 36"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.expand.single_bracket": {
+  "levels": {
+   "1": [
+    [
+     "Expand",
+     "3(3y + 2)",
+     "9y + 6"
+    ],
+    [
+     "Expand",
+     "7(5x + 9)",
+     "35x + 63"
+    ]
+   ],
+   "2": [
+    [
+     "Expand",
+     "3(y - 8)",
+     "3y - 24"
+    ],
+    [
+     "Expand",
+     "-7(2x + 10)",
+     "-14x - 70"
+    ]
+   ],
+   "3": [
+    [
+     "Expand",
+     "5y(y - 5)",
+     "5y^{2} - 25y"
+    ],
+    [
+     "Expand",
+     "3x(5x - 9)",
+     "15x^{2} - 27x"
+    ]
+   ],
+   "4": [
+    [
+     "Expand and simplify",
+     "6(y + 8) + 2(2y - 7)",
+     "10y + 34"
+    ],
+    [
+     "Expand and simplify",
+     "4(x + 9) - 6(3x + 9)",
+     "-14x - 18"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.expand.triple_brackets": {
+  "levels": {
+   "1": [
+    [
+     "Expand and simplify",
+     "(x + 2)(x + 5)(x + 1)",
+     "x^{3} + 8x^{2} + 17x + 10"
+    ],
+    [
+     "Expand and simplify",
+     "(x + 1)(x + 3)(x + 5)",
+     "x^{3} + 9x^{2} + 23x + 15"
+    ]
+   ],
+   "2": [
+    [
+     "Expand and simplify",
+     "(x - 2)(x - 3)(x + 4)",
+     "x^{3} - x^{2} - 14x + 24"
+    ],
+    [
+     "Expand and simplify",
+     "(x + 1)(x - 5)(x + 2)",
+     "x^{3} - 2x^{2} - 13x - 10"
+    ]
+   ],
+   "3": [
+    [
+     "Expand and simplify",
+     "(x - 2)(x - 3)(3x + 4)",
+     "3x^{3} - 11x^{2} - 2x + 24"
+    ],
+    [
+     "Expand and simplify",
+     "(x + 1)(x - 5)(3x + 2)",
+     "3x^{3} - 10x^{2} - 23x - 10"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.expressions.collect_like_terms": {
+  "levels": {
+   "1": [
+    [
+     "Simplify",
+     "2a + 2a + 5a",
+     "9a"
+    ],
+    [
+     "Simplify",
+     "9y + 6y + 9y",
+     "24y"
+    ]
+   ],
+   "2": [
+    [
+     "Simplify",
+     "2a - 5a - 2a",
+     "-5a"
+    ],
+    [
+     "Simplify",
+     "9y + 9y + 6y",
+     "24y"
+    ]
+   ],
+   "3": [
+    [
+     "Simplify",
+     "8y + 8y + 2b - 5b",
+     "-3b + 16y"
+    ],
+    [
+     "Simplify",
+     "9a + 9a + 2c + 4c",
+     "18a + 6c"
+    ]
+   ],
+   "4": [
+    [
+     "Simplify",
+     "8y + 8y + 2y^{2} - 5y^{2}",
+     "-3y^{2} + 16y"
+    ],
+    [
+     "Simplify",
+     "6x^{2} + 9x^{2} + 2x + 4x",
+     "15x^{2} + 6x"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.expressions.simplify_products": {
+  "levels": {
+   "1": [
+    [
+     "Simplify",
+     "4a \\times 3n",
+     "12an"
+    ],
+    [
+     "Simplify",
+     "3b \\times 7y",
+     "21by"
+    ]
+   ],
+   "2": [
+    [
+     "Simplify",
+     "4m \\times 3m",
+     "12m^{2}"
+    ],
+    [
+     "Simplify",
+     "3p \\times 7p",
+     "21p^{2}"
+    ]
+   ],
+   "3": [
+    [
+     "Simplify",
+     "4a \\times 3n \\times 6n",
+     "72an^{2}"
+    ],
+    [
+     "Simplify",
+     "3b \\times 7x \\times 3x",
+     "63bx^{2}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.expressions.substitution": {
+  "levels": {
+   "1": [
+    [
+     "Work out the value when \\(x = 3\\).",
+     "3x + 9",
+     "18"
+    ],
+    [
+     "Work out the value when \\(x = 2\\).",
+     "3x + 8",
+     "14"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the value when \\(x = 3, y = 10\\).",
+     "3x + 3y",
+     "39"
+    ],
+    [
+     "Work out the value when \\(x = 2, y = 6\\).",
+     "3x + 8y",
+     "54"
+    ]
+   ],
+   "3": [
+    [
+     "Work out the value when \\(x = 3\\).",
+     "3x^{2} - 9",
+     "18"
+    ],
+    [
+     "Work out the value when \\(x = 2, y = 6\\).",
+     "8xy + y^{2}",
+     "132"
+    ]
+   ],
+   "4": [
+    [
+     "Work out the value when \\(x = -2, y = -3\\).",
+     "9xy + y^{2}",
+     "63"
+    ],
+    [
+     "Work out the value when \\(x = -1, y = -5\\).",
+     "8xy + y^{2}",
+     "65"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.factorise.common_factor": {
+  "levels": {
+   "1": [
+    [
+     "Factorise fully",
+     "18y - 45",
+     "9(2y - 5)"
+    ],
+    [
+     "Factorise fully",
+     "48x + 8",
+     "8(6x + 1)"
+    ]
+   ],
+   "2": [
+    [
+     "Factorise fully",
+     "2y^{2} - 5y",
+     "y(2y - 5)"
+    ],
+    [
+     "Factorise fully",
+     "6x^{2} + x",
+     "x(6x + 1)"
+    ]
+   ],
+   "3": [
+    [
+     "Factorise fully",
+     "18y^{2} - 45y",
+     "9y(2y - 5)"
+    ],
+    [
+     "Factorise fully",
+     "48x^{2} + 8x",
+     "8x(6x + 1)"
+    ]
+   ],
+   "4": [
+    [
+     "Factorise fully",
+     "18ay - 45a",
+     "9a(2y - 5)"
+    ],
+    [
+     "Factorise fully",
+     "48bx + 8b",
+     "8b(6x + 1)"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.factorise.difference_of_two_squares": {
+  "levels": {
+   "1": [
+    [
+     "Factorise fully",
+     "y^{2} - 100",
+     "(y - 10)(y + 10)"
+    ],
+    [
+     "Factorise fully",
+     "x^{2} - 36",
+     "(x - 6)(x + 6)"
+    ]
+   ],
+   "2": [
+    [
+     "Factorise fully",
+     "4y^{2} - 121",
+     "(2y - 11)(2y + 11)"
+    ],
+    [
+     "Factorise fully",
+     "36x^{2} - 49",
+     "(6x - 7)(6x + 7)"
+    ]
+   ],
+   "3": [
+    [
+     "Factorise fully",
+     "2y^{2} - 200",
+     "2(y - 10)(y + 10)"
+    ],
+    [
+     "Factorise fully",
+     "2x^{2} - 72",
+     "2(x - 6)(x + 6)"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.factorise.quadratic": {
+  "levels": {
+   "1": [
+    [
+     "Factorise",
+     "y^{2} + 12y + 20",
+     "(y + 2)(y + 10)"
+    ],
+    [
+     "Factorise",
+     "x^{2} + 15x + 54",
+     "(x + 6)(x + 9)"
+    ]
+   ],
+   "2": [
+    [
+     "Factorise",
+     "y^{2} - 15y + 50",
+     "(y - 10)(y - 5)"
+    ],
+    [
+     "Factorise",
+     "x^{2} - 2x - 24",
+     "(x - 6)(x + 4)"
+    ]
+   ],
+   "3": [
+    [
+     "Factorise",
+     "6y^{2} - 7y - 5",
+     "(2y + 1)(3y - 5)"
+    ],
+    [
+     "Factorise",
+     "6x^{2} - 19x + 10",
+     "(2x - 5)(3x - 2)"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.formulae.rearrange": {
+  "levels": {
+   "1": [
+    [
+     "Make \\(r\\) the subject of the formula.",
+     "A = r + 5",
+     "r = A - 5"
+    ],
+    [
+     "Make \\(x\\) the subject of the formula.",
+     "y = 7x",
+     "x = \\frac{y}{7}"
+    ]
+   ],
+   "2": [
+    [
+     "Make \\(r\\) the subject of the formula.",
+     "A = 3r + 5",
+     "r = \\frac{A - 5}{3}"
+    ],
+    [
+     "Make \\(x\\) the subject of the formula.",
+     "y = 7x + 9",
+     "x = \\frac{y - 9}{7}"
+    ]
+   ],
+   "3": [
+    [
+     "Make \\(r\\) the subject of the formula.",
+     "A = 3r^{2}",
+     "r = \\sqrt{\\frac{A}{3}}"
+    ],
+    [
+     "Make \\(x\\) the subject of the formula.",
+     "y = \\sqrt{x + 9}",
+     "x = y^{2} - 9"
+    ]
+   ],
+   "4": [
+    [
+     "Make \\(r\\) the subject of the formula.",
+     "A = \\frac{r + 5}{r - 2}",
+     "r = \\frac{2A + 5}{A - 1}"
+    ],
+    [
+     "Make \\(x\\) the subject of the formula.",
+     "y = \\frac{x + 9}{x - 9}",
+     "x = \\frac{9y + 9}{y - 1}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.fractions.add_subtract": {
+  "levels": {
+   "1": [
+    [
+     "Write as a single fraction in its simplest form",
+     "\\frac{x + 4}{3} + \\frac{4x - 4}{4}",
+     "\\frac{4x + 1}{3}"
+    ],
+    [
+     "Write as a single fraction in its simplest form",
+     "\\frac{5x + 2}{7} + \\frac{x + 5}{6}",
+     "\\frac{37x + 47}{42}"
+    ]
+   ],
+   "2": [
+    [
+     "Write as a single fraction in its simplest form",
+     "\\frac{3}{x + 4} + \\frac{1}{x - 5}",
+     "\\frac{4x - 11}{(x + 4)(x - 5)}"
+    ],
+    [
+     "Write as a single fraction in its simplest form",
+     "\\frac{5}{x - 1} + \\frac{6}{x + 3}",
+     "\\frac{11x + 9}{(x - 1)(x + 3)}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.fractions.simplify": {
+  "levels": {
+   "1": [
+    [
+     "Simplify fully",
+     "\\frac{x^{2} - 2x - 15}{x - 5}",
+     "x + 3"
+    ],
+    [
+     "Simplify fully",
+     "\\frac{x^{2} - 8x + 12}{x - 6}",
+     "x - 2"
+    ]
+   ],
+   "2": [
+    [
+     "Simplify fully",
+     "\\frac{x^{2} - 2x - 15}{x^{2} - 11x + 30}",
+     "\\frac{x + 3}{x - 6}"
+    ],
+    [
+     "Simplify fully",
+     "\\frac{x^{2} - 8x + 12}{x^{2} - 4x - 12}",
+     "\\frac{x - 2}{x + 2}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.functions.composite": {
+  "levels": {
+   "1": [
+    [
+     "\\(f(x) = -2x - 1\\) and \\(g(x) = x + 5\\). Find \\(fg(3)\\).",
+     "",
+     "-17"
+    ],
+    [
+     "\\(f(x) = x + 7\\) and \\(g(x) = -5x - 2\\). Find \\(fg(5)\\).",
+     "",
+     "-20"
+    ]
+   ],
+   "2": [
+    [
+     "\\(f(x) = -2x - 1\\) and \\(g(x) = x + 5\\). Find \\(fg(x)\\). Simplify your answer.",
+     "",
+     "fg(x) = -2x - 11"
+    ],
+    [
+     "\\(f(x) = x + 7\\) and \\(g(x) = -5x - 2\\). Find \\(fg(x)\\). Simplify your answer.",
+     "",
+     "fg(x) = -5x + 5"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.functions.evaluate": {
+  "levels": {
+   "1": [
+    [
+     "\\(f(x) = -3x - 2\\). Find \\(f(-4)\\).",
+     "",
+     "10"
+    ],
+    [
+     "\\(f(x) = 2x + 6\\). Find \\(f(3)\\).",
+     "",
+     "12"
+    ]
+   ],
+   "2": [
+    [
+     "\\(f(x) = x^{2} + 3x - 7\\). Find \\(f(-1)\\).",
+     "",
+     "-9"
+    ],
+    [
+     "\\(f(x) = x^{2} - x + 7\\). Find \\(f(3)\\).",
+     "",
+     "13"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.functions.inverse": {
+  "levels": {
+   "1": [
+    [
+     "\\(f(x) = 4x - 10\\). Find \\(f^{-1}(x)\\).",
+     "",
+     "f^{-1}(x) = \\frac{x + 10}{4}"
+    ],
+    [
+     "\\(f(x) = 3x - 6\\). Find \\(f^{-1}(x)\\).",
+     "",
+     "f^{-1}(x) = \\frac{x + 6}{3}"
+    ]
+   ],
+   "2": [
+    [
+     "\\(f(x) = \\frac{4x - 10}{6}\\). Find \\(f^{-1}(x)\\).",
+     "",
+     "f^{-1}(x) = \\frac{6x + 10}{4}"
+    ],
+    [
+     "\\(f(x) = \\frac{3x - 6}{5}\\). Find \\(f^{-1}(x)\\).",
+     "",
+     "f^{-1}(x) = \\frac{5x + 6}{3}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.graphs.equation_of_line": {
+  "levels": {
+   "1": [
+    [
+     "A straight line has gradient \\(-2\\) and passes through \\((-1, 8)\\). Find its equation.",
+     "",
+     "y = -2x + 6"
+    ],
+    [
+     "A straight line has gradient \\(1\\) and passes through \\((3, 1)\\). Find its equation.",
+     "",
+     "y = x - 2"
+    ]
+   ],
+   "2": [
+    [
+     "A straight line passes through \\((-1, 8)\\) and \\((0, 6)\\). Find its equation.",
+     "",
+     "y = -2x + 6"
+    ],
+    [
+     "A straight line passes through \\((3, 1)\\) and \\((4, 2)\\). Find its equation.",
+     "",
+     "y = x - 2"
+    ]
+   ],
+   "3": [
+    [
+     "A straight line passes through \\((0, -6)\\) and \\((2, -11)\\). Find its equation.",
+     "",
+     "y = -\\frac{5}{2}x - 6"
+    ],
+    [
+     "A straight line passes through \\((4, 13)\\) and \\((6, 16)\\). Find its equation.",
+     "",
+     "y = \\frac{3}{2}x + 7"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.graphs.gradient_intercept": {
+  "levels": {
+   "1": [
+    [
+     "Write down the gradient and the y-intercept of the line.",
+     "y = -3x - 2",
+     "\\text{gradient} = -3,\\quad \\text{y-intercept} = -2"
+    ],
+    [
+     "Write down the gradient and the y-intercept of the line.",
+     "y = 2x + 6",
+     "\\text{gradient} = 2,\\quad \\text{y-intercept} = 6"
+    ]
+   ],
+   "2": [
+    [
+     "Write down the gradient and the y-intercept of the line.",
+     "4y - 2x = -9",
+     "\\text{gradient} = \\frac{1}{2},\\quad \\text{y-intercept} = -\\frac{9}{4}"
+    ],
+    [
+     "Write down the gradient and the y-intercept of the line.",
+     "2y + x = -5",
+     "\\text{gradient} = -\\frac{1}{2},\\quad \\text{y-intercept} = -\\frac{5}{2}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.graphs.gradient_two_points": {
+  "levels": {
+   "1": [
+    [
+     "Find the gradient of the straight line through \\((-4, 3)\\) and \\((-3, 6)\\).",
+     "",
+     "3"
+    ],
+    [
+     "Find the gradient of the straight line through \\((-5, -1)\\) and \\((0, 24)\\).",
+     "",
+     "5"
+    ]
+   ],
+   "2": [
+    [
+     "Find the gradient of the straight line through \\((-4, 3)\\) and \\((-3, 0)\\).",
+     "",
+     "-3"
+    ],
+    [
+     "Find the gradient of the straight line through \\((-5, -1)\\) and \\((0, -26)\\).",
+     "",
+     "-5"
+    ]
+   ],
+   "3": [
+    [
+     "Find the gradient of the straight line through \\((-4, 3)\\) and \\((0, -4)\\).",
+     "",
+     "-\\frac{7}{4}"
+    ],
+    [
+     "Find the gradient of the straight line through \\((-5, -1)\\) and \\((1, -6)\\).",
+     "",
+     "-\\frac{5}{6}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.graphs.midpoint": {
+  "levels": {
+   "1": [
+    [
+     "Find the midpoint of \\(A(2, 9)\\) and \\(B(4, 15)\\).",
+     "",
+     "(3, 12)"
+    ],
+    [
+     "Find the midpoint of \\(A(1, 5)\\) and \\(B(11, 15)\\).",
+     "",
+     "(6, 10)"
+    ]
+   ],
+   "2": [
+    [
+     "Find the midpoint of \\(A(-7, 5)\\) and \\(B(-5, 11)\\).",
+     "",
+     "(-6, 8)"
+    ],
+    [
+     "Find the midpoint of \\(A(-12, -5)\\) and \\(B(-2, 5)\\).",
+     "",
+     "(-7, 0)"
+    ]
+   ],
+   "3": [
+    [
+     "Find the midpoint of \\(A(-6, 8)\\) and \\(B(-3, 14)\\).",
+     "",
+     "(-\\frac{9}{2}, 11)"
+    ],
+    [
+     "Find the midpoint of \\(A(-7, 0)\\) and \\(B(4, 10)\\).",
+     "",
+     "(-\\frac{3}{2}, 5)"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.graphs.parallel_perpendicular": {
+  "levels": {
+   "1": [
+    [
+     "Find the equation of the line that is parallel to \\(y = -x - 5\\) and passes through \\((3, 2)\\).",
+     "",
+     "y = -x + 5"
+    ],
+    [
+     "Find the equation of the line that is parallel to \\(y = x - 1\\) and passes through \\((4, 8)\\).",
+     "",
+     "y = x + 4"
+    ]
+   ],
+   "2": [
+    [
+     "Find the equation of the line that is perpendicular to \\(y = -x - 5\\) and passes through \\((3, 8)\\).",
+     "",
+     "y = x + 5"
+    ],
+    [
+     "Find the equation of the line that is perpendicular to \\(y = x - 1\\) and passes through \\((4, 0)\\).",
+     "",
+     "y = -x + 4"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.indices.divide": {
+  "levels": {
+   "1": [
+    [
+     "Simplify",
+     "y^{7} \\div y^{2}",
+     "y^{5}"
+    ],
+    [
+     "Simplify",
+     "x^{8} \\div x^{6}",
+     "x^{2}"
+    ]
+   ],
+   "2": [
+    [
+     "Simplify",
+     "27y^{7} \\div 3y^{2}",
+     "9y^{5}"
+    ],
+    [
+     "Simplify",
+     "40x^{8} \\div 5x^{6}",
+     "8x^{2}"
+    ]
+   ],
+   "3": [
+    [
+     "Simplify",
+     "27a^{7}y^{8} \\div 3a^{2}y^{4}",
+     "9a^{5}y^{4}"
+    ],
+    [
+     "Simplify",
+     "40b^{8}x^{8} \\div 5b^{6}x^{4}",
+     "8b^{2}x^{4}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.indices.multiply": {
+  "levels": {
+   "1": [
+    [
+     "Simplify",
+     "y^{3} \\times y^{6}",
+     "y^{9}"
+    ],
+    [
+     "Simplify",
+     "x^{7} \\times x^{3}",
+     "x^{10}"
+    ]
+   ],
+   "2": [
+    [
+     "Simplify",
+     "3y^{3} \\times 9y^{6}",
+     "27y^{9}"
+    ],
+    [
+     "Simplify",
+     "5x^{7} \\times 8x^{3}",
+     "40x^{10}"
+    ]
+   ],
+   "3": [
+    [
+     "Simplify",
+     "3a^{3}y^{4} \\times 9a^{6}y^{4}",
+     "27a^{9}y^{8}"
+    ],
+    [
+     "Simplify",
+     "5b^{7}x^{5} \\times 8b^{3}x^{4}",
+     "40b^{10}x^{9}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.indices.power_of_power": {
+  "levels": {
+   "1": [
+    [
+     "Simplify",
+     "(y^{6})^{2}",
+     "y^{12}"
+    ],
+    [
+     "Simplify",
+     "(x^{4})^{4}",
+     "x^{16}"
+    ]
+   ],
+   "2": [
+    [
+     "Simplify",
+     "(4y^{6})^{2}",
+     "16y^{12}"
+    ],
+    [
+     "Simplify",
+     "(2x^{4})^{4}",
+     "16x^{16}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.inequalities.double": {
+  "levels": {
+   "1": [
+    [
+     "Solve",
+     "10 \\leq y + 8 \\leq 13",
+     "2 \\leq y \\leq 5"
+    ],
+    [
+     "Solve",
+     "-14 \\leq x - 8 \\leq -9",
+     "-6 \\leq x \\leq -1"
+    ]
+   ],
+   "2": [
+    [
+     "Solve",
+     "3 \\leq 5y - 7 \\leq 18",
+     "2 \\leq y \\leq 5"
+    ],
+    [
+     "Solve",
+     "-44 \\leq 6x - 8 \\leq -14",
+     "-6 \\leq x \\leq -1"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.inequalities.integer_solutions": {
+  "levels": {
+   "1": [
+    [
+     "\\(n\\) is an integer. List all the possible values of \\(n\\).",
+     "-4 < n \\leq 2",
+     "-3,\\quad -2,\\quad -1,\\quad 0,\\quad 1,\\quad 2"
+    ],
+    [
+     "\\(n\\) is an integer. List all the possible values of \\(n\\).",
+     "-5 < n < -1",
+     "-4,\\quad -3,\\quad -2"
+    ]
+   ],
+   "2": [
+    [
+     "\\(n\\) is an integer. List all the possible values of \\(n\\).",
+     "-7 < 2n \\leq 3",
+     "-3,\\quad -2,\\quad -1,\\quad 0,\\quad 1"
+    ],
+    [
+     "\\(n\\) is an integer. List all the possible values of \\(n\\).",
+     "-13 < 3n < -5",
+     "-4,\\quad -3,\\quad -2"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.inequalities.solve": {
+  "levels": {
+   "1": [
+    [
+     "Solve",
+     "y + 8 < 3",
+     "y < -5"
+    ],
+    [
+     "Solve",
+     "x + 15 \\leq 6",
+     "x \\leq -9"
+    ]
+   ],
+   "2": [
+    [
+     "Solve",
+     "9y + 13 < -32",
+     "y < -5"
+    ],
+    [
+     "Solve",
+     "5x + 15 \\leq -30",
+     "x \\leq -9"
+    ]
+   ],
+   "3": [
+    [
+     "Solve",
+     "8y + 8 < 4y - 12",
+     "y < -5"
+    ],
+    [
+     "Solve",
+     "7x + 10 \\leq 2x - 35",
+     "x \\leq -9"
+    ]
+   ],
+   "4": [
+    [
+     "Solve",
+     "-9y + 13 < 58",
+     "y > -5"
+    ],
+    [
+     "Solve",
+     "-5x + 15 \\leq 60",
+     "x \\geq -9"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.quadratics.complete_square": {
+  "levels": {
+   "1": [
+    [
+     "Write in the form \\((x + p)^{2} + q\\)",
+     "x^{2} - 4x - 1",
+     "\\left(x - 2\\right)^{2} - 5"
+    ],
+    [
+     "Write in the form \\((x + p)^{2} + q\\)",
+     "x^{2} + 2x - 8",
+     "\\left(x + 1\\right)^{2} - 9"
+    ]
+   ],
+   "2": [
+    [
+     "Write in the form \\((x + p)^{2} + q\\)",
+     "x^{2} - 5x + 10",
+     "\\left(x - \\frac{5}{2}\\right)^{2} + \\frac{15}{4}"
+    ],
+    [
+     "Write in the form \\((x + p)^{2} + q\\)",
+     "x^{2} + 3x - 2",
+     "\\left(x + \\frac{3}{2}\\right)^{2} - \\frac{17}{4}"
+    ]
+   ],
+   "3": [
+    [
+     "Write in the form \\(a(x + p)^{2} + q\\)",
+     "2x^{2} - 20x + 45",
+     "2\\left(x - 5\\right)^{2} - 5"
+    ],
+    [
+     "Write in the form \\(a(x + p)^{2} + q\\)",
+     "2x^{2} - 12x + 3",
+     "2\\left(x - 3\\right)^{2} - 15"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.quadratics.formula": {
+  "levels": {
+   "1": [
+    [
+     "Solve. Give your answers to 2 decimal places.",
+     "y^{2} - y - 7 = 0",
+     "y = -2.19,\\quad y = 3.19"
+    ],
+    [
+     "Solve. Give your answers to 2 decimal places.",
+     "x^{2} + 7x + 2 = 0",
+     "x = -6.70,\\quad x = -0.30"
+    ]
+   ],
+   "2": [
+    [
+     "Solve. Give your answers to 2 decimal places.",
+     "2y^{2} - y - 7 = 0",
+     "y = -1.64,\\quad y = 2.14"
+    ],
+    [
+     "Solve. Give your answers to 2 decimal places.",
+     "4x^{2} + 7x - 5 = 0",
+     "x = -2.29,\\quad x = 0.54"
+    ]
+   ],
+   "3": [
+    [
+     "Solve. Give your answers in surd form.",
+     "y^{2} - y - 7 = 0",
+     "y = \\frac{1 \\pm \\sqrt{29}}{2}"
+    ],
+    [
+     "Solve. Give your answers in surd form.",
+     "2x^{2} + 7x - 3 = 0",
+     "x = \\frac{-7 \\pm \\sqrt{73}}{4}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.quadratics.solve_factorising": {
+  "levels": {
+   "1": [
+    [
+     "Solve",
+     "y^{2} - y - 72 = 0",
+     "y = -8,\\quad y = 9"
+    ],
+    [
+     "Solve",
+     "x^{2} - 8x + 7 = 0",
+     "x = 1,\\quad x = 7"
+    ]
+   ],
+   "2": [
+    [
+     "Solve",
+     "y^{2} + 10y = 0",
+     "y = -10,\\quad y = 0"
+    ],
+    [
+     "Solve",
+     "x^{2} + 6x = 0",
+     "x = -6,\\quad x = 0"
+    ]
+   ],
+   "3": [
+    [
+     "Solve",
+     "5y^{2} + 31y + 30 = 0",
+     "y = -5,\\quad y = -\\frac{6}{5}"
+    ],
+    [
+     "Solve",
+     "3x^{2} + x - 10 = 0",
+     "x = -2,\\quad x = \\frac{5}{3}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.sequences.arithmetic_next_terms": {
+  "levels": {
+   "1": [
+    [
+     "Write down the next two terms.",
+     "5,\\quad 16,\\quad 27,\\quad 38,\\quad \\ldots",
+     "49,\\quad 60"
+    ],
+    [
+     "Write down the next two terms.",
+     "4,\\quad 11,\\quad 18,\\quad 25,\\quad \\ldots",
+     "32,\\quad 39"
+    ]
+   ],
+   "2": [
+    [
+     "Write down the next two terms.",
+     "10,\\quad 6,\\quad 2,\\quad -2,\\quad \\ldots",
+     "-6,\\quad -10"
+    ],
+    [
+     "Write down the next two terms.",
+     "6,\\quad 3,\\quad 0,\\quad -3,\\quad \\ldots",
+     "-6,\\quad -9"
+    ]
+   ],
+   "3": [
+    [
+     "Write down the next two terms.",
+     "8.5,\\quad 13,\\quad 17.5,\\quad 22,\\quad \\ldots",
+     "26.5,\\quad 31"
+    ],
+    [
+     "Write down the next two terms.",
+     "7.5,\\quad 10,\\quad 12.5,\\quad 15,\\quad \\ldots",
+     "17.5,\\quad 20"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.sequences.geometric_next_terms": {
+  "levels": {
+   "1": [
+    [
+     "Write down the next two terms.",
+     "5,\\quad 10,\\quad 20,\\quad 40,\\quad \\ldots",
+     "80,\\quad 160"
+    ],
+    [
+     "Write down the next two terms.",
+     "3,\\quad 6,\\quad 12,\\quad 24,\\quad \\ldots",
+     "48,\\quad 96"
+    ]
+   ],
+   "2": [
+    [
+     "Write down the next two terms.",
+     "96,\\quad 48,\\quad 24,\\quad 12,\\quad \\ldots",
+     "6,\\quad 3"
+    ],
+    [
+     "Write down the next two terms.",
+     "64,\\quad 32,\\quad 16,\\quad 8,\\quad \\ldots",
+     "4,\\quad 2"
+    ]
+   ],
+   "3": [
+    [
+     "Write down the next two terms.",
+     "5,\\quad -10,\\quad 20,\\quad -40,\\quad \\ldots",
+     "80,\\quad -160"
+    ],
+    [
+     "Write down the next two terms.",
+     "3,\\quad -6,\\quad 12,\\quad -24,\\quad \\ldots",
+     "48,\\quad -96"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.sequences.linear_nth_term": {
+  "levels": {
+   "1": [
+    [
+     "Find an expression for the \\(n\\)th term.",
+     "17,\\quad 21,\\quad 25,\\quad 29,\\quad 33,\\quad \\ldots",
+     "4n + 13"
+    ],
+    [
+     "Find an expression for the \\(n\\)th term.",
+     "8,\\quad 11,\\quad 14,\\quad 17,\\quad 20,\\quad \\ldots",
+     "3n + 5"
+    ]
+   ],
+   "2": [
+    [
+     "Find an expression for the \\(n\\)th term.",
+     "33,\\quad 29,\\quad 25,\\quad 21,\\quad 17,\\quad \\ldots",
+     "-4n + 37"
+    ],
+    [
+     "Find an expression for the \\(n\\)th term.",
+     "23,\\quad 20,\\quad 17,\\quad 14,\\quad 11,\\quad \\ldots",
+     "-3n + 26"
+    ]
+   ],
+   "3": [
+    [
+     "Find an expression for the \\(n\\)th term.",
+     "-3,\\quad 1,\\quad 5,\\quad 9,\\quad 13,\\quad \\ldots",
+     "4n - 7"
+    ],
+    [
+     "Find an expression for the \\(n\\)th term.",
+     "-11,\\quad -8,\\quad -5,\\quad -2,\\quad 1,\\quad \\ldots",
+     "3n - 14"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.sequences.quadratic_nth_term": {
+  "levels": {
+   "1": [
+    [
+     "Find an expression for the \\(n\\)th term.",
+     "-9,\\quad -10,\\quad -9,\\quad -6,\\quad -1,\\quad \\ldots",
+     "n^{2} - 4n - 6"
+    ],
+    [
+     "Find an expression for the \\(n\\)th term.",
+     "-2,\\quad -4,\\quad -4,\\quad -2,\\quad 2,\\quad \\ldots",
+     "n^{2} - 5n + 2"
+    ]
+   ],
+   "2": [
+    [
+     "Find an expression for the \\(n\\)th term.",
+     "0,\\quad 12,\\quad 30,\\quad 54,\\quad 84,\\quad \\ldots",
+     "3n^{2} + 3n - 6"
+    ],
+    [
+     "Find an expression for the \\(n\\)th term.",
+     "9,\\quad 14,\\quad 23,\\quad 36,\\quad 53,\\quad \\ldots",
+     "2n^{2} - n + 8"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.sequences.term_from_rule": {
+  "levels": {
+   "1": [
+    [
+     "The \\(n\\)th term of a sequence is \\(2n - 7\\). Find term number 13.",
+     "",
+     "19"
+    ],
+    [
+     "The \\(n\\)th term of a sequence is \\(-6n - 3\\). Find term number 12.",
+     "",
+     "-75"
+    ]
+   ],
+   "2": [
+    [
+     "The \\(n\\)th term of a sequence is \\(3n^{2} + 6n - 8\\). Find term number 13.",
+     "",
+     "577"
+    ],
+    [
+     "The \\(n\\)th term of a sequence is \\(2n^{2} + 2n + 6\\). Find term number 12.",
+     "",
+     "318"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "algebra.simultaneous.linear": {
+  "levels": {
+   "1": [
+    [
+     "Solve the simultaneous equations",
+     "\\begin{aligned} 7x + 4y = -41 \\\\ 4x - 4y = 8 \\end{aligned}",
+     "x = -3,\\quad y = -5"
+    ],
+    [
+     "Solve the simultaneous equations",
+     "\\begin{aligned} 5x + 2y = -8 \\\\ 7x - 2y = 32 \\end{aligned}",
+     "x = 2,\\quad y = -9"
+    ]
+   ],
+   "2": [
+    [
+     "Solve the simultaneous equations",
+     "\\begin{aligned} 4x + 4y = -32 \\\\ 2x - 12y = 54 \\end{aligned}",
+     "x = -3,\\quad y = -5"
+    ],
+    [
+     "Solve the simultaneous equations",
+     "\\begin{aligned} 2x + 5y = -41 \\\\ 6x - 20y = 192 \\end{aligned}",
+     "x = 2,\\quad y = -9"
+    ]
+   ],
+   "3": [
+    [
+     "Solve the simultaneous equations",
+     "\\begin{aligned} 7x + 7y = -56 \\\\ 3x - 5y = 16 \\end{aligned}",
+     "x = -3,\\quad y = -5"
+    ],
+    [
+     "Solve the simultaneous equations",
+     "\\begin{aligned} 3x + 7y = -57 \\\\ 5x - 5y = 55 \\end{aligned}",
+     "x = 2,\\quad y = -9"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.angles.around_point": {
+  "levels": {
+   "1": [
+    [
+     "Some angles meet at a point and go all the way round. The other angles are \\(45^{\\circ},\\quad 45^{\\circ}\\). Find the missing angle.",
+     "",
+     "270^{\\circ}"
+    ],
+    [
+     "Some angles meet at a point and go all the way round. The other angles are \\(76^{\\circ},\\quad 129^{\\circ}\\). Find the missing angle.",
+     "",
+     "155^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "Some angles meet at a point and go all the way round. The other angles are \\(45^{\\circ},\\quad 45^{\\circ},\\quad 75^{\\circ}\\). Find the missing angle.",
+     "",
+     "195^{\\circ}"
+    ],
+    [
+     "Some angles meet at a point and go all the way round. The other angles are \\(80^{\\circ},\\quad 124^{\\circ},\\quad 117^{\\circ}\\). Find the missing angle.",
+     "",
+     "39^{\\circ}"
+    ]
+   ],
+   "3": [
+    [
+     "Some angles meet at a point and go all the way round. Two of the angles are \\((4x + 9)^{\\circ}\\) and \\((4x + 9)^{\\circ}\\). The other angle is \\(270^{\\circ}\\). Find \\(x\\).",
+     "",
+     "x = 9"
+    ],
+    [
+     "Some angles meet at a point and go all the way round. Two of the angles are \\((4x + 56)^{\\circ}\\) and \\((4x + 109)^{\\circ}\\). The other angle is \\(155^{\\circ}\\). Find \\(x\\).",
+     "",
+     "x = 5"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.angles.quadrilateral": {
+  "levels": {
+   "1": [
+    [
+     "This is about the four angles of a quadrilateral. The other angles are \\(45^{\\circ},\\quad 45^{\\circ},\\quad 75^{\\circ}\\). Find the missing angle.",
+     "",
+     "195^{\\circ}"
+    ],
+    [
+     "This is about the four angles of a quadrilateral. The other angles are \\(80^{\\circ},\\quad 124^{\\circ},\\quad 117^{\\circ}\\). Find the missing angle.",
+     "",
+     "39^{\\circ}"
+    ]
+   ],
+   "3": [
+    [
+     "This is about the four angles of a quadrilateral. Two of the angles are \\((4x + 9)^{\\circ}\\) and \\((4x + 9)^{\\circ}\\). The other angles are \\(75^{\\circ},\\quad 195^{\\circ}\\). Find \\(x\\).",
+     "",
+     "x = 9"
+    ],
+    [
+     "This is about the four angles of a quadrilateral. Two of the angles are \\((4x + 36)^{\\circ}\\) and \\((4x + 80)^{\\circ}\\). The other angles are \\(117^{\\circ},\\quad 39^{\\circ}\\). Find \\(x\\).",
+     "",
+     "x = 11"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.angles.straight_line": {
+  "levels": {
+   "1": [
+    [
+     "Some angles meet on a straight line and fill it. The other angle is \\(45^{\\circ}\\). Find the missing angle.",
+     "",
+     "135^{\\circ}"
+    ],
+    [
+     "Some angles meet on a straight line and fill it. The other angle is \\(36^{\\circ}\\). Find the missing angle.",
+     "",
+     "144^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "Some angles meet on a straight line and fill it. The other angles are \\(25^{\\circ},\\quad 20^{\\circ}\\). Find the missing angle.",
+     "",
+     "135^{\\circ}"
+    ],
+    [
+     "Some angles meet on a straight line and fill it. The other angles are \\(36^{\\circ},\\quad 69^{\\circ}\\). Find the missing angle.",
+     "",
+     "75^{\\circ}"
+    ]
+   ],
+   "3": [
+    [
+     "Some angles meet on a straight line and fill it. Two of the angles are \\((x + 39)^{\\circ}\\) and \\((4x + 111)^{\\circ}\\). Find \\(x\\).",
+     "",
+     "x = 6"
+    ],
+    [
+     "Some angles meet on a straight line and fill it. Two of the angles are \\((x + 24)^{\\circ}\\) and \\((2x + 120)^{\\circ}\\). Find \\(x\\).",
+     "",
+     "x = 12"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.angles.triangle": {
+  "levels": {
+   "1": [
+    [
+     "This is about the three angles of a triangle. The other angles are \\(25^{\\circ},\\quad 20^{\\circ}\\). Find the missing angle.",
+     "",
+     "135^{\\circ}"
+    ],
+    [
+     "This is about the three angles of a triangle. The other angles are \\(36^{\\circ},\\quad 69^{\\circ}\\). Find the missing angle.",
+     "",
+     "75^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "An isosceles triangle has one angle of \\(26^{\\circ}\\) between its two equal sides. Find the size of each of the other angles.",
+     "",
+     "77^{\\circ}"
+    ],
+    [
+     "An isosceles triangle has one angle of \\(138^{\\circ}\\) between its two equal sides. Find the size of each of the other angles.",
+     "",
+     "21^{\\circ}"
+    ]
+   ],
+   "3": [
+    [
+     "This is about the three angles of a triangle. Two of the angles are \\((2x + 7)^{\\circ}\\) and \\((2x + 2)^{\\circ}\\). The other angle is \\(135^{\\circ}\\). Find \\(x\\).",
+     "",
+     "x = 9"
+    ],
+    [
+     "This is about the three angles of a triangle. Two of the angles are \\((4x + 16)^{\\circ}\\) and \\((4x + 49)^{\\circ}\\). The other angle is \\(75^{\\circ}\\). Find \\(x\\).",
+     "",
+     "x = 5"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.area.parallelogram": {
+  "levels": {
+   "1": [
+    [
+     "A parallelogram has base \\(6\\) cm, perpendicular height \\(20\\) cm. Work out its area.",
+     "",
+     "120\\ \\text{cm²}"
+    ],
+    [
+     "A parallelogram has base \\(5\\) cm, perpendicular height \\(12\\) cm. Work out its area.",
+     "",
+     "60\\ \\text{cm²}"
+    ]
+   ],
+   "2": [
+    [
+     "A parallelogram has base \\(5.5\\) cm, perpendicular height \\(16.6\\) cm. Work out its area.",
+     "",
+     "91.3\\ \\text{cm²}"
+    ],
+    [
+     "A parallelogram has base \\(5.1\\) cm, perpendicular height \\(10.2\\) cm. Work out its area.",
+     "",
+     "52.02\\ \\text{cm²}"
+    ]
+   ],
+   "3": [
+    [
+     "A parallelogram has area \\(91.3\\) cm² and perpendicular height \\(16.6\\) cm. Work out its base.",
+     "",
+     "5.5\\ \\text{cm}"
+    ],
+    [
+     "A parallelogram has area \\(52.02\\) cm² and perpendicular height \\(10.2\\) cm. Work out its base.",
+     "",
+     "5.1\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.area.rectangle": {
+  "levels": {
+   "1": [
+    [
+     "A rectangle has length \\(6\\) cm, width \\(20\\) cm. Work out its area.",
+     "",
+     "120\\ \\text{cm²}"
+    ],
+    [
+     "A rectangle has length \\(5\\) cm, width \\(12\\) cm. Work out its area.",
+     "",
+     "60\\ \\text{cm²}"
+    ]
+   ],
+   "2": [
+    [
+     "A rectangle has length \\(5.5\\) cm, width \\(16.6\\) cm. Work out its area.",
+     "",
+     "91.3\\ \\text{cm²}"
+    ],
+    [
+     "A rectangle has length \\(5.1\\) cm, width \\(10.2\\) cm. Work out its area.",
+     "",
+     "52.02\\ \\text{cm²}"
+    ]
+   ],
+   "3": [
+    [
+     "A rectangle has area \\(91.3\\) cm² and width \\(16.6\\) cm. Work out its length.",
+     "",
+     "5.5\\ \\text{cm}"
+    ],
+    [
+     "A rectangle has area \\(52.02\\) cm² and width \\(10.2\\) cm. Work out its length.",
+     "",
+     "5.1\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.area.trapezium": {
+  "levels": {
+   "1": [
+    [
+     "A trapezium has parallel side \\(6\\) cm, other parallel side \\(20\\) cm, perpendicular height \\(4\\) cm. Work out its area.",
+     "",
+     "52\\ \\text{cm²}"
+    ],
+    [
+     "A trapezium has parallel side \\(5\\) cm, other parallel side \\(12\\) cm, perpendicular height \\(18\\) cm. Work out its area.",
+     "",
+     "153\\ \\text{cm²}"
+    ]
+   ],
+   "2": [
+    [
+     "A trapezium has parallel side \\(5.5\\) cm, other parallel side \\(16.6\\) cm, perpendicular height \\(3.7\\) cm. Work out its area.",
+     "",
+     "40.885\\ \\text{cm²}"
+    ],
+    [
+     "A trapezium has parallel side \\(5.1\\) cm, other parallel side \\(10.2\\) cm, perpendicular height \\(14.9\\) cm. Work out its area.",
+     "",
+     "113.985\\ \\text{cm²}"
+    ]
+   ],
+   "3": [
+    [
+     "A trapezium has parallel sides \\(6\\) cm and \\(20\\) cm and area \\(52\\) cm². Work out its perpendicular height.",
+     "",
+     "4\\ \\text{cm}"
+    ],
+    [
+     "A trapezium has parallel sides \\(5\\) cm and \\(12\\) cm and area \\(153\\) cm². Work out its perpendicular height.",
+     "",
+     "18\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.area.triangle": {
+  "levels": {
+   "1": [
+    [
+     "A triangle has base \\(6\\) cm, perpendicular height \\(20\\) cm. Work out its area.",
+     "",
+     "60\\ \\text{cm²}"
+    ],
+    [
+     "A triangle has base \\(5\\) cm, perpendicular height \\(12\\) cm. Work out its area.",
+     "",
+     "30\\ \\text{cm²}"
+    ]
+   ],
+   "2": [
+    [
+     "A triangle has base \\(5.5\\) cm, perpendicular height \\(16.6\\) cm. Work out its area.",
+     "",
+     "45.65\\ \\text{cm²}"
+    ],
+    [
+     "A triangle has base \\(5.1\\) cm, perpendicular height \\(10.2\\) cm. Work out its area.",
+     "",
+     "26.01\\ \\text{cm²}"
+    ]
+   ],
+   "3": [
+    [
+     "A triangle has area \\(45.65\\) cm² and perpendicular height \\(16.6\\) cm. Work out its base.",
+     "",
+     "5.5\\ \\text{cm}"
+    ],
+    [
+     "A triangle has area \\(26.01\\) cm² and perpendicular height \\(10.2\\) cm. Work out its base.",
+     "",
+     "5.1\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.circles.arc_sector": {
+  "levels": {
+   "1": [
+    [
+     "A sector of a circle has radius \\(11\\) cm and angle \\(45^{\\circ}\\). Work out the arc length. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "\\frac{11}{4}\\pi\\ \\text{cm}"
+    ],
+    [
+     "A sector of a circle has radius \\(7\\) cm and angle \\(40^{\\circ}\\). Work out the arc length. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "\\frac{14}{9}\\pi\\ \\text{cm}"
+    ]
+   ],
+   "2": [
+    [
+     "A sector of a circle has radius \\(11\\) cm and angle \\(45^{\\circ}\\). Work out the area of the sector. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "\\frac{121}{8}\\pi\\ \\text{cm²}"
+    ],
+    [
+     "A sector of a circle has radius \\(7\\) cm and angle \\(40^{\\circ}\\). Work out the area of the sector. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "\\frac{49}{9}\\pi\\ \\text{cm²}"
+    ]
+   ],
+   "3": [
+    [
+     "A sector of a circle has radius \\(11\\) cm and angle \\(45^{\\circ}\\). Work out the arc length. Give your answer to 1 decimal place.",
+     "",
+     "8.6\\ \\text{cm}"
+    ],
+    [
+     "A sector of a circle has radius \\(7\\) cm and angle \\(40^{\\circ}\\). Work out the arc length. Give your answer to 1 decimal place.",
+     "",
+     "4.9\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.circles.area": {
+  "levels": {
+   "1": [
+    [
+     "A circle has radius \\(5\\) cm. Work out its area. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "25\\pi\\ \\text{cm²}"
+    ],
+    [
+     "A circle has radius \\(4\\) cm. Work out its area. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "16\\pi\\ \\text{cm²}"
+    ]
+   ],
+   "2": [
+    [
+     "A circle has radius \\(5\\) cm. Work out its area. Give your answer to 1 decimal place.",
+     "",
+     "78.5\\ \\text{cm²}"
+    ],
+    [
+     "A circle has radius \\(4\\) cm. Work out its area. Give your answer to 1 decimal place.",
+     "",
+     "50.3\\ \\text{cm²}"
+    ]
+   ],
+   "3": [
+    [
+     "A circle has area \\(25\\pi\\) cm². Work out its radius.",
+     "",
+     "5\\ \\text{cm}"
+    ],
+    [
+     "A circle has area \\(16\\pi\\) cm². Work out its radius.",
+     "",
+     "4\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.circles.circumference": {
+  "levels": {
+   "1": [
+    [
+     "A circle has radius \\(5\\) cm. Work out its circumference. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "10\\pi\\ \\text{cm}"
+    ],
+    [
+     "A circle has radius \\(4\\) cm. Work out its circumference. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "8\\pi\\ \\text{cm}"
+    ]
+   ],
+   "2": [
+    [
+     "A circle has radius \\(5\\) cm. Work out its circumference. Give your answer to 1 decimal place.",
+     "",
+     "31.4\\ \\text{cm}"
+    ],
+    [
+     "A circle has radius \\(4\\) cm. Work out its circumference. Give your answer to 1 decimal place.",
+     "",
+     "25.1\\ \\text{cm}"
+    ]
+   ],
+   "3": [
+    [
+     "A circle has radius \\(5\\) cm. Work out its circumference. Give your answer to 1 decimal place.",
+     "",
+     "31.4\\ \\text{cm}"
+    ],
+    [
+     "A circle has diameter \\(8\\) cm. Work out its circumference. Give your answer to 1 decimal place.",
+     "",
+     "25.1\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.perimeter.rectangle": {
+  "levels": {
+   "1": [
+    [
+     "A rectangle has length \\(6\\) cm, width \\(20\\) cm. Work out its perimeter.",
+     "",
+     "52\\ \\text{cm}"
+    ],
+    [
+     "A rectangle has length \\(5\\) cm, width \\(12\\) cm. Work out its perimeter.",
+     "",
+     "34\\ \\text{cm}"
+    ]
+   ],
+   "2": [
+    [
+     "A rectangle has length \\(5.5\\) cm, width \\(16.6\\) cm. Work out its perimeter.",
+     "",
+     "44.2\\ \\text{cm}"
+    ],
+    [
+     "A rectangle has length \\(5.1\\) cm, width \\(10.2\\) cm. Work out its perimeter.",
+     "",
+     "30.6\\ \\text{cm}"
+    ]
+   ],
+   "3": [
+    [
+     "A rectangle has perimeter \\(44.2\\) cm and width \\(16.6\\) cm. Work out its length.",
+     "",
+     "5.5\\ \\text{cm}"
+    ],
+    [
+     "A rectangle has perimeter \\(30.6\\) cm and width \\(10.2\\) cm. Work out its length.",
+     "",
+     "5.1\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.polygons.interior_sum": {
+  "levels": {
+   "1": [
+    [
+     "Work out the sum of the interior angles of a polygon with 5 sides.",
+     "",
+     "540^{\\circ}"
+    ],
+    [
+     "Work out the sum of the interior angles of a polygon with 4 sides.",
+     "",
+     "360^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the sum of the interior angles of a polygon with 15 sides.",
+     "",
+     "2340^{\\circ}"
+    ],
+    [
+     "Work out the sum of the interior angles of a polygon with 14 sides.",
+     "",
+     "2160^{\\circ}"
+    ]
+   ],
+   "3": [
+    [
+     "The interior angles of a polygon add up to \\(2340^{\\circ}\\). How many sides does it have?",
+     "",
+     "15"
+    ],
+    [
+     "The interior angles of a polygon add up to \\(2160^{\\circ}\\). How many sides does it have?",
+     "",
+     "14"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.polygons.regular_angles": {
+  "levels": {
+   "1": [
+    [
+     "A regular polygon has 5 sides. Work out the size of each exterior angle.",
+     "",
+     "72^{\\circ}"
+    ],
+    [
+     "A regular polygon has 4 sides. Work out the size of each exterior angle.",
+     "",
+     "90^{\\circ}"
+    ]
+   ],
+   "2": [
+    [
+     "A regular polygon has 5 sides. Work out the size of each interior angle.",
+     "",
+     "108^{\\circ}"
+    ],
+    [
+     "A regular polygon has 4 sides. Work out the size of each interior angle.",
+     "",
+     "90^{\\circ}"
+    ]
+   ],
+   "3": [
+    [
+     "Each exterior angle of a regular polygon is \\(72^{\\circ}\\). How many sides does it have?",
+     "",
+     "5"
+    ],
+    [
+     "Each interior angle of a regular polygon is \\(90^{\\circ}\\). How many sides does it have?",
+     "",
+     "4"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.pythagoras.distance_between_points": {
+  "levels": {
+   "1": [
+    [
+     "Work out the distance between \\((-4, -6)\\) and \\((1, -18)\\).",
+     "",
+     "13"
+    ],
+    [
+     "Work out the distance between \\((-5, 2)\\) and \\((3, 17)\\).",
+     "",
+     "17"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the distance between \\((-4, -6)\\) and \\((-6, -11)\\). Give your answer to 1 decimal place.",
+     "",
+     "5.4"
+    ],
+    [
+     "Work out the distance between \\((-5, 2)\\) and \\((4, 11)\\). Give your answer to 1 decimal place.",
+     "",
+     "12.7"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.pythagoras.hypotenuse": {
+  "levels": {
+   "1": [
+    [
+     "A right-angled triangle has shorter sides \\(5\\) cm and \\(12\\) cm. Work out the length of the hypotenuse.",
+     "",
+     "13\\ \\text{cm}"
+    ],
+    [
+     "A right-angled triangle has shorter sides \\(9\\) cm and \\(12\\) cm. Work out the length of the hypotenuse.",
+     "",
+     "15\\ \\text{cm}"
+    ]
+   ],
+   "2": [
+    [
+     "A right-angled triangle has shorter sides \\(4\\) cm and \\(11\\) cm. Work out the length of the hypotenuse. Give your answer to 1 decimal place.",
+     "",
+     "11.7\\ \\text{cm}"
+    ],
+    [
+     "A right-angled triangle has shorter sides \\(3\\) cm and \\(7\\) cm. Work out the length of the hypotenuse. Give your answer to 1 decimal place.",
+     "",
+     "7.6\\ \\text{cm}"
+    ]
+   ],
+   "3": [
+    [
+     "A right-angled triangle has shorter sides \\(4\\) cm and \\(11\\) cm. Work out the length of the hypotenuse. Give your answer as a surd in its simplest form.",
+     "",
+     "\\sqrt{137}\\ \\text{cm}"
+    ],
+    [
+     "A right-angled triangle has shorter sides \\(3\\) cm and \\(7\\) cm. Work out the length of the hypotenuse. Give your answer as a surd in its simplest form.",
+     "",
+     "\\sqrt{58}\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.pythagoras.shorter_side": {
+  "levels": {
+   "1": [
+    [
+     "A right-angled triangle has hypotenuse \\(39\\) cm and one shorter side \\(36\\) cm. Work out the length of the other shorter side.",
+     "",
+     "15\\ \\text{cm}"
+    ],
+    [
+     "A right-angled triangle has hypotenuse \\(10\\) cm and one shorter side \\(8\\) cm. Work out the length of the other shorter side.",
+     "",
+     "6\\ \\text{cm}"
+    ]
+   ],
+   "2": [
+    [
+     "A right-angled triangle has hypotenuse \\(10\\) cm and one shorter side \\(3\\) cm. Work out the length of the other shorter side. Give your answer to 1 decimal place.",
+     "",
+     "9.5\\ \\text{cm}"
+    ],
+    [
+     "A right-angled triangle has hypotenuse \\(9\\) cm and one shorter side \\(4\\) cm. Work out the length of the other shorter side. Give your answer to 1 decimal place.",
+     "",
+     "8.1\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.surface_area.cuboid": {
+  "levels": {
+   "1": [
+    [
+     "A cuboid has length \\(6\\) cm, width \\(20\\) cm, height \\(4\\) cm. Work out its surface area.",
+     "",
+     "448\\ \\text{cm²}"
+    ],
+    [
+     "A cuboid has length \\(5\\) cm, width \\(12\\) cm, height \\(18\\) cm. Work out its surface area.",
+     "",
+     "732\\ \\text{cm²}"
+    ]
+   ],
+   "2": [
+    [
+     "A cuboid has length \\(5.5\\) cm, width \\(16.6\\) cm, height \\(3.7\\) cm. Work out its surface area.",
+     "",
+     "346.14\\ \\text{cm²}"
+    ],
+    [
+     "A cuboid has length \\(5.1\\) cm, width \\(10.2\\) cm, height \\(14.9\\) cm. Work out its surface area.",
+     "",
+     "559.98\\ \\text{cm²}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.trigonometry.exact_values": {
+  "levels": {
+   "1": [
+    [
+     "Write down the exact value.",
+     "\\cos 45^{\\circ}",
+     "\\frac{\\sqrt{2}}{2}"
+    ],
+    [
+     "Write down the exact value.",
+     "\\cos 30^{\\circ}",
+     "\\frac{\\sqrt{3}}{2}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.trigonometry.find_angle": {
+  "levels": {
+   "1": [
+    [
+     "In a right-angled triangle, the side opposite to the angle \\(\\theta\\) is \\(3\\) cm and the hypotenuse is \\(23\\) cm. Work out \\(\\theta\\). Give your answer to 1 decimal place.",
+     "",
+     "7.5^{\\circ}"
+    ],
+    [
+     "In a right-angled triangle, the side opposite to the angle \\(\\theta\\) is \\(9\\) cm and the hypotenuse is \\(15\\) cm. Work out \\(\\theta\\). Give your answer to 1 decimal place.",
+     "",
+     "36.9^{\\circ}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.trigonometry.find_side": {
+  "levels": {
+   "1": [
+    [
+     "In a right-angled triangle, one angle is \\(18^{\\circ}\\). The hypotenuse is \\(11\\) cm. Work out the length of the opposite side. Give your answer to 1 decimal place.",
+     "",
+     "3.4\\ \\text{cm}"
+    ],
+    [
+     "In a right-angled triangle, one angle is \\(50^{\\circ}\\). The hypotenuse is \\(19\\) cm. Work out the length of the opposite side. Give your answer to 1 decimal place.",
+     "",
+     "14.6\\ \\text{cm}"
+    ]
+   ],
+   "2": [
+    [
+     "In a right-angled triangle, one angle is \\(18^{\\circ}\\). The side opposite to this angle is \\(11\\) cm. Work out the length of the hypotenuse. Give your answer to 1 decimal place.",
+     "",
+     "35.6\\ \\text{cm}"
+    ],
+    [
+     "In a right-angled triangle, one angle is \\(50^{\\circ}\\). The side opposite to this angle is \\(19\\) cm. Work out the length of the hypotenuse. Give your answer to 1 decimal place.",
+     "",
+     "24.8\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.units.metric_conversion": {
+  "levels": {
+   "1": [
+    [
+     "Convert \\(8\\) cm into mm.",
+     "",
+     "80\\ \\text{mm}"
+    ],
+    [
+     "Convert \\(33\\) km into m.",
+     "",
+     "33{,}000\\ \\text{m}"
+    ]
+   ],
+   "2": [
+    [
+     "Convert \\(19.32\\) cm into mm.",
+     "",
+     "193.2\\ \\text{mm}"
+    ],
+    [
+     "Convert \\(83.86\\) m into km.",
+     "",
+     "0.08386\\ \\text{km}"
+    ]
+   ],
+   "3": [
+    [
+     "Convert \\(32\\) m² into cm².",
+     "",
+     "320{,}000\\ \\text{cm²}"
+    ],
+    [
+     "Convert \\(3300\\) mm² into cm².",
+     "",
+     "33\\ \\text{cm²}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.vectors.column_vectors": {
+  "levels": {
+   "1": [
+    [
+     "Work out",
+     "\\begin{pmatrix} -5 \\\\ 9 \\end{pmatrix} + \\begin{pmatrix} -7 \\\\ -1 \\end{pmatrix}",
+     "\\begin{pmatrix} -12 \\\\ 8 \\end{pmatrix}"
+    ],
+    [
+     "Work out",
+     "\\begin{pmatrix} -6 \\\\ 1 \\end{pmatrix} + \\begin{pmatrix} 7 \\\\ 7 \\end{pmatrix}",
+     "\\begin{pmatrix} 1 \\\\ 8 \\end{pmatrix}"
+    ]
+   ],
+   "2": [
+    [
+     "Work out",
+     "-3\\begin{pmatrix} -5 \\\\ 9 \\end{pmatrix}",
+     "\\begin{pmatrix} 15 \\\\ -27 \\end{pmatrix}"
+    ],
+    [
+     "Work out",
+     "5\\begin{pmatrix} -6 \\\\ 1 \\end{pmatrix}",
+     "\\begin{pmatrix} -30 \\\\ 5 \\end{pmatrix}"
+    ]
+   ],
+   "3": [
+    [
+     "Work out",
+     "2\\begin{pmatrix} -5 \\\\ 9 \\end{pmatrix} + 3\\begin{pmatrix} -7 \\\\ -1 \\end{pmatrix}",
+     "\\begin{pmatrix} -31 \\\\ 15 \\end{pmatrix}"
+    ],
+    [
+     "Work out",
+     "4\\begin{pmatrix} -6 \\\\ 1 \\end{pmatrix} - 3\\begin{pmatrix} 7 \\\\ 7 \\end{pmatrix}",
+     "\\begin{pmatrix} -45 \\\\ -17 \\end{pmatrix}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.volume.cuboid": {
+  "levels": {
+   "1": [
+    [
+     "A cuboid has length \\(6\\) cm, width \\(20\\) cm, height \\(4\\) cm. Work out its volume.",
+     "",
+     "480\\ \\text{cm³}"
+    ],
+    [
+     "A cuboid has length \\(5\\) cm, width \\(12\\) cm, height \\(18\\) cm. Work out its volume.",
+     "",
+     "1080\\ \\text{cm³}"
+    ]
+   ],
+   "2": [
+    [
+     "A cuboid has length \\(5.5\\) cm, width \\(16.6\\) cm, height \\(3.7\\) cm. Work out its volume.",
+     "",
+     "337.81\\ \\text{cm³}"
+    ],
+    [
+     "A cuboid has length \\(5.1\\) cm, width \\(10.2\\) cm, height \\(14.9\\) cm. Work out its volume.",
+     "",
+     "775.098\\ \\text{cm³}"
+    ]
+   ],
+   "3": [
+    [
+     "A cuboid has volume \\(337.81\\) cm³ and length \\(5.5\\) cm, height \\(3.7\\) cm. Work out its width.",
+     "",
+     "16.6\\ \\text{cm}"
+    ],
+    [
+     "A cuboid has volume \\(775.098\\) cm³ and length \\(5.1\\) cm, width \\(10.2\\) cm. Work out its height.",
+     "",
+     "14.9\\ \\text{cm}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.volume.cylinder": {
+  "levels": {
+   "1": [
+    [
+     "A cylinder has radius \\(3\\) cm and height \\(20\\) cm. Work out its volume. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "180\\pi\\ \\text{cm³}"
+    ],
+    [
+     "A cylinder has radius \\(2\\) cm and height \\(12\\) cm. Work out its volume. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "48\\pi\\ \\text{cm³}"
+    ]
+   ],
+   "2": [
+    [
+     "A cylinder has radius \\(3\\) cm and height \\(20\\) cm. Work out its volume. Give your answer to 1 decimal place.",
+     "",
+     "565.5\\ \\text{cm³}"
+    ],
+    [
+     "A cylinder has radius \\(2\\) cm and height \\(12\\) cm. Work out its volume. Give your answer to 1 decimal place.",
+     "",
+     "150.8\\ \\text{cm³}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.volume.prism": {
+  "levels": {
+   "1": [
+    [
+     "A prism has a cross-section of area \\(77\\) cm² and length \\(6\\) cm. Work out its volume.",
+     "",
+     "462\\ \\text{cm³}"
+    ],
+    [
+     "A prism has a cross-section of area \\(45\\) cm² and length \\(5\\) cm. Work out its volume.",
+     "",
+     "225\\ \\text{cm³}"
+    ]
+   ],
+   "2": [
+    [
+     "A triangular prism has length \\(6\\) cm. Its cross-section is a triangle with base \\(11\\) cm and perpendicular height \\(15\\) cm. Work out its volume.",
+     "",
+     "495\\ \\text{cm³}"
+    ],
+    [
+     "A triangular prism has length \\(5\\) cm. Its cross-section is a triangle with base \\(7\\) cm and perpendicular height \\(10\\) cm. Work out its volume.",
+     "",
+     "175\\ \\text{cm³}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "geometry.volume.sphere_cone": {
+  "levels": {
+   "1": [
+    [
+     "A pyramid has a square base of side \\(4\\) cm and perpendicular height \\(11\\) cm. Work out its volume.",
+     "",
+     "\\frac{176}{3}\\ \\text{cm³}"
+    ],
+    [
+     "A pyramid has a square base of side \\(3\\) cm and perpendicular height \\(7\\) cm. Work out its volume.",
+     "",
+     "21\\ \\text{cm³}"
+    ]
+   ],
+   "2": [
+    [
+     "A cone has radius \\(3\\) cm and perpendicular height \\(11\\) cm. Work out its volume. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "33\\pi\\ \\text{cm³}"
+    ],
+    [
+     "A cone has radius \\(2\\) cm and perpendicular height \\(7\\) cm. Work out its volume. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "\\frac{28}{3}\\pi\\ \\text{cm³}"
+    ]
+   ],
+   "3": [
+    [
+     "A sphere has radius \\(3\\) cm. Work out its volume. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "36\\pi\\ \\text{cm³}"
+    ],
+    [
+     "A sphere has radius \\(2\\) cm. Work out its volume. Give your answer in terms of \\(\\pi\\).",
+     "",
+     "\\frac{32}{3}\\pi\\ \\text{cm³}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.decimals.add_subtract": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "98.1 - 18.9",
+     "79.2"
+    ],
+    [
+     "",
+     "16.5 + 65.8",
+     "82.3"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "98.08 - 18.72",
+     "79.36"
+    ],
+    [
+     "",
+     "16.49 + 66.82",
+     "83.31"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "64.779 - 33.1",
+     "31.679"
+    ],
+    [
+     "",
+     "65.8 + 83.13",
+     "148.93"
+    ]
+   ],
+   "4": [
+    [
+     "",
+     "6 - 2.1",
+     "3.9"
+    ],
+    [
+     "",
+     "5 - 4.65",
+     "0.35"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.decimals.divide": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "108.6 \\div 6",
+     "18.1"
+    ],
+    [
+     "",
+     "32.4 \\div 3",
+     "10.8"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "10 \\div 0.25",
+     "40"
+    ],
+    [
+     "",
+     "6 \\div 0.2",
+     "30"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "1.96 \\div 0.4",
+     "4.9"
+    ],
+    [
+     "",
+     "9.8 \\div 2.8",
+     "3.5"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.decimals.multiply": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "18.1 \\times 6",
+     "108.6"
+    ],
+    [
+     "",
+     "10.8 \\times 3",
+     "32.4"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "2.9 \\times 1.4",
+     "4.06"
+    ],
+    [
+     "",
+     "1.5 \\times 8.8",
+     "13.2"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "2.72 \\times 1.4",
+     "3.808"
+    ],
+    [
+     "",
+     "1.49 \\times 8.1",
+     "12.069"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.decimals.powers_of_ten": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "261.1 \\times 100",
+     "26{,}110"
+    ],
+    [
+     "",
+     "905.3 \\times 1000",
+     "905{,}300"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "261.1 \\div 100",
+     "2.611"
+    ],
+    [
+     "",
+     "905.3 \\div 1000",
+     "0.9053"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "261.1 \\div 0.01",
+     "26{,}110"
+    ],
+    [
+     "",
+     "905.3 \\div 0.01",
+     "90{,}530"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.factors.find_primes": {
+  "levels": {
+   "1": [
+    [
+     "Which of these numbers are prime?",
+     "15,\\quad 25,\\quad 29,\\quad 6,\\quad 24,\\quad 8",
+     "29"
+    ],
+    [
+     "Which of these numbers are prime?",
+     "13,\\quad 26,\\quad 30,\\quad 8,\\quad 22,\\quad 14",
+     "13"
+    ]
+   ],
+   "2": [
+    [
+     "Which of these numbers are prime?",
+     "48,\\quad 87,\\quad 67,\\quad 15,\\quad 80,\\quad 25",
+     "67"
+    ],
+    [
+     "Which of these numbers are prime?",
+     "31,\\quad 88,\\quad 90,\\quad 96,\\quad 42,\\quad 22",
+     "31"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.factors.hcf": {
+  "levels": {
+   "1": [
+    [
+     "Find the highest common factor (HCF) of 6 and 21.",
+     "",
+     "3"
+    ],
+    [
+     "Find the highest common factor (HCF) of 12 and 26.",
+     "",
+     "2"
+    ]
+   ],
+   "2": [
+    [
+     "Find the highest common factor (HCF) of 76 and 80.",
+     "",
+     "4"
+    ],
+    [
+     "Find the highest common factor (HCF) of 63 and 87.",
+     "",
+     "3"
+    ]
+   ],
+   "3": [
+    [
+     "Find the highest common factor (HCF) of 876 and 894.",
+     "",
+     "6"
+    ],
+    [
+     "Find the highest common factor (HCF) of 410 and 745.",
+     "",
+     "5"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.factors.lcm": {
+  "levels": {
+   "1": [
+    [
+     "Find the lowest common multiple (LCM) of 4 and 10.",
+     "",
+     "20"
+    ],
+    [
+     "Find the lowest common multiple (LCM) of 3 and 7.",
+     "",
+     "21"
+    ]
+   ],
+   "2": [
+    [
+     "Find the lowest common multiple (LCM) of 6 and 28.",
+     "",
+     "84"
+    ],
+    [
+     "Find the lowest common multiple (LCM) of 5 and 18.",
+     "",
+     "90"
+    ]
+   ],
+   "3": [
+    [
+     "Find the lowest common multiple (LCM) of 19 and 96.",
+     "",
+     "1824"
+    ],
+    [
+     "Find the lowest common multiple (LCM) of 17 and 60.",
+     "",
+     "1020"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.factors.list_factors": {
+  "levels": {
+   "1": [
+    [
+     "List all the factors of 8.",
+     "",
+     "1,\\quad 2,\\quad 4,\\quad 8"
+    ],
+    [
+     "List all the factors of 8.",
+     "",
+     "1,\\quad 2,\\quad 4,\\quad 8"
+    ]
+   ],
+   "2": [
+    [
+     "List all the factors of 35.",
+     "",
+     "1,\\quad 5,\\quad 7,\\quad 35"
+    ],
+    [
+     "List all the factors of 34.",
+     "",
+     "1,\\quad 2,\\quad 17,\\quad 34"
+    ]
+   ],
+   "3": [
+    [
+     "List all the factors of 78.",
+     "",
+     "1,\\quad 2,\\quad 3,\\quad 6,\\quad 13,\\quad 26,\\quad 39,\\quad 78"
+    ],
+    [
+     "List all the factors of 76.",
+     "",
+     "1,\\quad 2,\\quad 4,\\quad 19,\\quad 38,\\quad 76"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.factors.prime_factorisation": {
+  "levels": {
+   "1": [
+    [
+     "Write 60 as a product of its prime factors. Give your answer in index form.",
+     "",
+     "2^{2} \\times 3 \\times 5"
+    ],
+    [
+     "Write 60 as a product of its prime factors. Give your answer in index form.",
+     "",
+     "2^{2} \\times 3 \\times 5"
+    ]
+   ],
+   "2": [
+    [
+     "Write 75 as a product of its prime factors. Give your answer in index form.",
+     "",
+     "3 \\times 5^{2}"
+    ],
+    [
+     "Write 756 as a product of its prime factors. Give your answer in index form.",
+     "",
+     "2^{2} \\times 3^{3} \\times 7"
+    ]
+   ],
+   "3": [
+    [
+     "Write 165 as a product of its prime factors. Give your answer in index form.",
+     "",
+     "3 \\times 5 \\times 11"
+    ],
+    [
+     "Write 2860 as a product of its prime factors. Give your answer in index form.",
+     "",
+     "2^{2} \\times 5 \\times 11 \\times 13"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fdp.decimal_to_fraction": {
+  "levels": {
+   "1": [
+    [
+     "Write as a fraction in its simplest form.",
+     "0.9",
+     "\\frac{9}{10}"
+    ],
+    [
+     "Write as a fraction in its simplest form.",
+     "0.5",
+     "\\frac{1}{2}"
+    ]
+   ],
+   "2": [
+    [
+     "Write as a fraction in its simplest form.",
+     "0.72",
+     "\\frac{18}{25}"
+    ],
+    [
+     "Write as a fraction in its simplest form.",
+     "0.49",
+     "\\frac{49}{100}"
+    ]
+   ],
+   "3": [
+    [
+     "Write as a fraction in its simplest form.",
+     "0.582",
+     "\\frac{291}{500}"
+    ],
+    [
+     "Write as a fraction in its simplest form.",
+     "0.327",
+     "\\frac{327}{1000}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fdp.fraction_to_decimal": {
+  "levels": {
+   "1": [
+    [
+     "Write as a decimal.",
+     "\\frac{1}{4}",
+     "0.25"
+    ],
+    [
+     "Write as a decimal.",
+     "\\frac{1}{2}",
+     "0.5"
+    ]
+   ],
+   "2": [
+    [
+     "Write as a decimal.",
+     "\\frac{3}{20}",
+     "0.15"
+    ],
+    [
+     "Write as a decimal.",
+     "\\frac{5}{8}",
+     "0.625"
+    ]
+   ],
+   "3": [
+    [
+     "Write as a decimal.",
+     "\\frac{87}{40}",
+     "2.175"
+    ],
+    [
+     "Write as a decimal.",
+     "\\frac{11}{16}",
+     "0.6875"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fdp.fraction_to_percentage": {
+  "levels": {
+   "1": [
+    [
+     "Write as a percentage.",
+     "\\frac{1}{4}",
+     "25\\%"
+    ],
+    [
+     "Write as a percentage.",
+     "\\frac{1}{2}",
+     "50\\%"
+    ]
+   ],
+   "2": [
+    [
+     "Write as a percentage.",
+     "\\frac{3}{16}",
+     "18.75\\%"
+    ],
+    [
+     "Write as a percentage.",
+     "\\frac{5}{8}",
+     "62.5\\%"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fdp.percentage_decimal": {
+  "levels": {
+   "1": [
+    [
+     "Write as a decimal.",
+     "18\\%",
+     "0.18"
+    ],
+    [
+     "Write as a decimal.",
+     "16\\%",
+     "0.16"
+    ]
+   ],
+   "2": [
+    [
+     "Write as a percentage.",
+     "0.18",
+     "18\\%"
+    ],
+    [
+     "Write as a percentage.",
+     "0.16",
+     "16\\%"
+    ]
+   ],
+   "3": [
+    [
+     "Write as a decimal.",
+     "17.9\\%",
+     "0.179"
+    ],
+    [
+     "Write as a percentage.",
+     "0.155",
+     "15.5\\%"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fdp.recurring_to_fraction": {
+  "levels": {
+   "1": [
+    [
+     "Write as a fraction in its simplest form.",
+     "0.\\dot{3}",
+     "\\frac{1}{3}"
+    ],
+    [
+     "Write as a fraction in its simplest form.",
+     "0.\\dot{2}",
+     "\\frac{2}{9}"
+    ]
+   ],
+   "2": [
+    [
+     "Write as a fraction in its simplest form.",
+     "0.\\dot{2}\\dot{9}",
+     "\\frac{29}{99}"
+    ],
+    [
+     "Write as a fraction in its simplest form.",
+     "0.\\dot{1}\\dot{5}",
+     "\\frac{5}{33}"
+    ]
+   ],
+   "3": [
+    [
+     "Write as a fraction in its simplest form.",
+     "0.3\\dot{2}",
+     "\\frac{29}{90}"
+    ],
+    [
+     "Write as a fraction in its simplest form.",
+     "0.1\\dot{6}",
+     "\\frac{1}{6}"
+    ]
+   ],
+   "4": [
+    [
+     "Write as a fraction in its simplest form.",
+     "0.3\\dot{9}\\dot{1}",
+     "\\frac{194}{495}"
+    ],
+    [
+     "Write as a fraction in its simplest form.",
+     "0.2\\dot{5}\\dot{8}",
+     "\\frac{128}{495}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fractions.add_subtract_different_denominators": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "\\frac{2}{3} + \\frac{3}{4}",
+     "1\\frac{5}{12}"
+    ],
+    [
+     "",
+     "\\frac{1}{3} + \\frac{2}{5}",
+     "\\frac{11}{15}"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "\\frac{3}{4} - \\frac{2}{3}",
+     "\\frac{1}{12}"
+    ],
+    [
+     "",
+     "\\frac{2}{5} - \\frac{1}{3}",
+     "\\frac{1}{15}"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "\\frac{1}{10} + \\frac{5}{8}",
+     "\\frac{29}{40}"
+    ],
+    [
+     "",
+     "\\frac{1}{6} - \\frac{1}{8}",
+     "\\frac{1}{24}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fractions.add_subtract_mixed_numbers": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "5\\frac{3}{4} + 1\\frac{1}{4}",
+     "7"
+    ],
+    [
+     "",
+     "3\\frac{1}{3} + 5\\frac{1}{3}",
+     "8\\frac{2}{3}"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "3\\frac{5}{6} + 1\\frac{11}{12}",
+     "5\\frac{3}{4}"
+    ],
+    [
+     "",
+     "5\\frac{1}{4} + 6\\frac{7}{16}",
+     "11\\frac{11}{16}"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "3\\frac{5}{6} - 1\\frac{11}{12}",
+     "1\\frac{11}{12}"
+    ],
+    [
+     "",
+     "6\\frac{7}{16} - 5\\frac{1}{4}",
+     "1\\frac{3}{16}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fractions.add_subtract_related_denominators": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "\\frac{1}{3} + \\frac{7}{12}",
+     "\\frac{11}{12}"
+    ],
+    [
+     "",
+     "\\frac{1}{2} + \\frac{1}{6}",
+     "\\frac{2}{3}"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "\\frac{7}{12} - \\frac{1}{3}",
+     "\\frac{1}{4}"
+    ],
+    [
+     "",
+     "\\frac{1}{2} - \\frac{1}{6}",
+     "\\frac{1}{3}"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "\\frac{1}{3} + \\frac{7}{12}",
+     "\\frac{11}{12}"
+    ],
+    [
+     "",
+     "\\frac{1}{2} - \\frac{1}{6}",
+     "\\frac{1}{3}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fractions.add_subtract_same_denominator": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "\\frac{6}{7} - \\frac{1}{7}",
+     "\\frac{5}{7}"
+    ],
+    [
+     "",
+     "\\frac{2}{6} - \\frac{1}{6}",
+     "\\frac{1}{6}"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "\\frac{7}{8} - \\frac{1}{8}",
+     "\\frac{3}{4}"
+    ],
+    [
+     "",
+     "\\frac{4}{6} - \\frac{1}{6}",
+     "\\frac{1}{2}"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "\\frac{4}{5} + \\frac{2}{5}",
+     "1\\frac{1}{5}"
+    ],
+    [
+     "",
+     "\\frac{3}{4} + \\frac{3}{4}",
+     "1\\frac{1}{2}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fractions.divide": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "\\frac{3}{4} \\div 9",
+     "\\frac{1}{12}"
+    ],
+    [
+     "",
+     "\\frac{1}{3} \\div 8",
+     "\\frac{1}{24}"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "\\frac{3}{4} \\div \\frac{1}{3}",
+     "2\\frac{1}{4}"
+    ],
+    [
+     "",
+     "\\frac{1}{3} \\div \\frac{2}{7}",
+     "1\\frac{1}{6}"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "4\\frac{3}{4} \\div 2\\frac{1}{3}",
+     "2\\frac{1}{28}"
+    ],
+    [
+     "",
+     "5\\frac{1}{3} \\div 3\\frac{2}{7}",
+     "1\\frac{43}{69}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fractions.equivalent": {
+  "levels": {
+   "1": [
+    [
+     "Find the missing number.",
+     "\\frac{1}{4} = \\frac{\\square}{16}",
+     "4"
+    ],
+    [
+     "Find the missing number.",
+     "\\frac{2}{3} = \\frac{\\square}{6}",
+     "4"
+    ]
+   ],
+   "2": [
+    [
+     "Find the missing number.",
+     "\\frac{1}{4} = \\frac{\\square}{24}",
+     "6"
+    ],
+    [
+     "Find the missing number.",
+     "\\frac{2}{3} = \\frac{\\square}{30}",
+     "20"
+    ]
+   ],
+   "3": [
+    [
+     "Find the missing number.",
+     "\\frac{2}{8} = \\frac{\\square}{24}",
+     "6"
+    ],
+    [
+     "Find the missing number.",
+     "\\frac{12}{18} = \\frac{\\square}{30}",
+     "20"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fractions.improper_to_mixed": {
+  "levels": {
+   "1": [
+    [
+     "Write as a mixed number.",
+     "\\frac{8}{3}",
+     "2\\frac{2}{3}"
+    ],
+    [
+     "Write as a mixed number.",
+     "\\frac{13}{2}",
+     "6\\frac{1}{2}"
+    ]
+   ],
+   "2": [
+    [
+     "Write as a mixed number.",
+     "\\frac{11}{4}",
+     "2\\frac{3}{4}"
+    ],
+    [
+     "Write as a mixed number.",
+     "\\frac{19}{3}",
+     "6\\frac{1}{3}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fractions.mixed_to_improper": {
+  "levels": {
+   "1": [
+    [
+     "Write as an improper fraction.",
+     "2\\frac{2}{3}",
+     "\\frac{8}{3}"
+    ],
+    [
+     "Write as an improper fraction.",
+     "6\\frac{1}{2}",
+     "\\frac{13}{2}"
+    ]
+   ],
+   "2": [
+    [
+     "Write as an improper fraction.",
+     "2\\frac{3}{4}",
+     "\\frac{11}{4}"
+    ],
+    [
+     "Write as an improper fraction.",
+     "6\\frac{1}{3}",
+     "\\frac{19}{3}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fractions.multiply": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "\\frac{1}{4} \\times 6",
+     "1\\frac{1}{2}"
+    ],
+    [
+     "",
+     "\\frac{2}{3} \\times 10",
+     "6\\frac{2}{3}"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "\\frac{3}{4} \\times \\frac{1}{3}",
+     "\\frac{1}{4}"
+    ],
+    [
+     "",
+     "\\frac{1}{3} \\times \\frac{2}{7}",
+     "\\frac{2}{21}"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "\\frac{6}{10} \\times \\frac{2}{6}",
+     "\\frac{1}{5}"
+    ],
+    [
+     "",
+     "\\frac{2}{12} \\times \\frac{4}{10}",
+     "\\frac{1}{15}"
+    ]
+   ],
+   "4": [
+    [
+     "",
+     "1\\frac{1}{3} \\times 2\\frac{5}{6}",
+     "3\\frac{7}{9}"
+    ],
+    [
+     "",
+     "1\\frac{1}{2} \\times 1\\frac{3}{4}",
+     "2\\frac{5}{8}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fractions.of_amount": {
+  "levels": {
+   "1": [
+    [
+     "Find \\(\\frac{1}{4}\\) of \\(44\\).",
+     "",
+     "11"
+    ],
+    [
+     "Find \\(\\frac{1}{3}\\) of \\(21\\).",
+     "",
+     "7"
+    ]
+   ],
+   "2": [
+    [
+     "Find \\(\\frac{3}{4}\\) of \\(24\\).",
+     "",
+     "18"
+    ],
+    [
+     "Find \\(\\frac{2}{3}\\) of \\(30\\).",
+     "",
+     "20"
+    ]
+   ],
+   "3": [
+    [
+     "Find \\(\\frac{9}{10}\\) of \\(590\\).",
+     "",
+     "531"
+    ],
+    [
+     "Find \\(\\frac{5}{9}\\) of \\(387\\).",
+     "",
+     "215"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.fractions.simplify": {
+  "levels": {
+   "1": [
+    [
+     "Write in its simplest form.",
+     "\\frac{4}{20}",
+     "\\frac{1}{5}"
+    ],
+    [
+     "Write in its simplest form.",
+     "\\frac{6}{8}",
+     "\\frac{3}{4}"
+    ]
+   ],
+   "2": [
+    [
+     "Write in its simplest form.",
+     "\\frac{6}{30}",
+     "\\frac{1}{5}"
+    ],
+    [
+     "Write in its simplest form.",
+     "\\frac{30}{40}",
+     "\\frac{3}{4}"
+    ]
+   ],
+   "3": [
+    [
+     "Write in its simplest form.",
+     "\\frac{203}{261}",
+     "\\frac{7}{9}"
+    ],
+    [
+     "Write in its simplest form.",
+     "\\frac{90}{144}",
+     "\\frac{5}{8}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.indices.combined": {
+  "levels": {
+   "1": [
+    [
+     "Write as a single power.",
+     "\\frac{4^{3} \\times 4^{6}}{4^{1}}",
+     "4^{8}"
+    ],
+    [
+     "Write as a single power.",
+     "\\frac{3^{7} \\times 3^{3}}{3^{4}}",
+     "3^{6}"
+    ]
+   ],
+   "2": [
+    [
+     "Write as a single power.",
+     "\\frac{\\left(4^{3}\\right)^{6}}{4^{4}}",
+     "4^{14}"
+    ],
+    [
+     "Write as a single power.",
+     "\\frac{\\left(3^{7}\\right)^{3}}{3^{8}}",
+     "3^{13}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.indices.divide_powers": {
+  "levels": {
+   "1": [
+    [
+     "Write as a single power.",
+     "4^{10} \\div 4^{6}",
+     "4^{4}"
+    ],
+    [
+     "Write as a single power.",
+     "3^{11} \\div 3^{3}",
+     "3^{8}"
+    ]
+   ],
+   "2": [
+    [
+     "Write as a single power.",
+     "4^{25} \\div 4^{4}",
+     "4^{21}"
+    ],
+    [
+     "Write as a single power.",
+     "3^{31} \\div 3^{18}",
+     "3^{13}"
+    ]
+   ],
+   "3": [
+    [
+     "Write as a single power.",
+     "4^{22} \\div 4",
+     "4^{21}"
+    ],
+    [
+     "Write as a single power.",
+     "3^{14} \\div 3",
+     "3^{13}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.indices.fractional": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "9^{\\frac{1}{2}}",
+     "3"
+    ],
+    [
+     "",
+     "49^{\\frac{1}{2}}",
+     "7"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "9^{\\frac{3}{2}}",
+     "27"
+    ],
+    [
+     "",
+     "49^{\\frac{3}{2}}",
+     "343"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "9^{-\\frac{3}{2}}",
+     "\\frac{1}{27}"
+    ],
+    [
+     "",
+     "49^{-\\frac{3}{2}}",
+     "\\frac{1}{343}"
+    ]
+   ],
+   "4": [
+    [
+     "",
+     "\\left(\\frac{1}{9}\\right)^{\\frac{3}{2}}",
+     "\\frac{1}{27}"
+    ],
+    [
+     "",
+     "\\left(\\frac{4}{49}\\right)^{\\frac{3}{2}}",
+     "\\frac{8}{343}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.indices.multiply_powers": {
+  "levels": {
+   "1": [
+    [
+     "Write as a single power.",
+     "4^{3} \\times 4^{6}",
+     "4^{9}"
+    ],
+    [
+     "Write as a single power.",
+     "3^{7} \\times 3^{3}",
+     "3^{10}"
+    ]
+   ],
+   "2": [
+    [
+     "Write as a single power.",
+     "4^{20} \\times 4^{4}",
+     "4^{24}"
+    ],
+    [
+     "Write as a single power.",
+     "3^{12} \\times 3^{18}",
+     "3^{30}"
+    ]
+   ],
+   "3": [
+    [
+     "Write as a single power.",
+     "4 \\times 4^{4}",
+     "4^{5}"
+    ],
+    [
+     "Write as a single power.",
+     "3 \\times 3^{18}",
+     "3^{19}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.indices.power_of_power": {
+  "levels": {
+   "1": [
+    [
+     "Write as a single power.",
+     "\\left(4^{6}\\right)^{2}",
+     "4^{12}"
+    ],
+    [
+     "Write as a single power.",
+     "\\left(3^{4}\\right)^{6}",
+     "3^{24}"
+    ]
+   ],
+   "2": [
+    [
+     "Write as a single power.",
+     "\\left(4^{11}\\right)^{15}",
+     "4^{165}"
+    ],
+    [
+     "Write as a single power.",
+     "\\left(3^{7}\\right)^{10}",
+     "3^{70}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.indices.zero_negative": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "4^{0}",
+     "1"
+    ],
+    [
+     "",
+     "3^{-1}",
+     "\\frac{1}{3}"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "4^{-2}",
+     "\\frac{1}{16}"
+    ],
+    [
+     "",
+     "3^{-3}",
+     "\\frac{1}{27}"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "\\left(\\frac{1}{3}\\right)^{-2}",
+     "9"
+    ],
+    [
+     "",
+     "\\left(\\frac{3}{2}\\right)^{-3}",
+     "\\frac{8}{27}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.integers.add_no_carry": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "3 + 5",
+     "8"
+    ],
+    [
+     "",
+     "2 + 3",
+     "5"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "31 + 54",
+     "85"
+    ],
+    [
+     "",
+     "28 + 30",
+     "58"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "311 + 547",
+     "858"
+    ],
+    [
+     "",
+     "283 + 304",
+     "587"
+    ]
+   ],
+   "4": [
+    [
+     "",
+     "3117 + 5471",
+     "8588"
+    ],
+    [
+     "",
+     "2839 + 3040",
+     "5879"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.integers.add_with_carry": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "2 + 9",
+     "11"
+    ],
+    [
+     "",
+     "6 + 8",
+     "14"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "21 + 97",
+     "118"
+    ],
+    [
+     "",
+     "68 + 81",
+     "149"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "217 + 977",
+     "1194"
+    ],
+    [
+     "",
+     "683 + 819",
+     "1502"
+    ]
+   ],
+   "4": [
+    [
+     "",
+     "2276 + 5973",
+     "8249"
+    ],
+    [
+     "",
+     "6839 + 8198",
+     "15037"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.integers.division_remainders": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "85 \\div 4",
+     "21 \\text{ r } 1"
+    ],
+    [
+     "",
+     "43 \\div 3",
+     "14 \\text{ r } 1"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "681 \\div 4",
+     "170 \\text{ r } 1"
+    ],
+    [
+     "",
+     "592 \\div 3",
+     "197 \\text{ r } 1"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "2034 \\div 4",
+     "508 \\text{ r } 2"
+    ],
+    [
+     "",
+     "4927 \\div 3",
+     "1642 \\text{ r } 1"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.integers.long_division": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "208 \\div 13",
+     "16"
+    ],
+    [
+     "",
+     "588 \\div 12",
+     "49"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "9156 \\div 28",
+     "327"
+    ],
+    [
+     "",
+     "5252 \\div 26",
+     "202"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "75{,}292 \\div 28",
+     "2689"
+    ],
+    [
+     "",
+     "44{,}018 \\div 26",
+     "1693"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.integers.long_multiplication": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "27 \\times 82",
+     "2214"
+    ],
+    [
+     "",
+     "25 \\times 50",
+     "1250"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "237 \\times 82",
+     "19{,}434"
+    ],
+    [
+     "",
+     "221 \\times 50",
+     "11{,}050"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "3201 \\times 82",
+     "262{,}482"
+    ],
+    [
+     "",
+     "2951 \\times 50",
+     "147{,}550"
+    ]
+   ],
+   "4": [
+    [
+     "",
+     "237 \\times 682",
+     "161{,}634"
+    ],
+    [
+     "",
+     "221 \\times 427",
+     "94{,}367"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.integers.order_of_operations": {
+  "levels": {
+   "1": [
+    [
+     "Work out",
+     "3 \\times 6 - 4",
+     "14"
+    ],
+    [
+     "Work out",
+     "3 \\times 5 - 10",
+     "5"
+    ]
+   ],
+   "2": [
+    [
+     "Work out",
+     "6 \\times (11 - 2) + 17",
+     "71"
+    ],
+    [
+     "Work out",
+     "3 \\times (7 - 2) + 19",
+     "34"
+    ]
+   ],
+   "3": [
+    [
+     "Work out",
+     "(3 + 6)^{2} - 5",
+     "76"
+    ],
+    [
+     "Work out",
+     "(7 + 3)^{2} - 9",
+     "91"
+    ]
+   ],
+   "4": [
+    [
+     "Work out",
+     "3 \\times 18 \\div 3 - 15",
+     "3"
+    ],
+    [
+     "Work out",
+     "3 \\times 70 \\div 7 - 29",
+     "1"
+    ]
+   ],
+   "5": [
+    [
+     "Work out",
+     "[(3 + 6) \\times 2 - 15] \\times 9",
+     "27"
+    ],
+    [
+     "Work out",
+     "[(7 + 3) \\times 3 - 20] \\times 11",
+     "110"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.integers.short_division": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "84 \\div 4",
+     "21"
+    ],
+    [
+     "",
+     "42 \\div 3",
+     "14"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "680 \\div 4",
+     "170"
+    ],
+    [
+     "",
+     "591 \\div 3",
+     "197"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "2032 \\div 4",
+     "508"
+    ],
+    [
+     "",
+     "4926 \\div 3",
+     "1642"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.integers.short_multiplication": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "27 \\times 3",
+     "81"
+    ],
+    [
+     "",
+     "25 \\times 7",
+     "175"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "237 \\times 3",
+     "711"
+    ],
+    [
+     "",
+     "221 \\times 7",
+     "1547"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "3201 \\times 3",
+     "9603"
+    ],
+    [
+     "",
+     "2951 \\times 7",
+     "20{,}657"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.integers.subtract_no_borrow": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "3 - 3",
+     "0"
+    ],
+    [
+     "",
+     "2 - 2",
+     "0"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "31 - 31",
+     "0"
+    ],
+    [
+     "",
+     "28 - 28",
+     "0"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "311 - 311",
+     "0"
+    ],
+    [
+     "",
+     "281 - 280",
+     "1"
+    ]
+   ],
+   "4": [
+    [
+     "",
+     "3117 - 3117",
+     "0"
+    ],
+    [
+     "",
+     "2819 - 2809",
+     "10"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.integers.subtract_with_borrow": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "31 - 6",
+     "25"
+    ],
+    [
+     "",
+     "25 - 6",
+     "19"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "31 - 29",
+     "2"
+    ],
+    [
+     "",
+     "78 - 59",
+     "19"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "317 - 297",
+     "20"
+    ],
+    [
+     "",
+     "783 - 599",
+     "184"
+    ]
+   ],
+   "4": [
+    [
+     "",
+     "3176 - 2973",
+     "203"
+    ],
+    [
+     "",
+     "7839 - 5998",
+     "1841"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.integers.times_tables": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "11 \\times 2",
+     "22"
+    ],
+    [
+     "",
+     "7 \\times 2",
+     "14"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "11 \\times 3",
+     "33"
+    ],
+    [
+     "",
+     "7 \\times 3",
+     "21"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "11 \\times 7",
+     "77"
+    ],
+    [
+     "",
+     "7 \\times 6",
+     "42"
+    ]
+   ],
+   "4": [
+    [
+     "",
+     "11 \\times 11",
+     "121"
+    ],
+    [
+     "",
+     "7 \\times 11",
+     "77"
+    ]
+   ],
+   "5": [
+    [
+     "Find the missing number.",
+     "\\square \\times 4 = 44",
+     "11"
+    ],
+    [
+     "Find the missing number.",
+     "\\square \\times 3 = 21",
+     "7"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.negatives.add_subtract": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "3 - 6",
+     "-3"
+    ],
+    [
+     "",
+     "2 - 13",
+     "-11"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "-3 + 10",
+     "7"
+    ],
+    [
+     "",
+     "-2 + 6",
+     "4"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "-3 + (-5)",
+     "-8"
+    ],
+    [
+     "",
+     "2 + (-9)",
+     "-7"
+    ]
+   ],
+   "4": [
+    [
+     "",
+     "-3 - (-5)",
+     "2"
+    ],
+    [
+     "",
+     "2 - (-9)",
+     "11"
+    ]
+   ],
+   "5": [
+    [
+     "",
+     "-9 - (-17)",
+     "8"
+    ],
+    [
+     "",
+     "8 + (-33)",
+     "-25"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.negatives.multiply_divide": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "-4 \\times (-6)",
+     "24"
+    ],
+    [
+     "",
+     "3 \\times (-10)",
+     "-30"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "24 \\div (-6)",
+     "-4"
+    ],
+    [
+     "",
+     "-30 \\div (-10)",
+     "3"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "-4 \\times (-6) \\times 5",
+     "120"
+    ],
+    [
+     "",
+     "3 \\times (-10) \\times 3",
+     "-90"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.place_value.decimal_digit_value": {
+  "levels": {
+   "1": [
+    [
+     "What is the value of the underlined digit?",
+     "17.\\underline{2}",
+     "0.2"
+    ],
+    [
+     "What is the value of the underlined digit?",
+     "15.\\underline{9}",
+     "0.9"
+    ]
+   ],
+   "2": [
+    [
+     "What is the value of the underlined digit?",
+     "17.9\\underline{2}",
+     "0.02"
+    ],
+    [
+     "What is the value of the underlined digit?",
+     "15.\\underline{4}8",
+     "0.4"
+    ]
+   ],
+   "3": [
+    [
+     "What is the value of the underlined digit?",
+     "17.\\underline{8}14",
+     "0.8"
+    ],
+    [
+     "What is the value of the underlined digit?",
+     "15.58\\underline{2}",
+     "0.002"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.place_value.digit_value": {
+  "levels": {
+   "1": [
+    [
+     "What is the value of the underlined digit?",
+     "5\\underline{1}7",
+     "10"
+    ],
+    [
+     "What is the value of the underlined digit?",
+     "\\underline{9}81",
+     "900"
+    ]
+   ],
+   "2": [
+    [
+     "What is the value of the underlined digit?",
+     "517\\underline{7}",
+     "7"
+    ],
+    [
+     "What is the value of the underlined digit?",
+     "981\\underline{3}",
+     "3"
+    ]
+   ],
+   "3": [
+    [
+     "What is the value of the underlined digit?",
+     "5\\underline{1}7{,}776",
+     "10{,}000"
+    ],
+    [
+     "What is the value of the underlined digit?",
+     "9{,}81\\underline{3}{,}998",
+     "3000"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.place_value.order_decimals": {
+  "levels": {
+   "1": [
+    [
+     "Write these decimals in order, smallest first.",
+     "2.4,\\quad 2.7,\\quad 2.6,\\quad 2.5,\\quad 2.2",
+     "2.2,\\quad 2.4,\\quad 2.5,\\quad 2.6,\\quad 2.7"
+    ],
+    [
+     "Write these decimals in order, smallest first.",
+     "1.72,\\quad 1.73,\\quad 1.92,\\quad 1.15,\\quad 1.32",
+     "1.15,\\quad 1.32,\\quad 1.72,\\quad 1.73,\\quad 1.92"
+    ]
+   ],
+   "2": [
+    [
+     "Write these decimals in order, smallest first.",
+     "2.5,\\quad 2.17,\\quad 2.2,\\quad 2.64,\\quad 2.71",
+     "2.17,\\quad 2.2,\\quad 2.5,\\quad 2.64,\\quad 2.71"
+    ],
+    [
+     "Write these decimals in order, smallest first.",
+     "1.6,\\quad 1.2,\\quad 1.32,\\quad 1.85,\\quad 1.88",
+     "1.2,\\quad 1.32,\\quad 1.6,\\quad 1.85,\\quad 1.88"
+    ]
+   ],
+   "3": [
+    [
+     "Write these decimals in order, smallest first.",
+     "2.783,\\quad 2.065,\\quad 2.868,\\quad 2.583,\\quad 2.822",
+     "2.065,\\quad 2.583,\\quad 2.783,\\quad 2.822,\\quad 2.868"
+    ],
+    [
+     "Write these decimals in order, smallest first.",
+     "1.663,\\quad 1.525,\\quad 1.975,\\quad 1.515,\\quad 1.328",
+     "1.328,\\quad 1.515,\\quad 1.525,\\quad 1.663,\\quad 1.975"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.place_value.order_integers": {
+  "levels": {
+   "1": [
+    [
+     "Write these numbers in order, smallest first.",
+     "831,\\quad 592,\\quad 792,\\quad 877,\\quad 147",
+     "147,\\quad 592,\\quad 792,\\quad 831,\\quad 877"
+    ],
+    [
+     "Write these numbers in order, smallest first.",
+     "534,\\quad 984,\\quad 524,\\quad 337,\\quad 131",
+     "131,\\quad 337,\\quad 524,\\quad 534,\\quad 984"
+    ]
+   ],
+   "2": [
+    [
+     "Write these numbers in order, smallest first.",
+     "3782,\\quad 3064,\\quad 3867,\\quad 3582,\\quad 3821",
+     "3064,\\quad 3582,\\quad 3782,\\quad 3821,\\quad 3867"
+    ],
+    [
+     "Write these numbers in order, smallest first.",
+     "2662,\\quad 2524,\\quad 2974,\\quad 2514,\\quad 2327",
+     "2327,\\quad 2514,\\quad 2524,\\quad 2662,\\quad 2974"
+    ]
+   ],
+   "3": [
+    [
+     "Write these numbers in order, smallest first.",
+     "203{,}315,\\quad 203{,}363,\\quad 203{,}332,\\quad 203{,}357,\\quad 203{,}397",
+     "203{,}315,\\quad 203{,}332,\\quad 203{,}357,\\quad 203{,}363,\\quad 203{,}397"
+    ],
+    [
+     "Write these numbers in order, smallest first.",
+     "623{,}464,\\quad 623{,}465,\\quad 623{,}482,\\quad 623{,}413,\\quad 623{,}428",
+     "623{,}413,\\quad 623{,}428,\\quad 623{,}464,\\quad 623{,}465,\\quad 623{,}482"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.powers.roots": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "\\sqrt{9}",
+     "3"
+    ],
+    [
+     "",
+     "\\sqrt{4}",
+     "2"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "\\sqrt{9}",
+     "3"
+    ],
+    [
+     "",
+     "\\sqrt{4}",
+     "2"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "\\sqrt[3]{8}",
+     "2"
+    ],
+    [
+     "",
+     "\\sqrt[3]{1}",
+     "1"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.powers.squares_cubes": {
+  "levels": {
+   "1": [
+    [
+     "",
+     "3^{2}",
+     "9"
+    ],
+    [
+     "",
+     "2^{2}",
+     "4"
+    ]
+   ],
+   "2": [
+    [
+     "",
+     "3^{2}",
+     "9"
+    ],
+    [
+     "",
+     "2^{2}",
+     "4"
+    ]
+   ],
+   "3": [
+    [
+     "",
+     "2^{3}",
+     "8"
+    ],
+    [
+     "",
+     "1^{3}",
+     "1"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.rounding.decimal_places": {
+  "levels": {
+   "1": [
+    [
+     "Round to the nearest whole number.",
+     "32.1",
+     "32"
+    ],
+    [
+     "Round to the nearest whole number.",
+     "64.81",
+     "65"
+    ]
+   ],
+   "2": [
+    [
+     "Round to 1 decimal place.",
+     "32.17",
+     "32.2"
+    ],
+    [
+     "Round to 1 decimal place.",
+     "64.813",
+     "64.8"
+    ]
+   ],
+   "3": [
+    [
+     "Round to 2 decimal places.",
+     "32.177",
+     "32.18"
+    ],
+    [
+     "Round to 2 decimal places.",
+     "64.8139",
+     "64.81"
+    ]
+   ],
+   "4": [
+    [
+     "Round to 1 decimal place.",
+     "60.98",
+     "61.0"
+    ],
+    [
+     "Round to 1 decimal place.",
+     "79.993",
+     "80.0"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.rounding.error_intervals": {
+  "levels": {
+   "1": [
+    [
+     "\\(y\\) is rounded to the nearest 10. The result is \\(340\\). Write the error interval for \\(y\\).",
+     "",
+     "335 \\leq y < 345"
+    ],
+    [
+     "\\(x\\) is rounded to the nearest 100. The result is \\(6600\\). Write the error interval for \\(x\\).",
+     "",
+     "6550 \\leq x < 6650"
+    ]
+   ],
+   "2": [
+    [
+     "\\(y\\) is rounded to the nearest whole number. The result is \\(272\\). Write the error interval for \\(y\\).",
+     "",
+     "271.5 \\leq y < 272.5"
+    ],
+    [
+     "\\(x\\) is rounded to 1 decimal place. The result is \\(52.5\\). Write the error interval for \\(x\\).",
+     "",
+     "52.45 \\leq x < 52.55"
+    ]
+   ],
+   "3": [
+    [
+     "\\(y\\) is rounded to 3 significant figures. The result is \\(2410\\). Write the error interval for \\(y\\).",
+     "",
+     "2405 \\leq y < 2415"
+    ],
+    [
+     "\\(x\\) is rounded to 2 significant figures. The result is \\(98{,}000\\). Write the error interval for \\(x\\).",
+     "",
+     "97{,}500 \\leq x < 98{,}500"
+    ]
+   ],
+   "4": [
+    [
+     "\\(y\\) is truncated to a whole number. The result is \\(272\\). Write the error interval for \\(y\\).",
+     "",
+     "272 \\leq y < 273"
+    ],
+    [
+     "\\(x\\) is truncated to 1 decimal place. The result is \\(52.5\\). Write the error interval for \\(x\\).",
+     "",
+     "52.5 \\leq x < 52.6"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.rounding.estimate": {
+  "levels": {
+   "1": [
+    [
+     "Estimate the answer by rounding each number to 1 significant figure.",
+     "19 \\times 82",
+     "1600"
+    ],
+    [
+     "Estimate the answer by rounding each number to 1 significant figure.",
+     "63 \\times 44",
+     "2400"
+    ]
+   ],
+   "2": [
+    [
+     "Estimate the answer by rounding each number to 1 significant figure.",
+     "0.182 \\times 0.847",
+     "0.16"
+    ],
+    [
+     "Estimate the answer by rounding each number to 1 significant figure.",
+     "0.614 \\times 17.8",
+     "12"
+    ]
+   ],
+   "3": [
+    [
+     "Estimate the answer by rounding each number to 1 significant figure.",
+     "\\frac{19 \\times 82}{376}",
+     "4"
+    ],
+    [
+     "Estimate the answer by rounding each number to 1 significant figure.",
+     "\\frac{63 \\times 44}{823}",
+     "3"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.rounding.nearest_10_100_1000": {
+  "levels": {
+   "1": [
+    [
+     "Round to the nearest 10.",
+     "148",
+     "150"
+    ],
+    [
+     "Round to the nearest 10.",
+     "132",
+     "130"
+    ]
+   ],
+   "2": [
+    [
+     "Round to the nearest 100.",
+     "2302",
+     "2300"
+    ],
+    [
+     "Round to the nearest 100.",
+     "2052",
+     "2100"
+    ]
+   ],
+   "3": [
+    [
+     "Round to the nearest 1000.",
+     "18{,}612",
+     "19{,}000"
+    ],
+    [
+     "Round to the nearest 1000.",
+     "16{,}614",
+     "17{,}000"
+    ]
+   ],
+   "4": [
+    [
+     "Round to the nearest 10.",
+     "595",
+     "600"
+    ],
+    [
+     "Round to the nearest 10.",
+     "2996",
+     "3000"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.rounding.significant_figures": {
+  "levels": {
+   "1": [
+    [
+     "Round to 1 significant figure.",
+     "24",
+     "20"
+    ],
+    [
+     "Round to 1 significant figure.",
+     "68",
+     "70"
+    ]
+   ],
+   "2": [
+    [
+     "Round to 2 significant figures.",
+     "24{,}177",
+     "24{,}000"
+    ],
+    [
+     "Round to 2 significant figures.",
+     "9813",
+     "9800"
+    ]
+   ],
+   "3": [
+    [
+     "Round to 1 significant figure.",
+     "24.17",
+     "20"
+    ],
+    [
+     "Round to 1 significant figure.",
+     "98.1",
+     "100"
+    ]
+   ],
+   "4": [
+    [
+     "Round to 1 significant figure.",
+     "0.02417",
+     "0.02"
+    ],
+    [
+     "Round to 1 significant figure.",
+     "0.981",
+     "1"
+    ]
+   ],
+   "5": [
+    [
+     "Round to 2 significant figures.",
+     "89{,}877",
+     "90{,}000"
+    ],
+    [
+     "Round to 2 significant figures.",
+     "0.007993",
+     "0.0080"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.standard_form.calculate": {
+  "levels": {
+   "1": [
+    [
+     "Work out. Give your answer in standard form.",
+     "(1.5 \\times 10^{-3}) \\times (2.7 \\times 10^{4})",
+     "4.05 \\times 10^{1}"
+    ],
+    [
+     "Work out. Give your answer in standard form.",
+     "(4.3 \\times 10^{-4}) \\times (1.9 \\times 10^{0})",
+     "8.17 \\times 10^{-4}"
+    ]
+   ],
+   "2": [
+    [
+     "Work out. Give your answer in standard form.",
+     "(1.9 \\times 10^{-3}) \\times (6.9 \\times 10^{4})",
+     "1.311 \\times 10^{2}"
+    ],
+    [
+     "Work out. Give your answer in standard form.",
+     "(7.5 \\times 10^{-4}) \\times (7.9 \\times 10^{0})",
+     "5.925 \\times 10^{-3}"
+    ]
+   ],
+   "3": [
+    [
+     "Work out. Give your answer in standard form.",
+     "(8.17 \\times 10^{-3}) \\div (1.9 \\times 10^{4})",
+     "4.3 \\times 10^{-7}"
+    ],
+    [
+     "Work out. Give your answer in standard form.",
+     "(5.7 \\times 10^{-4}) \\div (7.5 \\times 10^{0})",
+     "7.6 \\times 10^{-5}"
+    ]
+   ],
+   "4": [
+    [
+     "Work out. Give your answer in standard form.",
+     "1.9 \\times 10^{-3} - 4.3 \\times 10^{-4}",
+     "1.47 \\times 10^{-3}"
+    ],
+    [
+     "Work out. Give your answer in standard form.",
+     "7.5 \\times 10^{-4} + 7.6 \\times 10^{-5}",
+     "8.26 \\times 10^{-4}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.standard_form.to_ordinary": {
+  "levels": {
+   "1": [
+    [
+     "Write as an ordinary number.",
+     "8.3 \\times 10^{2}",
+     "830"
+    ],
+    [
+     "Write as an ordinary number.",
+     "5.1 \\times 10^{6}",
+     "5{,}100{,}000"
+    ]
+   ],
+   "2": [
+    [
+     "Write as an ordinary number.",
+     "8.3 \\times 10^{-1}",
+     "0.83"
+    ],
+    [
+     "Write as an ordinary number.",
+     "5.1 \\times 10^{-5}",
+     "0.000051"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.standard_form.write": {
+  "levels": {
+   "1": [
+    [
+     "Write in standard form.",
+     "8300",
+     "8.3 \\times 10^{3}"
+    ],
+    [
+     "Write in standard form.",
+     "51{,}000{,}000",
+     "5.1 \\times 10^{7}"
+    ]
+   ],
+   "2": [
+    [
+     "Write in standard form.",
+     "0.83",
+     "8.3 \\times 10^{-1}"
+    ],
+    [
+     "Write in standard form.",
+     "0.000051",
+     "5.1 \\times 10^{-5}"
+    ]
+   ],
+   "3": [
+    [
+     "Write in standard form.",
+     "0.083 \\times 10^{-2}",
+     "8.3 \\times 10^{-4}"
+    ],
+    [
+     "Write in standard form.",
+     "0.051 \\times 10^{8}",
+     "5.1 \\times 10^{6}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.surds.add_subtract": {
+  "levels": {
+   "1": [
+    [
+     "Simplify fully.",
+     "5\\sqrt{3} - \\sqrt{3}",
+     "4\\sqrt{3}"
+    ],
+    [
+     "Simplify fully.",
+     "3\\sqrt{2} + 5\\sqrt{2}",
+     "8\\sqrt{2}"
+    ]
+   ],
+   "2": [
+    [
+     "Simplify fully.",
+     "5\\sqrt{3} + \\sqrt{48}",
+     "9\\sqrt{3}"
+    ],
+    [
+     "Simplify fully.",
+     "3\\sqrt{2} + 5\\sqrt{8}",
+     "13\\sqrt{2}"
+    ]
+   ],
+   "3": [
+    [
+     "Simplify fully.",
+     "5\\sqrt{48} - \\sqrt{12}",
+     "18\\sqrt{3}"
+    ],
+    [
+     "Simplify fully.",
+     "3\\sqrt{8} + 5\\sqrt{18}",
+     "21\\sqrt{2}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.surds.multiply": {
+  "levels": {
+   "1": [
+    [
+     "Simplify fully.",
+     "\\sqrt{15} \\times \\sqrt{3}",
+     "3\\sqrt{5}"
+    ],
+    [
+     "Simplify fully.",
+     "\\sqrt{6} \\times \\sqrt{2}",
+     "2\\sqrt{3}"
+    ]
+   ],
+   "2": [
+    [
+     "Expand and simplify.",
+     "\\left(2 + \\sqrt{5}\\right)\\left(5 + \\sqrt{5}\\right)",
+     "15 + 7\\sqrt{5}"
+    ],
+    [
+     "Expand and simplify.",
+     "\\left(6 + \\sqrt{3}\\right)\\left(9 + \\sqrt{3}\\right)",
+     "57 + 15\\sqrt{3}"
+    ]
+   ],
+   "3": [
+    [
+     "Expand and simplify.",
+     "\\left(2 + \\sqrt{5}\\right)\\left(5 - \\sqrt{5}\\right)",
+     "5 + 3\\sqrt{5}"
+    ],
+    [
+     "Expand and simplify.",
+     "\\left(6 + \\sqrt{3}\\right)\\left(9 - \\sqrt{3}\\right)",
+     "51 + 3\\sqrt{3}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.surds.rationalise": {
+  "levels": {
+   "1": [
+    [
+     "Rationalise the denominator. Simplify your answer.",
+     "\\frac{10}{\\sqrt{5}}",
+     "2\\sqrt{5}"
+    ],
+    [
+     "Rationalise the denominator. Simplify your answer.",
+     "\\frac{6}{\\sqrt{3}}",
+     "2\\sqrt{3}"
+    ]
+   ],
+   "2": [
+    [
+     "Rationalise the denominator. Simplify your answer.",
+     "\\frac{10}{2\\sqrt{5}}",
+     "\\sqrt{5}"
+    ],
+    [
+     "Rationalise the denominator. Simplify your answer.",
+     "\\frac{6}{2\\sqrt{3}}",
+     "\\sqrt{3}"
+    ]
+   ],
+   "3": [
+    [
+     "Rationalise the denominator. Simplify your answer.",
+     "\\frac{10}{7 + \\sqrt{5}}",
+     "\\frac{35 - 5\\sqrt{5}}{22}"
+    ],
+    [
+     "Rationalise the denominator. Simplify your answer.",
+     "\\frac{6}{5 + \\sqrt{3}}",
+     "\\frac{15 - 3\\sqrt{3}}{11}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "number.surds.simplify": {
+  "levels": {
+   "1": [
+    [
+     "Simplify fully.",
+     "\\sqrt{63}",
+     "3\\sqrt{7}"
+    ],
+    [
+     "Simplify fully.",
+     "\\sqrt{20}",
+     "2\\sqrt{5}"
+    ]
+   ],
+   "2": [
+    [
+     "Simplify fully.",
+     "\\sqrt{240}",
+     "4\\sqrt{15}"
+    ],
+    [
+     "Simplify fully.",
+     "\\sqrt{90}",
+     "3\\sqrt{10}"
+    ]
+   ],
+   "3": [
+    [
+     "Simplify fully.",
+     "2\\sqrt{135}",
+     "6\\sqrt{15}"
+    ],
+    [
+     "Simplify fully.",
+     "2\\sqrt{40}",
+     "4\\sqrt{10}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "probability.basic.expected_outcomes": {
+  "levels": {
+   "1": [
+    [
+     "The probability that a spinner lands on red is \\(\\frac{1}{3}\\). It is spun \\(63\\) times. How many times would you expect it to land on red?",
+     "",
+     "21"
+    ],
+    [
+     "The probability that a spinner lands on red is \\(\\frac{1}{2}\\). It is spun \\(74\\) times. How many times would you expect it to land on red?",
+     "",
+     "37"
+    ]
+   ],
+   "2": [
+    [
+     "The probability that a spinner lands on red is \\(0.25\\). It is spun \\(400\\) times. How many times would you expect it to land on red?",
+     "",
+     "100"
+    ],
+    [
+     "The probability that a spinner lands on red is \\(0.2\\). It is spun \\(240\\) times. How many times would you expect it to land on red?",
+     "",
+     "48"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "probability.basic.missing_probability": {
+  "levels": {
+   "1": [
+    [
+     "The table shows the probability of each outcome. Find \\(x\\).",
+     "\\begin{array}{|c|c|c|c|} \\hline \\text{Outcome} & A & B & C \\\\ \\hline \\text{Probability} & 0.09 & 0.21 & x \\\\ \\hline \\end{array}",
+     "x = 0.7"
+    ],
+    [
+     "The table shows the probability of each outcome. Find \\(x\\).",
+     "\\begin{array}{|c|c|c|c|} \\hline \\text{Outcome} & A & B & C \\\\ \\hline \\text{Probability} & 0.25 & 0.37 & x \\\\ \\hline \\end{array}",
+     "x = 0.38"
+    ]
+   ],
+   "2": [
+    [
+     "The table shows the probability of each outcome. Find \\(x\\).",
+     "\\begin{array}{|c|c|c|c|} \\hline \\text{Outcome} & A & B & C \\\\ \\hline \\text{Probability} & 0.1 & x & x \\\\ \\hline \\end{array}",
+     "x = 0.45"
+    ],
+    [
+     "The table shows the probability of each outcome. Find \\(x\\).",
+     "\\begin{array}{|c|c|c|c|} \\hline \\text{Outcome} & A & B & C \\\\ \\hline \\text{Probability} & 0.26 & x & x \\\\ \\hline \\end{array}",
+     "x = 0.37"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "probability.basic.single_event": {
+  "levels": {
+   "1": [
+    [
+     "A bag contains 5 blue, 2 white and 8 red counters. One counter is taken at random. Find the probability that it is white.",
+     "",
+     "\\frac{2}{15}"
+    ],
+    [
+     "A bag contains 4 red, 9 green and 7 black counters. One counter is taken at random. Find the probability that it is black.",
+     "",
+     "\\frac{7}{20}"
+    ]
+   ],
+   "2": [
+    [
+     "A bag contains 2 blue, 8 white, 8 red and 8 black counters. One counter is taken at random. Find the probability that it is black or blue.",
+     "",
+     "\\frac{5}{13}"
+    ],
+    [
+     "A bag contains 9 red, 7 green, 9 black and 8 yellow counters. One counter is taken at random. Find the probability that it is yellow or red.",
+     "",
+     "\\frac{17}{33}"
+    ]
+   ],
+   "3": [
+    [
+     "A bag contains 2 blue, 8 white, 8 red and 8 black counters. One counter is taken at random. Find the probability that it is not black.",
+     "",
+     "\\frac{9}{13}"
+    ],
+    [
+     "A bag contains 9 red, 7 green, 9 black and 8 yellow counters. One counter is taken at random. Find the probability that it is not yellow.",
+     "",
+     "\\frac{25}{33}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "probability.combined.independent": {
+  "levels": {
+   "1": [
+    [
+     "A fair coin is thrown and a fair six-sided dice is rolled. Find the probability of getting tails and a 2.",
+     "",
+     "\\frac{1}{12}"
+    ],
+    [
+     "Two fair six-sided dice are rolled. Find the probability that the first shows 1 and the second shows an even number.",
+     "",
+     "\\frac{1}{12}"
+    ]
+   ],
+   "2": [
+    [
+     "A bag contains 5 blue, 2 white and 8 red counters. A counter is taken at random and put back. A second counter is then taken. Find the probability that the first is white and the second is white.",
+     "",
+     "\\frac{4}{225}"
+    ],
+    [
+     "A bag contains 4 red, 9 green and 7 black counters. A counter is taken at random and put back. A second counter is then taken. Find the probability that the first is black and the second is black.",
+     "",
+     "\\frac{49}{400}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "probability.combined.without_replacement": {
+  "levels": {
+   "1": [
+    [
+     "A bag contains 5 blue, 2 white and 8 red counters. Two counters are taken at random without replacement. Find the probability that both counters are white.",
+     "",
+     "\\frac{1}{105}"
+    ],
+    [
+     "A bag contains 4 red, 9 green and 7 black counters. Two counters are taken at random without replacement. Find the probability that both counters are black.",
+     "",
+     "\\frac{21}{190}"
+    ]
+   ],
+   "2": [
+    [
+     "A bag contains 2 blue and 5 white counters. Two counters are taken at random without replacement. Find the probability that one counter is blue and one is white.",
+     "",
+     "\\frac{10}{21}"
+    ],
+    [
+     "A bag contains 9 red and 9 green counters. Two counters are taken at random without replacement. Find the probability that one counter is red and one is green.",
+     "",
+     "\\frac{9}{17}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.compound.density": {
+  "levels": {
+   "1": [
+    [
+     "The mass is \\(209\\) g and the volume is \\(11\\) cm³. Work out the density.",
+     "",
+     "19\\ \\text{g/cm³}"
+    ],
+    [
+     "The mass is \\(119\\) g and the volume is \\(7\\) cm³. Work out the density.",
+     "",
+     "17\\ \\text{g/cm³}"
+    ]
+   ],
+   "2": [
+    [
+     "The density is \\(19\\) g/cm³ and the volume is \\(11\\) cm³. Work out the mass.",
+     "",
+     "209\\ \\text{g}"
+    ],
+    [
+     "The density is \\(17\\) g/cm³ and the volume is \\(7\\) cm³. Work out the mass.",
+     "",
+     "119\\ \\text{g}"
+    ]
+   ],
+   "3": [
+    [
+     "The density is \\(2.8\\) g/cm³ and the volume is \\(10\\) cm³. Work out the mass.",
+     "",
+     "28\\ \\text{g}"
+    ],
+    [
+     "The density is \\(2.6\\) g/cm³ and the volume is \\(6\\) cm³. Work out the mass.",
+     "",
+     "15.6\\ \\text{g}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.compound.pressure": {
+  "levels": {
+   "1": [
+    [
+     "The force is \\(209\\) N and the area is \\(11\\) m². Work out the pressure.",
+     "",
+     "19\\ \\text{N/m²}"
+    ],
+    [
+     "The force is \\(119\\) N and the area is \\(7\\) m². Work out the pressure.",
+     "",
+     "17\\ \\text{N/m²}"
+    ]
+   ],
+   "2": [
+    [
+     "The pressure is \\(19\\) N/m² and the area is \\(11\\) m². Work out the force.",
+     "",
+     "209\\ \\text{N}"
+    ],
+    [
+     "The pressure is \\(17\\) N/m² and the area is \\(7\\) m². Work out the force.",
+     "",
+     "119\\ \\text{N}"
+    ]
+   ],
+   "3": [
+    [
+     "The pressure is \\(2.8\\) N/m² and the area is \\(10\\) m². Work out the force.",
+     "",
+     "28\\ \\text{N}"
+    ],
+    [
+     "The pressure is \\(2.6\\) N/m² and the area is \\(6\\) m². Work out the force.",
+     "",
+     "15.6\\ \\text{N}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.compound.speed": {
+  "levels": {
+   "1": [
+    [
+     "The distance is \\(209\\) km and the time is \\(11\\) hours. Work out the speed.",
+     "",
+     "19\\ \\text{km/h}"
+    ],
+    [
+     "The distance is \\(119\\) km and the time is \\(7\\) hours. Work out the speed.",
+     "",
+     "17\\ \\text{km/h}"
+    ]
+   ],
+   "2": [
+    [
+     "The speed is \\(19\\) km/h and the time is \\(11\\) hours. Work out the distance.",
+     "",
+     "209\\ \\text{km}"
+    ],
+    [
+     "The speed is \\(17\\) km/h and the time is \\(7\\) hours. Work out the distance.",
+     "",
+     "119\\ \\text{km}"
+    ]
+   ],
+   "3": [
+    [
+     "The speed is \\(2.8\\) km/h and the time is \\(10\\) hours. Work out the distance.",
+     "",
+     "28\\ \\text{km}"
+    ],
+    [
+     "The speed is \\(2.6\\) km/h and the time is \\(6\\) hours. Work out the distance.",
+     "",
+     "15.6\\ \\text{km}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.percentages.compound_interest": {
+  "levels": {
+   "1": [
+    [
+     "\\(\\pounds1800.00\\) is invested at \\(2\\%\\) compound interest per year. Work out the value of the investment after 3 years. Give your answer to the nearest penny.",
+     "",
+     "\\pounds1910.17"
+    ],
+    [
+     "\\(\\pounds1600.00\\) is invested at \\(6\\%\\) compound interest per year. Work out the value of the investment after 2 years. Give your answer to the nearest penny.",
+     "",
+     "\\pounds1797.76"
+    ]
+   ],
+   "2": [
+    [
+     "\\(\\pounds1800.00\\) is invested at \\(2\\%\\) compound interest per year. Work out the value of the investment after 6 years. Give your answer to the nearest penny.",
+     "",
+     "\\pounds2027.09"
+    ],
+    [
+     "\\(\\pounds1600.00\\) is invested at \\(6\\%\\) compound interest per year. Work out the value of the investment after 10 years. Give your answer to the nearest penny.",
+     "",
+     "\\pounds2865.36"
+    ]
+   ],
+   "3": [
+    [
+     "A car is worth \\(\\pounds1800.00\\). Its value goes down by \\(23\\%\\) each year. Work out its value after 3 years. Give your answer to the nearest penny.",
+     "",
+     "\\pounds821.76"
+    ],
+    [
+     "A car is worth \\(\\pounds1600.00\\). Its value goes down by \\(15\\%\\) each year. Work out its value after 10 years. Give your answer to the nearest penny.",
+     "",
+     "\\pounds315.00"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.percentages.express_as_percentage": {
+  "levels": {
+   "1": [
+    [
+     "Write \\(19\\) as a percentage of \\(20\\).",
+     "",
+     "95\\%"
+    ],
+    [
+     "Write \\(6\\) as a percentage of \\(10\\).",
+     "",
+     "60\\%"
+    ]
+   ],
+   "2": [
+    [
+     "Write \\(37\\) as a percentage of \\(40\\).",
+     "",
+     "92.5\\%"
+    ],
+    [
+     "Write \\(6\\) as a percentage of \\(16\\).",
+     "",
+     "37.5\\%"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.percentages.increase_decrease": {
+  "levels": {
+   "1": [
+    [
+     "Decrease \\(\\pounds740.00\\) by \\(30\\%\\).",
+     "",
+     "\\pounds518.00"
+    ],
+    [
+     "Decrease \\(\\pounds420.00\\) by \\(20\\%\\).",
+     "",
+     "\\pounds336.00"
+    ]
+   ],
+   "2": [
+    [
+     "Decrease \\(\\pounds740.00\\) by \\(9\\%\\).",
+     "",
+     "\\pounds673.40"
+    ],
+    [
+     "Decrease \\(\\pounds420.00\\) by \\(8\\%\\).",
+     "",
+     "\\pounds386.40"
+    ]
+   ],
+   "3": [
+    [
+     "Increase \\(\\pounds340.00\\) by \\(5.1\\%\\).",
+     "",
+     "\\pounds357.34"
+    ],
+    [
+     "Decrease \\(\\pounds660.00\\) by \\(4.5\\%\\).",
+     "",
+     "\\pounds630.30"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.percentages.of_amount": {
+  "levels": {
+   "1": [
+    [
+     "Work out \\(25\\%\\) of \\(760\\).",
+     "",
+     "190"
+    ],
+    [
+     "Work out \\(10\\%\\) of \\(440\\).",
+     "",
+     "44"
+    ]
+   ],
+   "2": [
+    [
+     "Work out \\(25\\%\\) of \\(760\\).",
+     "",
+     "190"
+    ],
+    [
+     "Work out \\(20\\%\\) of \\(440\\).",
+     "",
+     "88"
+    ]
+   ],
+   "3": [
+    [
+     "Work out \\(18\\%\\) of \\(740\\).",
+     "",
+     "133.2"
+    ],
+    [
+     "Work out \\(16\\%\\) of \\(420\\).",
+     "",
+     "67.2"
+    ]
+   ],
+   "4": [
+    [
+     "Work out \\(18.1\\%\\) of \\(340\\).",
+     "",
+     "61.54"
+    ],
+    [
+     "Work out \\(16.5\\%\\) of \\(660\\).",
+     "",
+     "108.9"
+    ]
+   ],
+   "5": [
+    [
+     "Work out \\(135\\%\\) of \\(740\\).",
+     "",
+     "999"
+    ],
+    [
+     "Work out \\(131\\%\\) of \\(420\\).",
+     "",
+     "550.2"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.percentages.percentage_change": {
+  "levels": {
+   "1": [
+    [
+     "A price changes from \\(\\pounds60\\) to \\(\\pounds3\\). Find the percentage decrease.",
+     "",
+     "95\\%"
+    ],
+    [
+     "A price changes from \\(\\pounds40\\) to \\(\\pounds18\\). Find the percentage decrease.",
+     "",
+     "55\\%"
+    ]
+   ],
+   "2": [
+    [
+     "A price changes from \\(\\pounds16\\) to \\(\\pounds6\\). Find the percentage decrease.",
+     "",
+     "62.5\\%"
+    ],
+    [
+     "A price changes from \\(\\pounds8\\) to \\(\\pounds5\\). Find the percentage decrease.",
+     "",
+     "37.5\\%"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.percentages.reverse": {
+  "levels": {
+   "1": [
+    [
+     "After a \\(10\\%\\) increase, a price is \\(\\pounds418.00\\). What was the price before the increase?",
+     "",
+     "\\pounds380.00"
+    ],
+    [
+     "After a \\(30\\%\\) increase, a price is \\(\\pounds442.00\\). What was the price before the increase?",
+     "",
+     "\\pounds340.00"
+    ]
+   ],
+   "2": [
+    [
+     "After a \\(10\\%\\) decrease, a price is \\(\\pounds342.00\\). What was the price before the decrease?",
+     "",
+     "\\pounds380.00"
+    ],
+    [
+     "After a \\(30\\%\\) decrease, a price is \\(\\pounds238.00\\). What was the price before the decrease?",
+     "",
+     "\\pounds340.00"
+    ]
+   ],
+   "3": [
+    [
+     "After a \\(19.5\\%\\) decrease, a price is \\(\\pounds15{,}778.00\\). What was the price before the decrease?",
+     "",
+     "\\pounds19{,}600.00"
+    ],
+    [
+     "After a \\(11.5\\%\\) decrease, a price is \\(\\pounds11{,}682.00\\). What was the price before the decrease?",
+     "",
+     "\\pounds13{,}200.00"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.percentages.simple_interest": {
+  "levels": {
+   "1": [
+    [
+     "\\(\\pounds900.00\\) is invested for 6 years at \\(2\\%\\) simple interest per year. Work out the total value of the investment after 6 years.",
+     "",
+     "\\pounds1008.00"
+    ],
+    [
+     "\\(\\pounds800.00\\) is invested for 10 years at \\(6\\%\\) simple interest per year. Work out the total value of the investment after 10 years.",
+     "",
+     "\\pounds1280.00"
+    ]
+   ],
+   "2": [
+    [
+     "\\(\\pounds900.00\\) is invested for 3 years at \\(2.5\\%\\) simple interest per year. Work out the total value of the investment after 3 years.",
+     "",
+     "\\pounds967.50"
+    ],
+    [
+     "\\(\\pounds800.00\\) is invested for 5 years at \\(6.1\\%\\) simple interest per year. Work out the total value of the investment after 5 years.",
+     "",
+     "\\pounds1044.00"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.proportion.direct_equation": {
+  "levels": {
+   "1": [
+    [
+     "\\(y\\) is directly proportional to \\(x\\). When \\(x = 3\\), \\(y = 6\\). Find \\(y\\) when \\(x = 6\\).",
+     "",
+     "12"
+    ],
+    [
+     "\\(y\\) is directly proportional to \\(x\\). When \\(x = 2\\), \\(y = 9\\). Find \\(y\\) when \\(x = 4\\).",
+     "",
+     "18"
+    ]
+   ],
+   "2": [
+    [
+     "\\(y\\) is directly proportional to \\(x^{2}\\). When \\(x = 3\\), \\(y = 18\\). Find \\(y\\) when \\(x = 6\\).",
+     "",
+     "72"
+    ],
+    [
+     "\\(y\\) is directly proportional to \\(x^{2}\\). When \\(x = 2\\), \\(y = 18\\). Find \\(y\\) when \\(x = 4\\).",
+     "",
+     "72"
+    ]
+   ],
+   "3": [
+    [
+     "\\(y\\) is directly proportional to \\(x^{3}\\). When \\(x = 3\\), \\(y = 54\\). Find \\(y\\) when \\(x = 6\\).",
+     "",
+     "432"
+    ],
+    [
+     "\\(y\\) is directly proportional to \\(x^{3}\\). When \\(x = 2\\), \\(y = 36\\). Find \\(y\\) when \\(x = 4\\).",
+     "",
+     "288"
+    ]
+   ],
+   "4": [
+    [
+     "\\(y\\) is directly proportional to \\(\\sqrt{x}\\). When \\(x = 9\\), \\(y = 15\\). Find \\(y\\) when \\(x = 4\\).",
+     "",
+     "10"
+    ],
+    [
+     "\\(y\\) is directly proportional to \\(\\sqrt{x}\\). When \\(x = 4\\), \\(y = 9\\). Find \\(y\\) when \\(x = 16\\).",
+     "",
+     "18"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.proportion.inverse_equation": {
+  "levels": {
+   "1": [
+    [
+     "\\(y\\) is inversely proportional to \\(x\\). When \\(x = 3\\), \\(y = \\frac{2}{3}\\). Find \\(y\\) when \\(x = 6\\).",
+     "",
+     "\\frac{1}{3}"
+    ],
+    [
+     "\\(y\\) is inversely proportional to \\(x\\). When \\(x = 2\\), \\(y = \\frac{9}{4}\\). Find \\(y\\) when \\(x = 4\\).",
+     "",
+     "\\frac{9}{8}"
+    ]
+   ],
+   "2": [
+    [
+     "\\(y\\) is inversely proportional to the square of \\(x\\). When \\(x = 3\\), \\(y = \\frac{2}{9}\\). Find \\(y\\) when \\(x = 6\\).",
+     "",
+     "\\frac{1}{18}"
+    ],
+    [
+     "\\(y\\) is inversely proportional to the square of \\(x\\). When \\(x = 2\\), \\(y = \\frac{9}{8}\\). Find \\(y\\) when \\(x = 4\\).",
+     "",
+     "\\frac{9}{32}"
+    ]
+   ],
+   "3": [
+    [
+     "\\(y\\) is inversely proportional to the square root of \\(x\\). When \\(x = 9\\), \\(y = \\frac{5}{3}\\). Find \\(y\\) when \\(x = 4\\).",
+     "",
+     "\\frac{5}{2}"
+    ],
+    [
+     "\\(y\\) is inversely proportional to the square root of \\(x\\). When \\(x = 4\\), \\(y = \\frac{9}{4}\\). Find \\(y\\) when \\(x = 16\\).",
+     "",
+     "\\frac{9}{8}"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.proportion.unitary": {
+  "levels": {
+   "1": [
+    [
+     "11 notebooks cost \\(\\pounds55.00\\). How much do 3 notebooks cost?",
+     "",
+     "\\pounds15.00"
+    ],
+    [
+     "7 pens cost \\(\\pounds63.00\\). How much do 10 pens cost?",
+     "",
+     "\\pounds90.00"
+    ]
+   ],
+   "2": [
+    [
+     "11 notebooks cost \\(\\pounds15.51\\). How much do 3 notebooks cost?",
+     "",
+     "\\pounds4.23"
+    ],
+    [
+     "7 pens cost \\(\\pounds19.11\\). How much do 10 pens cost?",
+     "",
+     "\\pounds27.30"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.ratio.one_to_n": {
+  "levels": {
+   "1": [
+    [
+     "Write in the form \\(1 : n\\).",
+     "4 : 44",
+     "1 : 11"
+    ],
+    [
+     "Write in the form \\(1 : n\\).",
+     "3 : 21",
+     "1 : 7"
+    ]
+   ],
+   "2": [
+    [
+     "Write in the form \\(1 : n\\).",
+     "10 : 15",
+     "1 : 1.5"
+    ],
+    [
+     "Write in the form \\(1 : n\\).",
+     "5 : 26",
+     "1 : 5.2"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.ratio.share": {
+  "levels": {
+   "1": [
+    [
+     "Chen and Ella share \\(\\pounds119\\) in the ratio \\(5 : 2\\). How much does each person get?",
+     "",
+     "\\text{Chen}\\ \\pounds85,\\quad \\text{Ella}\\ \\pounds34"
+    ],
+    [
+     "Bea and Chen share \\(\\pounds99\\) in the ratio \\(9 : 2\\). How much does each person get?",
+     "",
+     "\\text{Bea}\\ \\pounds81,\\quad \\text{Chen}\\ \\pounds18"
+    ]
+   ],
+   "2": [
+    [
+     "Chen, Ella and Amir share \\(\\pounds1200\\) in the ratio \\(5 : 2 : 8\\). How much does each person get?",
+     "",
+     "\\text{Chen}\\ \\pounds400,\\quad \\text{Ella}\\ \\pounds160,\\quad \\text{Amir}\\ \\pounds640"
+    ],
+    [
+     "Bea, Chen and Ella share \\(\\pounds315\\) in the ratio \\(9 : 2 : 4\\). How much does each person get?",
+     "",
+     "\\text{Bea}\\ \\pounds189,\\quad \\text{Chen}\\ \\pounds42,\\quad \\text{Ella}\\ \\pounds84"
+    ]
+   ],
+   "3": [
+    [
+     "Chen and Ella share some money in the ratio \\(5 : 2\\). Chen gets \\(\\pounds51\\) more. How much money is shared?",
+     "",
+     "\\pounds119"
+    ],
+    [
+     "Bea and Chen share some money in the ratio \\(9 : 2\\). Bea gets \\(\\pounds63\\) more. How much money is shared?",
+     "",
+     "\\pounds99"
+    ]
+   ],
+   "4": [
+    [
+     "Chen and Ella share some money in the ratio \\(5 : 2\\). Chen gets \\(\\pounds85\\). How much money is shared altogether?",
+     "",
+     "\\pounds119"
+    ],
+    [
+     "Bea and Chen share some money in the ratio \\(9 : 2\\). Bea gets \\(\\pounds81\\). How much money is shared altogether?",
+     "",
+     "\\pounds99"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "ratio.ratio.simplify": {
+  "levels": {
+   "1": [
+    [
+     "Write in its simplest form.",
+     "18 : 12",
+     "3 : 2"
+    ],
+    [
+     "Write in its simplest form.",
+     "10 : 30",
+     "1 : 3"
+    ]
+   ],
+   "2": [
+    [
+     "Write in its simplest form.",
+     "9 : 6 : 15",
+     "3 : 2 : 5"
+    ],
+    [
+     "Write in its simplest form.",
+     "20 : 60 : 90",
+     "2 : 6 : 9"
+    ]
+   ],
+   "3": [
+    [
+     "Write in its simplest form.",
+     "1.8 : 1.2",
+     "3 : 2"
+    ],
+    [
+     "Write in its simplest form.",
+     "1 : 3",
+     "1 : 3"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "statistics.averages.frequency_table_mean": {
+  "levels": {
+   "1": [
+    [
+     "Work out the mean. Give your answer to 1 decimal place.",
+     "\\begin{array}{|c|c|} \\hline \\text{Value} & \\text{Frequency} \\\\ \\hline 3 & 10 \\\\ \\hline 4 & 2 \\\\ \\hline 5 & 5 \\\\ \\hline 6 & 2 \\\\ \\hline \\end{array}",
+     "3.9"
+    ],
+    [
+     "Work out the mean. Give your answer to 1 decimal place.",
+     "\\begin{array}{|c|c|} \\hline \\text{Value} & \\text{Frequency} \\\\ \\hline 0 & 6 \\\\ \\hline 1 & 9 \\\\ \\hline 2 & 9 \\\\ \\hline 3 & 11 \\\\ \\hline \\end{array}",
+     "1.7"
+    ]
+   ],
+   "2": [
+    [
+     "Work out an estimate for the mean. Give your answer to 1 decimal place.",
+     "\\begin{array}{|c|c|} \\hline \\text{Class} & \\text{Frequency} \\\\ \\hline 30 < x \\leq 40 & 10 \\\\ \\hline 40 < x \\leq 50 & 2 \\\\ \\hline 50 < x \\leq 60 & 5 \\\\ \\hline 60 < x \\leq 70 & 2 \\\\ \\hline \\end{array}",
+     "44.5"
+    ],
+    [
+     "Work out an estimate for the mean. Give your answer to 1 decimal place.",
+     "\\begin{array}{|c|c|} \\hline \\text{Class} & \\text{Frequency} \\\\ \\hline 5 < x \\leq 10 & 6 \\\\ \\hline 10 < x \\leq 15 & 9 \\\\ \\hline 15 < x \\leq 20 & 9 \\\\ \\hline 20 < x \\leq 25 & 11 \\\\ \\hline \\end{array}",
+     "16.1"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "statistics.averages.mean": {
+  "levels": {
+   "1": [
+    [
+     "Work out the mean.",
+     "5,\\quad 8,\\quad 17,\\quad 54",
+     "21"
+    ],
+    [
+     "Work out the mean.",
+     "13,\\quad 13,\\quad 13,\\quad 13",
+     "13"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the mean.",
+     "37,\\quad 49,\\quad 5,\\quad 17,\\quad 8",
+     "23.2"
+    ],
+    [
+     "Work out the mean.",
+     "21,\\quad 33,\\quad 33,\\quad 42",
+     "32.25"
+    ]
+   ],
+   "3": [
+    [
+     "The mean of 4 numbers is \\(8\\). 3 of the numbers are \\(7,\\quad 4,\\quad 2\\). Find the missing number.",
+     "",
+     "19"
+    ],
+    [
+     "The mean of 4 numbers is \\(8\\). 3 of the numbers are \\(8,\\quad 4,\\quad 1\\). Find the missing number.",
+     "",
+     "19"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "statistics.averages.median": {
+  "levels": {
+   "1": [
+    [
+     "Work out the median.",
+     "37,\\quad 55,\\quad 52,\\quad 49,\\quad 5",
+     "49"
+    ],
+    [
+     "Work out the median.",
+     "21,\\quad 33,\\quad 33,\\quad 42,\\quad 56",
+     "33"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the median.",
+     "37,\\quad 55,\\quad 52,\\quad 49",
+     "50.5"
+    ],
+    [
+     "Work out the median.",
+     "21,\\quad 33,\\quad 33,\\quad 42",
+     "33"
+    ]
+   ],
+   "3": [
+    [
+     "Work out the median.",
+     "10,\\quad 9,\\quad -13,\\quad -7,\\quad -12,\\quad 0",
+     "-3.5"
+    ],
+    [
+     "Work out the median.",
+     "6.6,\\quad 8.3,\\quad 1.4,\\quad 2.9,\\quad 7.7",
+     "6.6"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "statistics.averages.mode": {
+  "levels": {
+   "1": [
+    [
+     "Write down the mode.",
+     "5,\\quad 5,\\quad 5,\\quad 28,\\quad 26,\\quad 19,\\quad 25",
+     "5"
+    ],
+    [
+     "Write down the mode.",
+     "21,\\quad 4,\\quad 4,\\quad 4,\\quad 11,\\quad 17,\\quad 28",
+     "4"
+    ]
+   ],
+   "2": [
+    [
+     "Write down the mode.",
+     "5,\\quad 28,\\quad 19,\\quad 5,\\quad 5,\\quad 5,\\quad 25,\\quad 28,\\quad 25,\\quad 26",
+     "5"
+    ],
+    [
+     "Write down the mode.",
+     "17,\\quad 4,\\quad 4,\\quad 4,\\quad 4,\\quad 11,\\quad 28,\\quad 21,\\quad 28,\\quad 28,\\quad 21,\\quad 21",
+     "4"
+    ]
+   ]
+  },
+  "version": 1
+ },
+ "statistics.averages.range": {
+  "levels": {
+   "1": [
+    [
+     "Work out the range.",
+     "73,\\quad 98,\\quad 9,\\quad 33,\\quad 16,\\quad 64",
+     "89"
+    ],
+    [
+     "Work out the range.",
+     "41,\\quad 65,\\quad 66,\\quad 83,\\quad 14",
+     "69"
+    ]
+   ],
+   "2": [
+    [
+     "Work out the range.",
+     "19.6,\\quad 1.7,\\quad 6.6,\\quad 3.1,\\quad 12.7,\\quad 19.5",
+     "17.9"
+    ],
+    [
+     "Work out the range.",
+     "12,\\quad -14,\\quad -6,\\quad 18,\\quad 19",
+     "33"
+    ]
+   ]
+  },
+  "version": 1
+ }
+}
