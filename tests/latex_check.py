@@ -71,6 +71,8 @@ def latex_to_text(s: str) -> str:
 
 def to_sympy(s: str) -> sp.Expr:
     text = latex_to_text(s)
+    # decimals become exact fractions: 3.47 -> (347/100)
+    text = re.sub(r"(\d+)\.(\d+)", lambda m: f"({int(m.group(1) + m.group(2))}/1{'0' * len(m.group(2))})", text)
     return parse_expr(text, transformations=TRANSFORMS, local_dict={"pi": sp.pi, "sqrt": sp.sqrt}, evaluate=True)
 
 

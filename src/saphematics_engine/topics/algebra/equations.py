@@ -271,16 +271,17 @@ class SimultaneousEquations(Generator):
             a1, a2 = rng.sample(range(1, 8), 2)
             b1, b2 = b, b * rng.choice([1, -1])
         elif level == 2:
+            # b2 is a multiple of b1, so multiplying one equation matches the y terms
             a1, b1 = rng.randint(1, 6), rng.randint(1, 6)
             k = rng.randint(2, 4)
-            a2, b2 = rng.randint(1, 6), b1 * k * rng.choice([1, -1])
-            if a2 * b1 == a1 * b2 or a2 == a1 * k:
-                a2 += 1
+            b2 = b1 * k * rng.choice([1, -1])
+            a2 = rng.choice([j for j in range(1, 8) if j != a1 and j != a1 * k])
         else:
-            a1, a2 = rng.sample([2, 3, 4, 5, 7], 2)
-            b1, b2 = rng.sample([2, 3, 4, 5, 7], 2)
+            # coefficients from 2, 3, 5, 7: no pair is a multiple of the other
+            a1, a2 = rng.sample([2, 3, 5, 7], 2)
+            b1, b2 = rng.sample([2, 3, 5, 7], 2)
             if a1 * b2 == a2 * b1:
-                b2 += 1
+                b1, b2 = b2, b1
             b2 *= rng.choice([1, -1])
         c1, c2 = a1 * x + b1 * y, a2 * x + b2 * y
         e1 = f"{terms([(a1, 'x'), (b1, 'y')])} = {c1}"
