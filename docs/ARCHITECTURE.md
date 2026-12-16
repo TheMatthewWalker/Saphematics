@@ -83,6 +83,23 @@ GitHub Actions runs the whole suite on every push and pull request
 | Plan | organisation, year group, ordered weeks, each a list of generator ids |
 | SchoolClass | organisation, name (e.g. 9X2), year group, plan, band_low, band_high |
 | SavedSet | owner, optional class, generator ids, count, level range, seed, snapshot of the questions (JSON) |
+| Timetable | teacher, cycle length (1 or 2 weeks), date a Week A starts, period times |
+| TimetableSlot | timetable, week (A/B), weekday, period, class |
+| LessonPlan | class, slot, date, seed; one per scheduled lesson |
+| Stage | lesson plan, order, name (e.g. Starter, Main, Challenge), generator ids, level_from, level_to, question count |
+
+### Timetable and lesson stages
+
+- Which week a date falls in: count whole weeks from the Week A start date;
+  in a two-week cycle, even counts are Week A and odd counts are Week B.
+  Holidays do not shift the cycle unless the teacher resets the start date.
+- The Today screen looks up today's slots, finds each class's LessonPlan for
+  today's date, and presents its stages in order.
+- A lesson's questions come from running `build_question_set` once per stage,
+  each with its own topics and level range, using the plan's seed plus the
+  stage order. The result is the same every time the lesson is opened.
+- "Copy to next lesson, one level harder" copies the stages to the class's
+  next LessonPlan and raises each level range by one, capped at 5.
 
 No pupil data is stored. Saved sets keep a snapshot so improving a generator
 never changes a worksheet that was already used.
