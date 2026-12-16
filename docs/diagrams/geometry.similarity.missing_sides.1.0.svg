@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="320" height="138" viewBox="-6.0 -6.0 320 138">
+<defs>
+</defs>
+<path d="M278.0,95.747234736288 L194.48979591836738,30.0" stroke="#1d2433" stroke-width="1.8" />
+<text x="251.0276009766199" y="44.09706272191639" font-size="15" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">3 cm</text>
+<path d="M194.48979591836738,30.0 L30.0,95.747234736288" stroke="#1d2433" stroke-width="1.8" />
+<text x="104.844663903824" y="44.35933316445532" font-size="15" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">5 cm</text>
+<path d="M30.0,95.747234736288 L278.0,95.747234736288" stroke="#1d2433" stroke-width="1.8" />
+<text x="154.0" y="109.747234736288" font-size="15" fill="#1f6f8b" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">7 cm</text>
+<path d="M70.39144951340802,95.747234736288 L70.27470101342071,92.67841540733468 L69.92513041928235,89.62733646936528 L69.34475854693281,86.61163575878535 L68.53694044038993,83.6487465956967 L67.50634597673601,80.7557970044503" fill="none" stroke="#1d2433" stroke-width="1.4" />
+<text x="81.93837235952732" y="85.7516903152733" font-size="15" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">•</text>
+<path d="M259.9060330516242,81.50193016126123 L258.9010079993916,82.88065605643337 L258.00081846995596,84.33000738055318 L257.2104056581161,85.84202855650041 L256.53410818762507,87.4084200085458 L255.97563829622217,89.02058371922466 L255.538061458935,90.66967042437487 L255.22377956150183,92.34662818728341 L255.03451771627527,94.04225208531471 L254.97131479297624,95.747234736288" fill="none" stroke="#1d2433" stroke-width="1.4" />
+<text x="241.12135890871062" y="82.97209871944588" font-size="15" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">••</text>
+<text x="12.324350890884617" y="99.14891499337104" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">A</text>
+<text x="295.00840128541523" y="101.63911777265979" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">B</text>
+<text x="202.8798570427765" y="16.376238613045267" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">C</text>
+</svg>

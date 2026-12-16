@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="288" height="366" viewBox="-6.0 -6.0 288 366">
+<defs>
+</defs>
+<path d="M34,320 L34,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M60,320 L60,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M86,320 L86,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M112,320 L112,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M138,320 L138,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M164,320 L164,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M190,320 L190,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M216,320 L216,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M242,320 L242,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,320 L242,320" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,294 L242,294" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,268 L242,268" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,242 L242,242" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,216 L242,216" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,190 L242,190" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,164 L242,164" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,138 L242,138" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,112 L242,112" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,86 L242,86" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,60 L242,60" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,34 L242,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,190 L242,190" stroke="#1d2433" stroke-width="1.4" />
+<text x="242" y="190" font-size="14" fill="#1d2433" text-anchor="start" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="italic" font-weight="normal">x</text>
+<text x="34" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−4</text>
+<text x="60" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−3</text>
+<text x="86" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−2</text>
+<text x="112" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−1</text>
+<text x="164" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">1</text>
+<text x="190" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">2</text>
+<text x="216" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">3</text>
+<text x="242" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">4</text>
+<path d="M138,320 L138,34" stroke="#1d2433" stroke-width="1.4" />
+<text x="138" y="24" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="italic" font-weight="normal">y</text>
+<text x="132" y="320" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−5</text>
+<text x="132" y="294" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−4</text>
+<text x="132" y="268" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−3</text>
+<text x="132" y="242" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−2</text>
+<text x="132" y="216" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−1</text>
+<text x="132" y="164" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">1</text>
+<text x="132" y="138" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">2</text>
+<text x="132" y="112" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">3</text>
+<text x="132" y="86" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">4</text>
+<text x="132" y="60" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">5</text>
+<text x="132" y="34" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">6</text>
+<text x="132" y="201" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">0</text>
+<path d="M60.0,60.0 L62.6,75.34 L65.2,90.16000000000003 L67.8,104.45999999999998 L70.4,118.23999999999998 L73.0,131.5 L75.6,144.24 L78.2,156.46000000000004 L80.8,168.15999999999997 L83.4,179.34 L86.0,190.0 L88.6,200.14000000000001 L91.2,209.76 L93.8,218.86 L96.4,227.44 L99.0,235.5 L101.60000000000001,243.03999999999996 L104.2,250.05999999999997 L106.8,256.56 L109.39999999999999,262.53999999999996 L112.0,268.0 L114.60000000000001,272.94000000000005 L117.2,277.36 L119.8,281.26 L122.39999999999999,284.64 L125.0,287.5 L127.60000000000001,289.84000000000003 L130.2,291.66 L132.8,292.96000000000004 L135.39999999999998,293.74 L138.0,294.0 L140.6,293.74 L143.2,292.96000000000004 L145.8,291.66 L148.4,289.84000000000003 L151.0,287.5 L153.6,284.64 L156.2,281.26 L158.8,277.36 L161.4,272.94000000000005 L164.0,268.0 L166.6,262.54 L169.20000000000002,256.55999999999995 L171.79999999999998,250.06 L174.4,243.03999999999996 L177.0,235.5 L179.6,227.44000000000003 L182.20000000000002,218.85999999999999 L184.79999999999998,209.76000000000002 L187.4,200.13999999999996 L190.0,190.0 L192.6,179.34000000000003 L195.20000000000002,168.15999999999997 L197.79999999999998,156.46000000000004 L200.4,144.23999999999995 L203.0,131.5 L205.6,118.24000000000005 L208.20000000000002,104.45999999999998 L210.79999999999998,90.16000000000003 L213.4,75.33999999999995 L216.0,60.0" fill="none" stroke="#1f6f8b" stroke-width="2" />
+<circle cx="60.0" cy="60.0" r="3.2" fill="#1f6f8b" />
+<circle cx="86.0" cy="190.0" r="3.2" fill="#1f6f8b" />
+<circle cx="112.0" cy="268.0" r="3.2" fill="#1f6f8b" />
+<circle cx="138.0" cy="294.0" r="3.2" fill="#1f6f8b" />
+<circle cx="164.0" cy="268.0" r="3.2" fill="#1f6f8b" />
+<circle cx="190.0" cy="190.0" r="3.2" fill="#1f6f8b" />
+<circle cx="216.0" cy="60.0" r="3.2" fill="#1f6f8b" />
+</svg>

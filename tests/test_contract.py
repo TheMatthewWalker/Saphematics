@@ -46,7 +46,9 @@ def test_same_seed_gives_same_question(gen):
 @pytest.mark.parametrize("gen", GENERATORS, ids=lambda g: g.id)
 def test_seeds_give_variety(gen):
     for level in gen.supported_levels():
-        prompts = {(q.instruction, q.prompt) for q in (gen.generate(level, s) for s in range(100))}
+        # Diagram questions often share their wording: the numbers are in the picture,
+        # which is drawn from ``data``, so the data counts towards variety too.
+        prompts = {(q.instruction, q.prompt, repr(q.data) if gen.has_diagram else "") for q in (gen.generate(level, s) for s in range(100))}
         assert len(prompts) > 1, f"level {level} always gives the same question"
 
 

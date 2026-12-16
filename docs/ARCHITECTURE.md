@@ -45,10 +45,49 @@ browser ──► Django web app ──► question engine (pure Python)
 | Registry | `registry.py` | `@register` adds a generator. `all_generators()` feeds the topic menu and the contract tests. |
 | Question sets | `sets.py` | `QuestionSetSpec` (topics, count, level range, seed) -> list of questions. Topics take turns; levels ramp evenly from start to finish; repeats are avoided. |
 | Seeds | `sets.py` | Per-question seeds come from SHA-256 of `set_seed:index:attempt`, so a saved set always regenerates identically. |
+| Diagrams | `diagrams/` | `Generator.draw(question) -> Diagram`, drawn from the finished question's data. Rendered to SVG for print, and to JSON for the lesson-mode player. See "Diagrams" below. |
 
 Ids follow `strand.topic.skill`, for example `number.integers.add_with_carry`.
 Strands follow the GCSE subject content: number; algebra; ratio, proportion and
 rates of change; geometry and measures; probability; statistics.
+
+## Diagrams
+
+A diagram is drawn **after** the question is generated, from the question's
+own numbers. `Generator.draw(question)` receives only the finished
+`Question` (never the random generator), so the picture cannot disagree with
+the question or its answer.
+
+```
+build(level, rng) ──► Question ──► draw(question) ──► Diagram (plain data)
+                                                        │
+                       worksheet / answer key ◄── render_svgs()   (drawsvg, matplotlib)
+                       lesson mode           ◄── Diagram.to_json() → saph-diagrams.js (JSXGraph)
+```
+
+| Piece | Where | What it does |
+| --- | --- | --- |
+| Scene model | `diagrams/scene.py` | Points, sides, angles, circles, polygons, curves, text, tables, grids and chart specs. Coordinates are maths units (y up). |
+| Answer parts | `diagrams/scene.py` (`Part`) | Each answer the teacher reveals on its own: a side, an angle, a tree branch, a table cell, an image vertex. Elements point to a part; the question shows its placeholder (`x`, `?`), the answer key and lesson mode show the answer. |
+| Static SVG | `diagrams/svg.py`, `diagrams/charts.py` | Figures and tables with drawsvg; bar, pie, box plot, histogram and scatter charts with matplotlib. Used for printed worksheets and answer keys. |
+| Lesson player | `web/static/saph-diagrams.js` | JSXGraph on the chalkboard: reveal parts one at a time, click a side or angle to highlight it, turn a figure (buttons or drag). Label placement mirrors `svg.py`. |
+| Demo | `web/demo/` | `python tools/build_lesson_demo.py`, then serve `web/demo/` to try every diagram question in lesson mode. |
+
+Tests specific to diagrams (`tests/test_diagrams.py`, `tests/checks_diagrams.py`):
+
+* every diagram is well formed, the same for the same question, and turns into JSON;
+* **drawn to scale**: every labelled angle is measured from the coordinates
+  and must equal its label; every labelled length must be drawn at one
+  shared scale; grid points stay on the grid;
+* worksheet SVGs never show answers, and answer keys do;
+* each diagram question has an independent check that reads the diagram as
+  a pupil would and works the answer out another way (SymPy, brute-force
+  counting, matrices), and checks the figure obeys its theorem (points on the
+  circle, tangent at 90° to the radius, parallel lines parallel...);
+* the snapshot bank pins a fingerprint of every diagram for two seeds.
+
+A scene can be turned in lesson mode only when its orientation does not
+matter (`rotatable`): never grids, bearings or charts.
 
 ## Rules for generators
 

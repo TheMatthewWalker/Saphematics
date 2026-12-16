@@ -20,3 +20,10 @@ pip install -e ".[dev]"
 pytest                 # run all tests
 python program.py      # try the generators in the terminal
 ```
+
+Lesson-mode diagrams (reveal sides and angles one at a time, highlight, turn):
+
+```bash
+python tools/build_lesson_demo.py
+python -m http.server -d web/demo 8000   # then open http://localhost:8000
+```

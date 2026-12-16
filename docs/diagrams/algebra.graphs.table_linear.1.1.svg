@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="262" height="262" viewBox="-6.0 -6.0 262 262">
+<defs>
+</defs>
+<path d="M34,216 L34,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M60,216 L60,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M86,216 L86,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M112,216 L112,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M138,216 L138,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M164,216 L164,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M190,216 L190,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M216,216 L216,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,216 L216,216" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,190 L216,190" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,164 L216,164" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,138 L216,138" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,112 L216,112" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,86 L216,86" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,60 L216,60" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,34 L216,34" stroke="#b9b3a6" stroke-width="0.8" />
+<path d="M34,190 L216,190" stroke="#1d2433" stroke-width="1.4" />
+<text x="216" y="190" font-size="14" fill="#1d2433" text-anchor="start" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="italic" font-weight="normal">x</text>
+<text x="34" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−3</text>
+<text x="60" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−2</text>
+<text x="86" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−1</text>
+<text x="138" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">1</text>
+<text x="164" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">2</text>
+<text x="190" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">3</text>
+<text x="216" y="201" font-size="11" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">4</text>
+<path d="M112,216 L112,34" stroke="#1d2433" stroke-width="1.4" />
+<text x="112" y="24" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="italic" font-weight="normal">y</text>
+<text x="106" y="216" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">−1</text>
+<text x="106" y="164" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">1</text>
+<text x="106" y="138" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">2</text>
+<text x="106" y="112" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">3</text>
+<text x="106" y="86" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">4</text>
+<text x="106" y="60" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">5</text>
+<text x="106" y="34" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">6</text>
+<text x="106" y="201" font-size="11" fill="#1d2433" text-anchor="end" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">0</text>
+<path d="M60,190 L190,60" fill="none" stroke="#1f6f8b" stroke-width="2" />
+<circle cx="60.0" cy="190.0" r="3.2" fill="#1f6f8b" />
+<circle cx="86.0" cy="164.0" r="3.2" fill="#1f6f8b" />
+<circle cx="112.0" cy="138.0" r="3.2" fill="#1f6f8b" />
+<circle cx="138.0" cy="112.0" r="3.2" fill="#1f6f8b" />
+<circle cx="164.0" cy="86.0" r="3.2" fill="#1f6f8b" />
+<circle cx="190.0" cy="60.0" r="3.2" fill="#1f6f8b" />
+</svg>

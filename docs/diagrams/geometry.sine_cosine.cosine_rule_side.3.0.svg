@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="424" height="286" viewBox="-37.64768897216709 -6.0 424 286">
+<defs>
+</defs>
+<path d="M33.09170839435829,244.2037130777086 L30.0,30.0" stroke="#1d2433" stroke-width="1.8" />
+<text x="-6.447688972167086" y="137.65023618484796" font-size="15" fill="#1f6f8b" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">5.0 cm</text>
+<path d="M30.0,30.0 L350.0,159.28839226725017" stroke="#1d2433" stroke-width="1.8" />
+<text x="198.61241470375896" y="73.3277217241821" font-size="15" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">8.1 cm</text>
+<path d="M350.0,159.28839226725017 L33.09170839435829,244.2037130777086" stroke="#1d2433" stroke-width="1.8" />
+<text x="196.77701598320118" y="221.26901424052633" font-size="15" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">7.7 cm</text>
+<path d="M327.9480596751683,150.37883004546632 L327.36606725860895,151.9826780836838 L326.900553631994,153.62412280284508 L326.55391442247986,155.2947169968533 L326.32793350545984,156.9858634505259 L326.22377382438106,158.68885918260048 L326.2419714060027,160.39494023303442 L326.3824326018937,162.0953267641136 L326.6444345703669,163.7812682432708 L327.0266289963681,165.4440884750939" fill="none" stroke="#1d2433" stroke-width="1.4" />
+<text x="306.7969491980373" y="156.64598048170762" font-size="15" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="normal">37°</text>
+<text x="367.9664263715936" y="160.3872659788776" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">A</text>
+<text x="21.510038296444" y="255.24295751485548" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">B</text>
+<text x="19.037673365442505" y="18.345498948591953" font-size="14" fill="#1d2433" text-anchor="middle" dominant-baseline="central" font-family="Atkinson Hyperlegible, Helvetica, Arial, sans-serif" font-style="normal" font-weight="bold">C</text>
+</svg>

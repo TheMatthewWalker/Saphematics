@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saphematics diagrams</title>
+<meta name="claude:search" content="A lesson-mode demo of interactive maths diagrams for GCSE teaching. Pick a topic and level, then reveal each side, angle or answer one at a time on a chalkboard, highlight sides and angles by clicking them, and turn the figure. A worksheet view shows the same question as a printable diagram with its answer key.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
+<style>
+:root{color-scheme:light;--paper:#f7f3ea;--ink:#1d2433;--red:#c2412d;--teal:#1f6f8b;--board:#2f4a3a;--wood:#8a5a35;--chalk:#f4f1e8;--line:#ddd5c4}
+:root[data-theme=dark]{--paper:#efe9dc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:Caveat,cursive;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:44px}
+header{display:flex;align-items:baseline;gap:16px;padding:14px 20px 6px;max-width:1300px;margin:auto}
+header p{margin:0;color:#5b6170}
+main{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;max-width:1300px;margin:auto;padding:0 20px 32px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}nav{max-height:220px}}
+nav{overflow:auto;max-height:calc(100vh - 110px);position:sticky;top:10px;border-right:1px solid var(--line);padding-right:10px}
+nav h2{font-size:24px;margin:12px 0 2px}
+nav button{display:block;width:100%;text-align:left;background:none;border:0;padding:6px 8px;font:inherit;font-size:15px;color:var(--ink);border-radius:6px;cursor:pointer;min-height:36px}
+nav button:hover{background:#efe8d8}
+nav button[aria-current=true]{color:var(--red);box-shadow:inset 3px 0 0 var(--red);background:#f1e7d6}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0 10px}
+.top h2{font-size:34px;margin-right:auto}
+.chips{display:flex;gap:6px}
+.chips button,.ledge button,.tabs button{font:inherit;font-size:15px;border:1.5px solid var(--ink);background:#fffdf8;color:var(--ink);border-radius:8px;min-height:40px;padding:0 14px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.chips button:disabled{opacity:.3;cursor:default}
+button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.frame{background:var(--wood);padding:14px;border-radius:10px;box-shadow:0 2px 0 #6d4527 inset,0 8px 24px rgba(0,0,0,.18)}
+.board{background:var(--board);color:var(--chalk);border-radius:4px;padding:18px 22px;min-height:420px;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:6px 6px}
+.question{font-size:19px;max-width:70ch;margin:0 0 10px}
+.question .katex{font-size:1.05em}
+.stage{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start;justify-content:center}
+.ledge{display:flex;flex-wrap:wrap;gap:8px;padding:12px 0 2px;align-items:center}
+.ledge button{background:#f3e7d3;border-color:#5a3a22}
+.ledge .go{background:var(--chalk);font-weight:700;border-width:2px}
+.ledge .sep{flex:1}
+.ledge kbd{font:12px/1 inherit;opacity:.6;margin-left:6px}
+.parts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.parts button{display:flex;align-items:center;gap:8px;font:inherit;color:var(--chalk);background:rgba(255,255,255,.06);border:1.5px dashed rgba(244,241,232,.45);border-radius:8px;min-height:40px;padding:4px 12px;cursor:pointer}
+.parts button b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:rgba(244,241,232,.18);font-size:13px}
+.parts button.on{border-style:solid;border-color:#8fd3f4;color:#8fd3f4}
+.saph-diagram{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start;justify-content:center}
+.saph-board{touch-action:none}
+.saph-turnable{cursor:grab}
+.saph-board .JXGtext{pointer-events:auto;cursor:pointer}
+.saph-board .JXG_navigation{display:none}
+.saph-board *:focus{outline:none}
+.saph-chart{background:var(--paper);border-radius:6px;padding:6px;max-width:100%}
+.saph-chart svg{max-width:100%;height:auto;display:block}
+.saph-table{border-collapse:collapse;font-size:17px;margin:6px}
+.saph-table th,.saph-table td{border:1.5px solid rgba(244,241,232,.7);padding:6px 14px;min-width:48px;text-align:center}
+.saph-table th{background:rgba(255,255,255,.07)}
+.saph-table .saph-cell{cursor:pointer}
+.saph-table .saph-revealed{color:#8fd3f4;font-weight:700}
+.sheet{display:none;background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px;margin-top:16px}
+.sheet.on{display:block}
+.sheet .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.sheet h3{font:700 15px/1.2 inherit;margin:0 0 6px;color:#5b6170}
+.sheet svg{max-width:100%;height:auto}
+.note{font-size:13px;color:#5b6170;margin-top:10px}
+#loading{padding:40px;font-size:18px}
+</style>
+</head>
+<body>
+<header><h1>Diagrams</h1><p>Lesson mode</p></header>
+<main>
+  <nav id="topics" aria-label="Question types"></nav>
+  <section>
+    <div class="top">
+      <h2 id="title">Loading…</h2>
+      <div class="chips" id="levels" aria-label="Level"></div>
+      <div class="chips"><button id="again" title="Another question at this level">New question</button></div>
+    </div>
+    <div class="frame">
+      <div class="board">
+        <div id="loading">Loading questions…</div>
+        <div class="question" id="question"></div>
+        <div class="stage" id="stage"></div>
+        <div class="parts" id="parts"></div>
+      </div>
+      <div class="ledge">
+        <button class="go" id="next">Reveal next<kbd>→</kbd></button>
+        <button id="back">Back<kbd>←</kbd></button>
+        <button id="all">Show all</button>
+        <button id="hide">Hide all</button>
+        <span class="sep"></span>
+        <button id="left" title="Turn anticlockwise">↺ Turn</button>
+        <button id="right" title="Turn clockwise">Turn ↻</button>
+        <button id="straight">Straighten</button>
+        <button id="sheetbtn">Worksheet view</button>
+      </div>
+    </div>
+    <div class="sheet" id="sheet">
+      <div class="cols"><div><h3>Worksheet</h3><div id="sheetq"></div></div><div><h3>Answer key</h3><div id="sheeta"></div></div></div>
+    </div>
+    <p class="note">Click a side or an angle to highlight it. Click a ? or an answer chip to show just that one. Drag a figure to turn it.</p>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/jsxgraph@1.14.4/distrib/jsxgraphcore.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
+<script src="saph-diagrams.js"></script>
+<script>
+{
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const tex = (s, display) => {
+    try { return katex.renderToString(s, { throwOnError: false, displayMode: !!display }); } catch (e) { return esc(s); }
+  };
+  const inline = (text) => esc(text).replace(/\\\((.*?)\\\)/g, (m, t) => tex(t.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")));
+
+  let all = [], byId = new Map(), current = null, player = null, pick = { id: null, level: 1, n: 0 };
+
+  function nav() {
+    const strands = [...new Set(all.map((q) => q.strand))];
+    $("topics").innerHTML = strands.map((s) => {
+      const ids = [...new Set(all.filter((q) => q.strand === s).map((q) => q.id))];
+      return `<h2>${esc(s)}</h2>` + ids.map((id) => `<button data-id="${esc(id)}">${esc(byId.get(id)[0].title)}</button>`).join("");
+    }).join("");
+    $("topics").onclick = (e) => { const b = e.target.closest("button"); if (b) choose(b.dataset.id, 1, 0); };
+  }
+
+  function choose(id, level, n) {
+    const list = byId.get(id);
+    const levels = [...new Set(list.map((q) => q.level))];
+    if (!levels.includes(level)) level = levels[0];
+    const atLevel = list.filter((q) => q.level === level);
+    pick = { id, level, n: n % atLevel.length };
+    current = atLevel[pick.n];
+    try { history.replaceState(null, "", "#" + id.replace(/[._]/g, "-")); } catch (e) {}
+    for (const b of $("topics").querySelectorAll("button")) b.setAttribute("aria-current", b.dataset.id === id);
+    $("title").textContent = current.title;
+    $("levels").innerHTML = [1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === level}" ${levels.includes(l) ? "" : "disabled"} title="${esc(current.levels[l] || "")}">${l}</button>`).join("");
+    $("levels").onclick = (e) => { const b = e.target.closest("button"); if (b && !b.disabled) choose(id, +b.textContent, 0); };
+    show();
+  }
+
+  function show() {
+    const q = current;
+    $("loading").hidden = true;
+    $("question").innerHTML = inline(q.instruction) + (q.prompt ? " " + tex(q.prompt) : "");
+    if (player) player.destroy();
+    const charts = { question: q.svg.map((s) => s.q), answers: q.svg.map((s) => s.a) };
+    player = SaphDiagrams.create($("stage"), q.diagram, { theme: "board", charts, onChange: chips });
+    const turn = player.turnable;
+    for (const b of ["left", "right", "straight"]) $(b).hidden = !turn;
+    $("sheetq").innerHTML = q.svg.filter((s) => s.q).map((s) => s.q).join("");
+    $("sheeta").innerHTML = q.svg.map((s) => s.a).join("") + `<p>${tex(q.answer)}</p>`;
+    chips(player);
+  }
+
+  function chips(p) {
+    if (!p || !current) return;
+    const open = p.revealed;
+    $("parts").innerHTML = p.parts.map((part, i) => {
+      const on = open.has(part.id);
+      return `<button data-id="${esc(part.id)}" class="${on ? "on" : ""}"><b>${i + 1}</b>${on ? tex(part.latex) : esc(part.label || "?")}</button>`;
+    }).join("");
+  }
+  $("parts").onclick = (e) => { const b = e.target.closest("button"); if (b && player) player.toggle(b.dataset.id); };
+
+  $("next").onclick = () => player && player.next();
+  $("back").onclick = () => player && player.back();
+  $("all").onclick = () => player && player.revealAll();
+  $("hide").onclick = () => player && player.hideAll();
+  $("left").onclick = () => player && player.turn(15);
+  $("right").onclick = () => player && player.turn(-15);
+  $("straight").onclick = () => player && player.resetTurn();
+  $("again").onclick = () => current && choose(pick.id, pick.level, pick.n + 1);
+  $("sheetbtn").onclick = () => { const on = $("sheet").classList.toggle("on"); $("sheetbtn").textContent = on ? "Hide worksheet" : "Worksheet view"; };
+  document.addEventListener("keydown", (e) => {
+    if (!player || e.target.closest("input,textarea")) return;
+    if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); player.next(); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); player.back(); }
+    if (e.key === "[") player.turn(15);
+    if (e.key === "]") player.turn(-15);
+  });
+
+  const progress = (n) => { $("loading").textContent = `Loading questions… ${Math.round(n / 1024)} KB`; };
+  (async () => {
+    try {
+      const res = await fetch("questions.json");
+      const reader = res.body.getReader(); const chunks = []; let got = 0;
+      for (;;) { const { done, value } = await reader.read(); if (done) break; chunks.push(value); got += value.length; progress(got); }
+      const blob = new Blob(chunks);
+      all = JSON.parse(await blob.text());
+      for (const q of all) { if (!byId.has(q.id)) byId.set(q.id, []); byId.get(q.id).push(q); }
+      nav();
+      const wanted = location.hash.slice(1);
+      const first = [...byId.keys()].find((id) => id.replace(/[._]/g, "-") === wanted) || "geometry.sine_cosine.cosine_rule_side";
+      choose(byId.has(first) ? first : [...byId.keys()][0], 1, 0);
+    } catch (err) {
+      $("loading").textContent = "The questions could not be loaded.";
+      console.error(err);
+    }
+  })();
+}
+</script>
+</body>
+</html>

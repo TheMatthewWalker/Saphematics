@@ -44,8 +44,9 @@ to 4" across several topics; each question type clamps to its nearest level.
 
 ## 2. Topic map
 
-Built: 154 question types, 451 levels. "Later" topics need diagrams (a drawing
-layer for the website), so they are planned but not built yet.
+Built: 192 question types, 539 levels, of which 38 types (88 levels) are
+diagram questions drawn by the drawing layer (see "Diagrams" in
+[ARCHITECTURE.md](ARCHITECTURE.md)). "Later" topics are planned but not built yet.
 
 | Strand | Topic | Years | Tier | Status |
 | --- | --- | --- | --- | --- |
@@ -81,7 +82,8 @@ layer for the website), so they are planned but not built yet.
 | Algebra | Straight-line graphs (gradient, y = mx + c, equation of a line, parallel, perpendicular, midpoint) | 8 to 11 | F/H | Built |
 | Algebra | Functions (evaluate, composite, inverse) | 11 | H | Built |
 | Algebra | Iteration, quadratic and non-linear simultaneous equations, quadratic inequalities | 11 | H | Later (next batch) |
-| Algebra | Plotting and sketching graphs, real-life graphs, gradients and areas under curves, transformations of graphs | 8 to 11 | F/H | Later (diagrams) |
+| Algebra | Gradient and equation of a line from its graph; table of values and graph (straight line, quadratic) | 8 to 11 | F/H | Built (diagrams) |
+| Algebra | Real-life graphs, sketching cubic and reciprocal graphs, gradients and areas under curves, transformations of graphs | 9 to 11 | F/H | Later (diagrams) |
 | Ratio | Simplifying ratios, 1 : n, sharing | 7 to 9 | KS3/F | Built |
 | Ratio | Percentages (of amount, increase/decrease, express as, change, reverse) | 7 to 10 | KS3/F | Built |
 | Ratio | Simple and compound interest, depreciation | 9 to 10 | F | Built |
@@ -97,13 +99,20 @@ layer for the website), so they are planned but not built yet.
 | Geometry | Trigonometry (sides, angles, exact values) | 10 to 11 | F/H | Built |
 | Geometry | Metric units, area and volume units | 7 to 9 | KS3 | Built |
 | Geometry | Column vectors | 10 to 11 | F/H | Built |
-| Geometry | Angles in parallel lines, bearings, constructions, loci, transformations, congruence and similarity, plans and elevations, sine and cosine rule, circle theorems, vector proof | 7 to 11 | KS3/F/H | Later (diagrams) |
+| Geometry | Angles in parallel lines (corresponding, alternate, co-interior) | 7 to 8 | KS3 | Built (diagrams) |
+| Geometry | Bearings (from a marked angle, back bearings) | 8 to 10 | F | Built (diagrams) |
+| Geometry | Transformations (translation, reflection, rotation, enlargement incl. fractional and negative) | 7 to 11 | KS3/F/H | Built (diagrams) |
+| Geometry | Similar triangles: missing sides | 9 to 10 | F/H | Built (diagrams) |
+| Geometry | Sine rule, cosine rule, area ½ab sin C | 10 to 11 | H | Built (diagrams) |
+| Geometry | Circle theorems (angle at centre, same segment, semicircle, cyclic quadrilateral, tangent and radius, alternate segment) | 10 to 11 | H | Built (diagrams) |
+| Geometry | Constructions, loci, congruence proofs, plans and elevations, vector proof | 8 to 11 | KS3/F/H | Later (diagrams) |
 | Probability | Single events, missing probability, expected outcomes | 7 to 9 | KS3/F | Built |
 | Probability | Independent and dependent (without replacement) events | 9 to 11 | F/H | Built |
-| Probability | Tree diagrams, Venn diagrams, sample-space grids, conditional probability | 9 to 11 | F/H | Later (diagrams) |
+| Probability | Tree diagrams (independent, without replacement), Venn diagrams (complete, probability, conditional), sample-space grids | 9 to 11 | F/H | Built (diagrams) |
 | Statistics | Mean, median, mode, range | 7 | KS3 | Built |
 | Statistics | Mean from a frequency table, estimated mean from grouped data | 8 to 10 | F | Built |
-| Statistics | Bar, pie and line charts, scatter graphs, cumulative frequency, box plots, histograms | 7 to 11 | KS3/F/H | Later (diagrams) |
+| Statistics | Bar charts, pie charts (read and draw), scatter graphs (correlation), box plots, histograms | 7 to 11 | KS3/F/H | Built (diagrams) |
+| Statistics | Line graphs, cumulative frequency, comparing box plots, lines of best fit | 8 to 11 | F/H | Later (diagrams) |
 
 ## 3. Boundary check: do levels stay in their topic?
 
@@ -136,6 +145,15 @@ thousands of random questions, not just by eye.
 | Area/volume, find a length | Needs rearranging | Only at the "work backwards" level | Given area and length give the hidden length |
 | Mode | Two modes would make the answer ambiguous | The mode always appears strictly more often | Exactly one mode |
 | Pythagoras / trig to 1 d.p. | Rounding at a halfway point would be ambiguous | Values are irrational; checked at 80 digits | Matches SymPy at 80 digits |
+| Parallel-line angles | "Alternate" could be drawn in a corresponding position | Each fact has its own generator and list of angle positions | Measured: alternate angles lie on opposite sides between the lines, co-interior on the same side |
+| Sine rule, finding an angle | The ambiguous case gives two answers | The side opposite the unknown angle is always the shorter one | That side is shorter, so the angle is acute and unique |
+| Cosine rule | Obtuse angles use a negative cosine | Obtuse angles only at the level that says so | Angle above 90° only at that level |
+| Similar triangles | A reflected triangle needs matching by angles | Reflection only at level 3; sides matched by the angle marks | Scale factor whole at level 1, not whole at level 2 |
+| Transformations | The image could fall off the grid | The shape's position is chosen from the range that keeps it and its image on the grid | Every image vertex is a grid point on the grid |
+| Tree diagrams | "Both" with no "not" branch needs no subtraction | At least one branch on the path is the "1 minus" branch | Brute-force count over every outcome |
+| Pie charts | Angles that are not whole numbers | Totals divide 360 | Every angle is a whole number and they add to 360° |
+| Bar charts, box plots, histograms | Values between grid lines would be guesses | Every value is placed on a grid line of its level's scale | Every bar, quartile and density sits on a grid line |
+| Scatter graphs | "Weak" could look strong, "none" could look correlated | The noise is built with a set spread and is uncorrelated with x | Correlation coefficient above 0.85 (strong), 0.35 to 0.8 (weak), 0 (none) |
 
 ## 4. Open questions for you
 

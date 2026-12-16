@@ -18,7 +18,10 @@ from __future__ import annotations
 import random
 from abc import ABC, abstractmethod
 from dataclasses import dataclass, field
-from typing import Any, ClassVar, Mapping
+from typing import TYPE_CHECKING, Any, ClassVar, Mapping
+
+if TYPE_CHECKING:  # pragma: no cover
+    from .diagrams.scene import Diagram
 
 MIN_LEVEL = 1
 MAX_LEVEL = 5
@@ -88,6 +91,18 @@ class Generator(ABC):
             data=dict(draft.data),
             instruction=draft.instruction,
         )
+
+    #: True when :meth:`draw` returns a diagram for every question.
+    has_diagram: ClassVar[bool] = False
+
+    def draw(self, question: Question) -> "Diagram | None":
+        """The question's diagram, drawn from ``question.data`` only.
+
+        Called after the question is generated. It never receives the random
+        generator, so the picture cannot disagree with the numbers in the
+        question or its answer. Generators without a diagram return ``None``.
+        """
+        return None
 
     @abstractmethod
     def build(self, level: int, rng: random.Random) -> Draft:
